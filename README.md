@@ -11,7 +11,7 @@ Horn Compact is an open-source, lightweight 2D game engine based on Godot 3.6-st
 
 ## Development status
 
-Alpha A is an experimental source snapshot. The Android profile targets GLES2 and disables dedicated 3D modules. The consolidated snapshot has not yet been independently built or benchmarked; performance and compatibility are not guaranteed.
+Alpha is an experimental source snapshot. The Android profile targets GLES2 and disables dedicated 3D modules. The consolidated snapshot has not yet been independently built or benchmarked; performance and compatibility are not guaranteed. The source snapshot is tagged [alpha](https://github.com/themrsbusta/Horn-Compact/tree/alpha).
 
 ## Building
 
