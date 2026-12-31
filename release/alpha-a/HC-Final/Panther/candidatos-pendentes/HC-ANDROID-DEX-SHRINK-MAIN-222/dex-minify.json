@@ -1,6 +1,0 @@
-{
-  "enabled": false,
-  "mode": "strip-debug",
-  "preserve_names": true,
-  "preserve_native": true
-}

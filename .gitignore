@@ -367,3 +367,10 @@ $RECYCLE.BIN/
 *.msm
 *.msp
 *.lnk
+
+# Panthera local operational files (not product source)
+[Pp][Rr][Oo][Jj][Ee][Cc][Tt].[Yy][Aa][Mm][Ll]
+[Cc][Ll][Ee][Aa][Nn][Uu][Pp].[Yy][Aa][Mm][Ll]
+.tempd/
+/HC-Final/
+/release/alpha-a/

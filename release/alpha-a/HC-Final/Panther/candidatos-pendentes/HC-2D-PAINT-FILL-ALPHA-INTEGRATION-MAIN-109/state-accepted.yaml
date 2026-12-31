@@ -1,7 +1,0 @@
-schema_version: 1
-project: Horn Compact
-order: HC-2D-PAINT-FILL-ALPHA-109
-executor: Main Panther
-status: accepted
-source_board_sha256: 25ee506591fedc978c3d492ab5a9529eb2e02f51d128bcc03bdae8d6267ef93a
-progress: Referência CPU delegada a Panther C. Cena Godot e validação sob minha responsabilidade.

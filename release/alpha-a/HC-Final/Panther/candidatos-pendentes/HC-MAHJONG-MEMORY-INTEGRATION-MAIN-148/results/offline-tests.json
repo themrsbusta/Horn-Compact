@@ -1,5 +1,0 @@
-{
-  "exit": 0,
-  "stdout": "",
-  "stderr": "test_identity_and_pid (test_offline.Tests.test_identity_and_pid) ... ok\ntest_incomplete_or_different_workload (test_offline.Tests.test_incomplete_or_different_workload) ... ok\ntest_log_chunks (test_offline.Tests.test_log_chunks) ... ok\ntest_meminfo (test_offline.Tests.test_meminfo) ... ok\ntest_missing_and_overlapping_pss (test_offline.Tests.test_missing_and_overlapping_pss) ... ok\ntest_valid (test_offline.Tests.test_valid) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.004s\n\nOK\n"
-}

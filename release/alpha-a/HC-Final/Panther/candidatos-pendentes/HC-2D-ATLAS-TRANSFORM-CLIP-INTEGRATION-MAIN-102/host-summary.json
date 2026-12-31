@@ -1,9 +1,0 @@
-{
-  "task": 102,
-  "passed": true,
-  "engine_sha256": "aa19acae5bbc67bd7b79e20328ae2d7e2c2bb8589a2934c43c9126d742f60c97",
-  "captures_sha256": "dbde79ff485322d9ad493ae33a57ea51bdaa248c201687b73444b4df6c2735a2",
-  "diff_sha256": "9058a0a8bf222fe95832f45c76138cdf0aefd9784de32eb3f476dee8d7c65e18",
-  "negative_detected": true,
-  "scope": "Godot 3.6 desktop reference repeatability; HC runtime and Android untested"
-}

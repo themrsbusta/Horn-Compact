@@ -1,6 +1,0 @@
-{
-  "command": "python -B analyze.py --capture results/android --inputs inputs --output results/analysis-final.json",
-  "exit": 0,
-  "stdout": "",
-  "stderr": ""
-}

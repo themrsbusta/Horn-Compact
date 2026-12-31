@@ -1,9 +1,0 @@
-schema_version: 1
-project: HC-RASTER-IMPORT-AUDIT-PANTHER-B-247
-task: OS247
-owner: Panther B
-purpose: Auditoria raster offline de PNG e JPEG da OS239
-entrypoint: analyze.py
-limitations:
-  - APKs originais disponíveis apenas no arquivo remoto consultado
-  - Análise de pixels depende de insumos locais verificados

@@ -1,6 +1,0 @@
-{
-  "source": "HC-AUDIO-LIFECYCLE-PANTHER-B-144",
-  "source_manifest_sha256": "1656b54a6fedf42378ac02bf795f0919f8a522361e39136ad7e76d9f75bbe04e",
-  "templates": "HC-SVG-ANDROID-INTEGRATION-MAIN-128/results/apks",
-  "integration": "real Android notifications, host-controlled gate, logcat capture"
-}

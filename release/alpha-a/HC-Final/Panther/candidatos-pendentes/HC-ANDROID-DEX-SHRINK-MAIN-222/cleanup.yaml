@@ -1,8 +1,0 @@
-project: HC-ANDROID-DEX-SHRINK-MAIN-222
-task: HC-ANDROID-DEX-SHRINK-222
-remove: []
-preserve:
-  - results
-  - source
-  - review.json
-temporary_manifest: G:/Horn-Compact/HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd/cleanup.yaml

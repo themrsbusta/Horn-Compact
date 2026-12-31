@@ -1,9 +1,0 @@
-config_version=4
-[application]
-config/name="HC SVG Atlas Alpha 145"
-run/main_scene="res://Main.tscn"
-[display]
-window/size/width=320
-window/size/height=480
-[rendering]
-quality/driver/driver_name="GLES2"

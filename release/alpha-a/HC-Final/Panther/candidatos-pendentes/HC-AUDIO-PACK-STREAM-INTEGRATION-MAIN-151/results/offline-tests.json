@@ -1,5 +1,0 @@
-{
-  "exit": 0,
-  "stdout": "",
-  "stderr": "test_missing_and_release_negative (test_analysis.IntegrationTests.test_missing_and_release_negative) ... ok\ntest_pack_identity (test_analysis.IntegrationTests.test_pack_identity) ... ok\ntest_real_profiles (test_analysis.IntegrationTests.test_real_profiles) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.010s\n\nOK\n"
-}

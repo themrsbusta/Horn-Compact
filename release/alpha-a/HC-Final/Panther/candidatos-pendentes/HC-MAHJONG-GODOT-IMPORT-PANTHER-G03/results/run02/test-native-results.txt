@@ -1,9 +1,0 @@
-test_bad_format (test_native.NativeTests.test_bad_format) ... ok
-test_real_and_truncated (test_native.NativeTests.test_real_and_truncated) ... ok
-test_real_inventory (test_native.NativeTests.test_real_inventory) ... ok
-test_short (test_native.NativeTests.test_short) ... ok
-
-----------------------------------------------------------------------
-Ran 4 tests in 0.104s
-
-OK

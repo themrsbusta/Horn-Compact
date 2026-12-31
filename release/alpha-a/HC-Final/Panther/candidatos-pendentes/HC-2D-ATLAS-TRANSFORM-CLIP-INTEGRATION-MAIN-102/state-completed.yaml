@@ -1,8 +1,0 @@
-schema_version: 1
-project: Horn Compact
-order: HC-2D-ATLAS-TRANSFORM-CLIP-102
-executor: Main Panther
-status: desktop_validated
-report_sha256: 9058a0a8bf222fe95832f45c76138cdf0aefd9784de32eb3f476dee8d7c65e18
-archive: /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-2D-ATLAS-TRANSFORM-CLIP-INTEGRATION-MAIN-102
-limitations: Comparação Android com runtime HC pendente.

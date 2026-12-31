@@ -1,6 +1,0 @@
-{
-  "source": "HC-SVG-ATLAS-ALPHA-PANTHER-C-145",
-  "source_manifest_sha256": "1f575358f599ed884399e3ea77aba27c3b0475bf03ea98d43c3d33c34cec55d9",
-  "templates": "HC-SVG-ANDROID-INTEGRATION-MAIN-128/results/apks",
-  "readback": "GLES2 premultiplied RGBA8"
-}

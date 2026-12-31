@@ -1,8 +1,0 @@
-{
-  "project": "Horn Compact",
-  "task": "HC-ATLAS-FILTER-BLEED-216",
-  "status": "completed",
-  "approved_targets": [],
-  "executed_count": 778,
-  "original_plan_sha256": "ec5b675360994c4f66019559abd5f9d11dbe6aa9300e6a15a1cad5e927345ffb"
-}

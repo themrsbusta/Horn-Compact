@@ -2,7 +2,7 @@
 
 ## Horn Compact
 
-- Product: Horn Compact — Matte Horn Mobile Gaming Engine
+- Product: Horn Compact
 - Developer label: Matte Horn Studios
 - Project owner: Panthera Research
 
