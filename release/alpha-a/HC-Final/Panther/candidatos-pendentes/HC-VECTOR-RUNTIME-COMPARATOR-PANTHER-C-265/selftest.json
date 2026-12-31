@@ -1,0 +1,17 @@
+{
+  "format": "hc265-selftest/1",
+  "frames": 32,
+  "kind": "synthetic",
+  "passed": true,
+  "profile_sha256": "ac31e66a15d235f30838c623cbb3d904ac26e2bf63a62aae5665f49e9673c084",
+  "tests": {
+    "alpha_negative": true,
+    "backend_rejected": true,
+    "hash_rejected": true,
+    "missing_rejected": true,
+    "order_rejected": true,
+    "positive": true,
+    "rgba_negative": true,
+    "time_negative": true
+  }
+}

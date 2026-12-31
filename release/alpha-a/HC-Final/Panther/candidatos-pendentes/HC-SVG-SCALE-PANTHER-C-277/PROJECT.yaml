@@ -1,0 +1,16 @@
+project: HC-SVG-SCALE-PANTHER-C-277
+owner: Panther C
+task: HC-SVG-SCALE-BUDGET-277
+interface: scale.scale_svg(data, factor) -> bytes
+entrypoint: prepare.py
+verification:
+  - python -B test_scale.py -v
+  - python -B prepare.py --check
+inputs:
+  archive_sha256: 5a5b88b3a6e85f5a7f1b575362a8b48fe7c0f7e4f0b471604be3d9504fcb49e7
+  board_sha256: eb8578b6f0bf1d133b44cd31aa45b123528d2e4d262da04343dba04bc6d81656
+outputs:
+  - scales
+  - assets.json
+  - evidence.json
+raster_measurement: pending_integrator

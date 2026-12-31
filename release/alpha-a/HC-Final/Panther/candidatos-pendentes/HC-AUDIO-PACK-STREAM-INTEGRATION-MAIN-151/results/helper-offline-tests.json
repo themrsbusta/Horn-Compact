@@ -1,0 +1,5 @@
+{
+  "exit": 0,
+  "stdout": "",
+  "stderr": "test_analysis (test_offline.OfflineTests.test_analysis) ... ok\ntest_audio_metadata (test_offline.OfflineTests.test_audio_metadata) ... ok\ntest_corrupt_pack (test_offline.OfflineTests.test_corrupt_pack) ... ok\ntest_pack (test_offline.OfflineTests.test_pack) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.025s\n\nOK\n"
+}

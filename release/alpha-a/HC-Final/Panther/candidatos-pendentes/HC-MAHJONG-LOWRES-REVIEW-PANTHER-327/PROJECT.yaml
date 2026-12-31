@@ -1,0 +1,15 @@
+project: Horn Compact
+task: HC-MAHJONG-LOWRES-REVIEW-327
+owner: Panther
+status: visual_reference_review_complete_android_unverified
+entrypoint: visual.py
+tests: test_visual.py
+results: results/metrics.json
+report: REPORT.md
+dependency: ../HC-MAHJONG-LOWRES-B327
+cleanup: cleanup.yaml
+limits:
+  - No engine modification or Android execution
+  - Qt raster and smooth downsampling are not Godot import or GLES2
+review: jewel-review.json
+review_notes: jewel-notes.md

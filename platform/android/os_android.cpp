@@ -33,7 +33,6 @@
 #include "core/array.h"
 #include "core/project_settings.h"
 #include "drivers/gles2/rasterizer_gles2.h"
-#include "drivers/gles3/rasterizer_gles3.h"
 #include "drivers/unix/dir_access_unix.h"
 #include "drivers/unix/file_access_unix.h"
 #include "main/main.h"
@@ -173,46 +172,15 @@ int OS_Android::get_current_video_driver() const {
 }
 
 Error OS_Android::initialize(const VideoMode &p_desired, int p_video_driver, int p_audio_driver) {
-	bool use_gl3 = godot_java->get_gles_version_code() >= 0x00030000;
-	use_gl3 = use_gl3 && (GLOBAL_GET("rendering/quality/driver/driver_name") == "GLES3");
-	bool gl_initialization_error = false;
-
-	while (true) {
-		if (use_gl3) {
-			if (RasterizerGLES3::is_viable() == OK) {
-				RasterizerGLES3::register_config();
-				RasterizerGLES3::make_current();
-				break;
-			} else {
-				if (GLOBAL_GET("rendering/quality/driver/fallback_to_gles2")) {
-					p_video_driver = VIDEO_DRIVER_GLES2;
-					use_gl3 = false;
-					continue;
-				} else {
-					gl_initialization_error = true;
-					break;
-				}
-			}
-		} else {
-			if (RasterizerGLES2::is_viable() == OK) {
-				RasterizerGLES2::register_config();
-				RasterizerGLES2::make_current();
-				break;
-			} else {
-				gl_initialization_error = true;
-				break;
-			}
-		}
-	}
-
-	transparency_enabled = p_desired.layered;
-
-	if (gl_initialization_error) {
-		OS::get_singleton()->alert("Your device does not support any of the supported OpenGL versions.\n"
-								   "Please try updating your Android version.",
-				"Unable to initialize Video driver");
+	// Horn Compact GLES2-only Android profile.
+	if (p_video_driver != VIDEO_DRIVER_GLES2 || RasterizerGLES2::is_viable() != OK) {
+		OS::get_singleton()->alert("This build requires OpenGL ES 2.0.", "Unable to initialize Video driver");
 		return ERR_UNAVAILABLE;
 	}
+	RasterizerGLES2::register_config();
+	RasterizerGLES2::make_current();
+
+	transparency_enabled = p_desired.layered;
 
 	video_driver_index = p_video_driver;
 
@@ -242,7 +210,16 @@ void OS_Android::delete_main_loop() {
 }
 
 void OS_Android::finalize() {
-	memdelete(input);
+	// HC_ANDROID_VISUAL_CLEANUP
+	if (visual_server) {
+		visual_server->finish();
+		memdelete(visual_server);
+		visual_server = nullptr;
+	}
+	if (input) {
+		memdelete(input);
+		input = nullptr;
+	}
 }
 
 GodotJavaWrapper *OS_Android::get_godot_java() {

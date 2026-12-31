@@ -1,0 +1,11 @@
+{
+  "format": "hc-cleanup-result/1",
+  "task": "109",
+  "status": "completed",
+  "files": 191,
+  "directories": 101,
+  "all_targets_absent": true,
+  "conclusion": "status: completed\nfiles: 191\ndirectories: 101\nlogical_bytes: 2818182\nrecovered_bytes: 2818182\nelapsed: 0.469\nfailures: []\n",
+  "snapshot": "G:\\Horn-Compact\\cleanup-executed-main109-5bf3d25b21bb.yaml",
+  "snapshot_sha256": "5bf3d25b21bbb5280607713a0a20cba57e5b310ca037b2f88419ed0fec7fd14c"
+}

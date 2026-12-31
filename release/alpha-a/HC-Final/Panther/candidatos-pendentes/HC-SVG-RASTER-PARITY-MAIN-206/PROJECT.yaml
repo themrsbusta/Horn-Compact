@@ -1,0 +1,11 @@
+{
+  "project": "Horn Compact",
+  "owner": "Panther",
+  "task": "HC-SVG-RASTER-PARITY-206",
+  "status": "completed",
+  "entrypoint": "parity.py",
+  "dependencies": "dependencies.json",
+  "evidence": "evidence.json",
+  "cleanup": "cleanup.yaml",
+  "coordination": "lousa.yaml"
+}

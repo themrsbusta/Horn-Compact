@@ -1,0 +1,13 @@
+project: Horn Compact
+task: HC-OPENSL-DRAIN-REVIEW-331
+owner: Panther
+status: static_review_complete_runtime_unverified
+base: ../HC-OPENSL-LIFECYCLE-REVIEW-PANTHER-306
+entrypoint: review.py
+tests: test_review.py
+evidence: evidence
+results: results.json
+cleanup: cleanup.yaml
+limits:
+  - No engine modification or Android execution
+  - Conditional concurrency witnesses are not observed platform failures

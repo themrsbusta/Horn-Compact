@@ -1,0 +1,12 @@
+project: HC-VECTOR-RUNTIME-COMPARATOR-PANTHER-C-265
+owner: Panther C
+task: HC-VECTOR-RUNTIME-COMPARATOR-265
+entrypoint: comparator.py
+verification: python -B comparator.py selftest
+sources:
+  os252: G:/Horn-Compact/HC-SVG-ANIMATION-OS220-PANTHER-C-252
+  os252_manifest_sha256: 2a83e73ccfbd6fb199a9b616e3a00f4f4714378506cbc95d38a3ad79f9f1ac7e
+  os256_review: G:/Horn-Compact/HC-SVG-ANIMATION-OS220-REVIEW-PANTHER-C-256
+  os256_manifest_sha256: fa23a1a23090a249a32cba64b206facd2feb3a70e7bf002832a277df46393a6b
+board_sha256: 4d49e6f2f9ed986b7e845d29eed9af030d505e42ee353d00babf44a49930eee3
+runtime_evidence: unavailable

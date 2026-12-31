@@ -1,0 +1,9 @@
+{
+  "project": "Horn Compact",
+  "task": "151",
+  "owner": "Main Panther",
+  "helpers": [
+    "Panther C"
+  ],
+  "private": true
+}

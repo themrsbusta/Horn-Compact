@@ -1,0 +1,112 @@
+{
+  "format": "hc-audio-payload-comparison/1",
+  "archive_sha256": "37e5a063494676b77631697ce384b7b806b1aed0a618cb90870b6cb33adbb4cf",
+  "resources": [
+    {
+      "apk": "os196.apk",
+      "apk_sha256": "cde90b7f6ed91d4a04fe7626e94bf3805fd57a085bf02e7e4b6c01531dc469a3",
+      "sample_member": "assets/.import/tone.wav-f18dc950cc146267aa025f753f7bb841.sample",
+      "sample_sha256": "5f21e659f5c7eee4c91092c964b10b72614b16d7bab54f4d4bf9e3918cd26f8b",
+      "pcm_sha256": "3aba18de5a0d41f815de0d920ab9ff240a49bc4d502dd8183a2aa40123b9e62c",
+      "reconstructed_wav_sha256": "083296c435755912c84667e3acc2191f821c68e3b8114e861e9642dc307d2b35",
+      "oggstr_member": "assets/.import/tone.ogg-81ddb7f66d3179cf3462f6d9d4a6a388.oggstr",
+      "oggstr_sha256": "e1df9c3362aea6e9ad698d5c28119823a1f19f9fe4163242d53e720d382e9596",
+      "embedded_ogg_offset": 279,
+      "ogg_sha256": "589ccc4462aff78e056b0db5152f07cb4614699493451b70df5abf9a84ff3444"
+    },
+    {
+      "apk": "os220.apk",
+      "apk_sha256": "312c1bcbe7077cfb066df8289a297d83a330179828339c517f27d9a613594d02",
+      "sample_member": "assets/.import/tone.wav-f18dc950cc146267aa025f753f7bb841.sample",
+      "sample_sha256": "5f21e659f5c7eee4c91092c964b10b72614b16d7bab54f4d4bf9e3918cd26f8b",
+      "pcm_sha256": "3aba18de5a0d41f815de0d920ab9ff240a49bc4d502dd8183a2aa40123b9e62c",
+      "reconstructed_wav_sha256": "083296c435755912c84667e3acc2191f821c68e3b8114e861e9642dc307d2b35",
+      "oggstr_member": "assets/.import/tone.ogg-81ddb7f66d3179cf3462f6d9d4a6a388.oggstr",
+      "oggstr_sha256": "e1df9c3362aea6e9ad698d5c28119823a1f19f9fe4163242d53e720d382e9596",
+      "embedded_ogg_offset": 279,
+      "ogg_sha256": "589ccc4462aff78e056b0db5152f07cb4614699493451b70df5abf9a84ff3444"
+    }
+  ],
+  "ffmpeg_sha256": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+  "ffprobe_sha256": "df0199f606faa88e9ad192732a7c3987acfb647663534c297772e17730611a08",
+  "ogg_reference_path": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-CODEC-ROUNDTRIP-PANTHER-36-a71f/samples/reference.pcm",
+  "ffprobe": {
+    "streams": [
+      {
+        "codec_name": "vorbis",
+        "sample_rate": "22050",
+        "channels": 1
+      }
+    ],
+    "format": {
+      "format_name": "ogg"
+    }
+  },
+  "wav_reference_comparison": {
+    "rate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "frames": 22050,
+    "seconds": 1.0,
+    "source_wav_sha256": "083296c435755912c84667e3acc2191f821c68e3b8114e861e9642dc307d2b35",
+    "canonical_wav_hash_equal": true
+  },
+  "decoded": {
+    "rate": 22050,
+    "channels": 1,
+    "frames": 22050,
+    "seconds": 1.0,
+    "float64_sha256": "d240594b83ad42937e9a17fd4958fa3ad41118cfc7f31320995527ba14d15260"
+  },
+  "ogg_reference_comparison": {
+    "encoded_bytes_equal": true,
+    "decoded_pcm_bytes_equal": true,
+    "decoded_pcm_sha256": "d240594b83ad42937e9a17fd4958fa3ad41118cfc7f31320995527ba14d15260",
+    "decoded_differing_samples": 0,
+    "original_pcm_sha256": "e702c03e6652b1e11073569aeea5408a0519268da42554fb591070772a0971ad",
+    "original_pcm_metrics": {
+      "reference_frames": 22050,
+      "decoded_frames": 22050,
+      "reference_peak": 0.18310546875,
+      "decoded_peak": 0.18857957422733307,
+      "reference_rms": 0.12773665786919736,
+      "decoded_rms": 0.12779155759977465,
+      "reference_dominant_hz": 330.0,
+      "decoded_dominant_hz": 332.0,
+      "reference_at_full_scale": 0,
+      "decoded_at_or_beyond_full_scale": 0,
+      "lag_search_frames": 2048,
+      "best_lag_frames": 0,
+      "best_lag_correlation": 0.999927840636428,
+      "lag_at_search_boundary": false,
+      "zero_lag_correlation": 0.9999278406364444,
+      "lag_definition": "decoded[j + lag] compared with reference[j]",
+      "zero_lag": {
+        "frames": 22050,
+        "reference_start": 0,
+        "decoded_start": 0,
+        "rms_error": 0.001535846589801589,
+        "mean_absolute_error": 0.00123243203432234,
+        "max_absolute_error": 0.005921453237533569,
+        "snr_db": 38.399354224906155
+      },
+      "best_lag": {
+        "frames": 22050,
+        "reference_start": 0,
+        "decoded_start": 0,
+        "rms_error": 0.001535846589801589,
+        "mean_absolute_error": 0.00123243203432234,
+        "max_absolute_error": 0.005921453237533569,
+        "snr_db": 38.399354224906155
+      }
+    }
+  },
+  "limits": [
+    "Comparação de payloads, sem execução Android.",
+    "O WAV canônico em memória coincide com o hash original registrado.",
+    "O Ogg original está incorporado byte a byte no recurso importado.",
+    "WAV e Ogg usam referências de origem distintas.",
+    "Diferenças de codec com perdas e atraso não demonstram regressão por si só.",
+    "Nenhum arquivo de áudio foi gravado."
+  ]
+}

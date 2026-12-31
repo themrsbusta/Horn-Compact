@@ -1,0 +1,10 @@
+
+Godot Engine v3.6.stable.official.de2f0f147 - https://godotengine.org
+OpenGL ES 2.0 Renderer: AMD Radeon RX 6600
+ 
+HC109_OUTPUT G:\Horn-Compact\HC-2D-PAINT-FILL-ALPHA-INTEGRATION-MAIN-109-RUN2.tempd\positive
+HC109_DONE 8
+ERROR: Not implemented (ask Karroffel to do it :p)
+   at: texture_set_data_partial (drivers/gles2/rasterizer_storage_gles2.cpp:794)
+ERROR: Not implemented (ask Karroffel to do it :p)
+   at: texture_set_data_partial (drivers/gles2/rasterizer_storage_gles2.cpp:794)

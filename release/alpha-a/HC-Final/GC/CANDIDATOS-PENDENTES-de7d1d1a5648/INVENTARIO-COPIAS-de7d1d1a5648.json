@@ -1,0 +1,108 @@
+{
+  "order": "HC-ALPHA-FINAL-CONSOLIDATION-01",
+  "status": "verified_pending_approval",
+  "remote": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648",
+  "files": [
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\horn-compact-sdk-v12.zip",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/horn-compact-sdk-v12.zip",
+      "bytes": 14733792,
+      "sha256": "ff70bfe288c3607b2ca04e2d508f8de4eacb8c2fa4654c3c87566e67b992f181",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 14733792,
+      "readback_sha256": "ff70bfe288c3607b2ca04e2d508f8de4eacb8c2fa4654c3c87566e67b992f181"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\horn-compact-sdk-v17-canvas-experimental.zip",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/horn-compact-sdk-v17-canvas-experimental.zip",
+      "bytes": 12766565,
+      "sha256": "b410409c396e320cfd53d2ec8a9740ae2ce71783106878f998ad57ba5b7b9148",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 12766565,
+      "readback_sha256": "b410409c396e320cfd53d2ec8a9740ae2ce71783106878f998ad57ba5b7b9148"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\horn-compact-godot36-2d-source-14.tar.xz",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/horn-compact-godot36-2d-source-14.tar.xz",
+      "bytes": 27901004,
+      "sha256": "0bd2c5c64507bd835f1d6f4f319ae9d236f41ab136eaaebeee50201f2af90b2c",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 27901004,
+      "readback_sha256": "0bd2c5c64507bd835f1d6f4f319ae9d236f41ab136eaaebeee50201f2af90b2c"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\delivery\\HC-GC-BC-EVIDENCE-345.zip",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/HC-GC-BC-EVIDENCE-345.zip",
+      "bytes": 27185612,
+      "sha256": "41c00593eb31756aa528290b63ff9706f706fa61e41bda9a4777c5d813da1e6b",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 27185612,
+      "readback_sha256": "41c00593eb31756aa528290b63ff9706f706fa61e41bda9a4777c5d813da1e6b"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\experiments\\hc-opensl-drain-runtime-341\\armv7\\libgodot_android.so",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/OS341/armv7/libgodot_android.so",
+      "bytes": 12428764,
+      "sha256": "de581b5b56b472b1cd45d21b16c53dd0da7541846545bfb6888b0fbe01d74b4c",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 12428764,
+      "readback_sha256": "de581b5b56b472b1cd45d21b16c53dd0da7541846545bfb6888b0fbe01d74b4c"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\experiments\\hc-opensl-drain-runtime-341\\arm64\\libgodot_android.so",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/OS341/arm64/libgodot_android.so",
+      "bytes": 11659960,
+      "sha256": "61945619f4cc97069d458ed4ea504bd96fe47dd56a7333a13e9ca1ca181b816c",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 11659960,
+      "readback_sha256": "61945619f4cc97069d458ed4ea504bd96fe47dd56a7333a13e9ca1ca181b816c"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\experiments\\hc-mahjong-opensl-pairs-342\\control-armv7.apk",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/control-armv7.apk",
+      "bytes": 14678637,
+      "sha256": "19dd2cf285a050d0bfd511352c078e7564aac34ff9acc20399bbfccb837b31c4",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 14678637,
+      "readback_sha256": "19dd2cf285a050d0bfd511352c078e7564aac34ff9acc20399bbfccb837b31c4"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\experiments\\hc-mahjong-opensl-pairs-342\\experimental-armv7.apk",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/experimental-armv7.apk",
+      "bytes": 14645869,
+      "sha256": "ba31b128b0ac20b22d97f0bf35297c76a83755cc2d734077509c6529527ee73d",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 14645869,
+      "readback_sha256": "ba31b128b0ac20b22d97f0bf35297c76a83755cc2d734077509c6529527ee73d"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\experiments\\hc-mahjong-opensl-pairs-342\\control-arm64.apk",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/control-arm64.apk",
+      "bytes": 13879915,
+      "sha256": "a394ed261cfa5515acefbde627cd71c2c7025c58130fa6cdad533f6a6b8e784c",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 13879915,
+      "readback_sha256": "a394ed261cfa5515acefbde627cd71c2c7025c58130fa6cdad533f6a6b8e784c"
+    },
+    {
+      "source": "E:\\Codex\\Horn-Compact\\artifacts\\experiments\\hc-mahjong-opensl-pairs-342\\experimental-arm64.apk",
+      "destination": "/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/experimental-arm64.apk",
+      "bytes": 13879915,
+      "sha256": "2c3eb1779f4e55ebb09a2c7dd79cd519e11fca61f3299e015851378d9bb07f19",
+      "approval": "pending",
+      "state": "verified",
+      "readback_bytes": 13879915,
+      "readback_sha256": "2c3eb1779f4e55ebb09a2c7dd79cd519e11fca61f3299e015851378d9bb07f19"
+    }
+  ],
+  "previous_error": "RuntimeError('sftp> mkdir /home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648\\nsftp> mkdir /home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/OS341/arm64\\nremote mkdir \"/home/busta/armazenamento/HD-NTFS/HC-Final/GC/CANDIDATOS-PENDENTES-de7d1d1a5648/OS341/arm64\": No such file or directory\\n')"
+}

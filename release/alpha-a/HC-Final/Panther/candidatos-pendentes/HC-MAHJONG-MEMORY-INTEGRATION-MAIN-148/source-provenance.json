@@ -1,0 +1,6 @@
+{
+  "helper": "Panther B",
+  "source_manifest_sha256": "f8a907510baa8112e4e58f15c04a43879c9594d995a827818a30b4a48fef2a51",
+  "source_bundle_sha256": "39fc89c5e4aa960bf357b3a354ea3a5ac8386829ad8dca5ea2b89478e228544f",
+  "analysis": "adapted from Panther B, independently executed"
+}

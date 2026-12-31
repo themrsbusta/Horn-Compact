@@ -1,0 +1,9 @@
+config_version=4
+[application]
+config/name="HC Audio Lifecycle 144"
+run/main_scene="res://main.tscn"
+[rendering]
+quality/driver/driver_name="GLES2"
+[display]
+window/size/width=480
+window/size/height=800

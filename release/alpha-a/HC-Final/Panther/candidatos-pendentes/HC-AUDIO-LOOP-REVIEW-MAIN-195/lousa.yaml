@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "protocol": "MMAL-1.2-final",
+  "project": "Horn Compact",
+  "goal_id": "HC-ENGINEERING",
+  "sender": "Panther",
+  "sender_thread_id": "01a2bde4-3422-72e0-af30-698acdf6deee",
+  "recipient": "Calígula",
+  "task_id": "HC-AUDIO-LOOP-VALIDATION-195",
+  "state": "reviewed_with_stop_limitation",
+  "evidence": "review.json",
+  "limitations": [
+    "Parada estrita não demonstrada",
+    "Áudio digital Dummy, sem medição acústica ou Android físico"
+  ]
+}

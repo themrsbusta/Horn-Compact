@@ -1,0 +1,331 @@
+{
+  "format": "hc144-integration/1",
+  "profiles": {
+    "control": {
+      "cycles_verified": true,
+      "cases": {
+        "ogg-active": {
+          "codec": "ogg",
+          "mode": "active",
+          "passed": true,
+          "errors": [],
+          "frame_ms_p50": 18.181819468999997,
+          "frame_ms_p95": 18.181819468999997,
+          "stop_playing_nodes": [
+            4,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict_stop_zero": false,
+          "system_events_observed": 12,
+          "paused_node_max": 144,
+          "recovery_windows": {
+            "21": {
+              "max_bus_db": -23.581884,
+              "signal_observed": true
+            },
+            "50": {
+              "max_bus_db": -26.15962,
+              "signal_observed": true
+            },
+            "95": {
+              "max_bus_db": -27.359226,
+              "signal_observed": true
+            },
+            "140": {
+              "max_bus_db": -24.395655,
+              "signal_observed": true
+            }
+          },
+          "live_nodes_after_release": 0
+        },
+        "ogg-negative": {
+          "codec": "ogg",
+          "mode": "negative",
+          "passed": true,
+          "errors": [],
+          "frame_ms_p50": 18.055558205,
+          "frame_ms_p95": 18.181819468999997,
+          "stop_playing_nodes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict_stop_zero": true,
+          "system_events_observed": 12,
+          "paused_node_max": 0,
+          "recovery_windows": {},
+          "live_nodes_after_release": 0
+        },
+        "wav-active": {
+          "codec": "wav",
+          "mode": "active",
+          "passed": true,
+          "errors": [],
+          "frame_ms_p50": 18.055556342,
+          "frame_ms_p95": 19.139211625,
+          "stop_playing_nodes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict_stop_zero": true,
+          "system_events_observed": 12,
+          "paused_node_max": 144,
+          "recovery_windows": {
+            "21": {
+              "max_bus_db": -25.376108,
+              "signal_observed": true
+            },
+            "50": {
+              "max_bus_db": -26.240301,
+              "signal_observed": true
+            },
+            "95": {
+              "max_bus_db": -24.492125,
+              "signal_observed": true
+            },
+            "140": {
+              "max_bus_db": -26.630795,
+              "signal_observed": true
+            }
+          },
+          "live_nodes_after_release": 0
+        },
+        "wav-negative": {
+          "codec": "wav",
+          "mode": "negative",
+          "passed": true,
+          "errors": [],
+          "frame_ms_p50": 18.055556342,
+          "frame_ms_p95": 18.181819468999997,
+          "stop_playing_nodes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict_stop_zero": true,
+          "system_events_observed": 12,
+          "paused_node_max": 0,
+          "recovery_windows": {},
+          "live_nodes_after_release": 0
+        }
+      },
+      "passed": true
+    },
+    "lean": {
+      "cycles_verified": true,
+      "cases": {
+        "ogg-active": {
+          "codec": "ogg",
+          "mode": "active",
+          "passed": true,
+          "errors": [],
+          "frame_ms_p50": 18.055556342,
+          "frame_ms_p95": 18.181819468999997,
+          "stop_playing_nodes": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict_stop_zero": false,
+          "system_events_observed": 12,
+          "paused_node_max": 144,
+          "recovery_windows": {
+            "21": {
+              "max_bus_db": -23.581884,
+              "signal_observed": true
+            },
+            "50": {
+              "max_bus_db": -26.15962,
+              "signal_observed": true
+            },
+            "95": {
+              "max_bus_db": -25.918894,
+              "signal_observed": true
+            },
+            "140": {
+              "max_bus_db": -29.621254,
+              "signal_observed": true
+            }
+          },
+          "live_nodes_after_release": 0
+        },
+        "ogg-negative": {
+          "codec": "ogg",
+          "mode": "negative",
+          "passed": true,
+          "errors": [],
+          "frame_ms_p50": 18.055556342,
+          "frame_ms_p95": 18.181819468999997,
+          "stop_playing_nodes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict_stop_zero": true,
+          "system_events_observed": 12,
+          "paused_node_max": 0,
+          "recovery_windows": {},
+          "live_nodes_after_release": 0
+        },
+        "wav-active": {
+          "codec": "wav",
+          "mode": "active",
+          "passed": true,
+          "errors": [],
+          "frame_ms_p50": 18.055556342,
+          "frame_ms_p95": 18.74499768,
+          "stop_playing_nodes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict_stop_zero": true,
+          "system_events_observed": 12,
+          "paused_node_max": 144,
+          "recovery_windows": {
+            "21": {
+              "max_bus_db": -30.019297,
+              "signal_observed": true
+            },
+            "50": {
+              "max_bus_db": -27.592043,
+              "signal_observed": true
+            },
+            "95": {
+              "max_bus_db": -28.908728,
+              "signal_observed": true
+            },
+            "140": {
+              "max_bus_db": -29.220798,
+              "signal_observed": true
+            }
+          },
+          "live_nodes_after_release": 0
+        },
+        "wav-negative": {
+          "codec": "wav",
+          "mode": "negative",
+          "passed": true,
+          "errors": [],
+          "frame_ms_p50": 18.180999905,
+          "frame_ms_p95": 18.181819468999997,
+          "stop_playing_nodes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "strict_stop_zero": true,
+          "system_events_observed": 12,
+          "paused_node_max": 0,
+          "recovery_windows": {},
+          "live_nodes_after_release": 0
+        }
+      },
+      "passed": true
+    }
+  },
+  "limitations": [
+    "Android API 28 x86 AVD with ARMv7 translation; host audio disabled. Engine bus meters are not acoustic measurements.",
+    "Android pause/resume is exercised with active WAV players; Ogg and further pause/resume are simulated at engine level.",
+    "Stop and release are tested; OS process shutdown uses force-stop after capture."
+  ],
+  "passed": true
+}

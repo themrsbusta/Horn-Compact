@@ -1,0 +1,10 @@
+project: HC-ANDROID-DEX-KEEP-AUDIT-PANTHER-B-222
+task: OS222 auditoria JNI e regras
+volume: G:/
+scope: G:/Horn-Compact/HC-ANDROID-DEX-KEEP-AUDIT-PANTHER-B-222
+mode: review_only
+retention:
+  - Preservar inventário, regras propostas, código e hashes
+  - Preservar APKs e ferramentas de origem
+estimated_recoverable_bytes: 0
+approved_targets: []

@@ -1,0 +1,15 @@
+{
+  "bundle_sha256": "37e5a063494676b77631697ce384b7b806b1aed0a618cb90870b6cb33adbb4cf",
+  "apk_sha256": {
+    "os196.apk": "cde90b7f6ed91d4a04fe7626e94bf3805fd57a085bf02e7e4b6c01531dc469a3",
+    "os220.apk": "312c1bcbe7077cfb066df8289a297d83a330179828339c517f27d9a613594d02"
+  },
+  "static_stex_equal": true,
+  "dimensions": [
+    16,
+    16
+  ],
+  "pixel_decode": "Pillow 9.5.0",
+  "reason": "Payloads verificados via SSH em memoria; PNG original ausente na busca local",
+  "results": "visual-results/metrics.json"
+}

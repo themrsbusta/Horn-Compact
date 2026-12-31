@@ -207,9 +207,13 @@ def configure(env):
 
     # Link flags
 
+    # HC_ANDROID_16K: opt-in page alignment and static C++ runtime.
+    if os.environ.get("HC_ANDROID_16K") == "1":
+        env.Append(LINKFLAGS=["-Wl,-z,max-page-size=16384", "-static-libstdc++"])
+
     env.Append(LINKFLAGS="-Wl,--gc-sections -Wl,--no-undefined -Wl,-z,now".split())
     env.Append(LINKFLAGS="-Wl,-soname,libgodot_android.so")
 
     env.Prepend(CPPPATH=["#platform/android"])
     env.Append(CPPDEFINES=["ANDROID_ENABLED", "UNIX_ENABLED", "NO_FCNTL"])
-    env.Append(LIBS=["OpenSLES", "EGL", "GLESv3", "GLESv2", "android", "log", "z", "dl"])
+    env.Append(LIBS=["OpenSLES", "EGL", "GLESv2", "android", "log", "z", "dl"])

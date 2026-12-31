@@ -1,0 +1,88 @@
+{
+  "receipt": {
+    "apk_sha256": "730189b60e7552a2b704b19c8386eb1a24145c5e810427d48a43e7a71d61c9d6",
+    "install": "Performing Streamed Install\nSuccess",
+    "serial": "emulator-5582",
+    "start": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.panthera.hc.sdkconsumer/.GodotApp }\nStatus: ok\nActivity: com.panthera.hc.sdkconsumer/.GodotApp\nThisTime: 1500\nTotalTime: 1500\nWaitTime: 1528\nComplete"
+  },
+  "actual_cycles": [
+    {
+      "cycle": 1,
+      "pid": "6240",
+      "paused": {
+        "kind": "app_paused",
+        "time_us": 1918427,
+        "frame": 20,
+        "cycles": 0,
+        "snapshot": {
+          "playing_nodes": 144,
+          "paused_nodes": 144,
+          "bus_left_db": -26.10499
+        }
+      },
+      "resumed": {
+        "kind": "app_resumed",
+        "time_us": 2459538,
+        "frame": 20,
+        "cycles": 1,
+        "snapshot": {
+          "playing_nodes": 144,
+          "paused_nodes": 0,
+          "bus_left_db": -199.999985
+        }
+      }
+    },
+    {
+      "cycle": 2,
+      "pid": "6240",
+      "paused": {
+        "kind": "app_paused",
+        "time_us": 3001340,
+        "frame": 20,
+        "cycles": 1,
+        "snapshot": {
+          "playing_nodes": 144,
+          "paused_nodes": 144,
+          "bus_left_db": -28.434334
+        }
+      },
+      "resumed": {
+        "kind": "app_resumed",
+        "time_us": 3425844,
+        "frame": 20,
+        "cycles": 2,
+        "snapshot": {
+          "playing_nodes": 144,
+          "paused_nodes": 0,
+          "bus_left_db": -31.832176
+        }
+      }
+    },
+    {
+      "cycle": 3,
+      "pid": "6240",
+      "paused": {
+        "kind": "app_paused",
+        "time_us": 3787341,
+        "frame": 20,
+        "cycles": 2,
+        "snapshot": {
+          "playing_nodes": 144,
+          "paused_nodes": 144,
+          "bus_left_db": -28.092039
+        }
+      },
+      "resumed": {
+        "kind": "app_resumed",
+        "time_us": 4144268,
+        "frame": 20,
+        "cycles": 3,
+        "snapshot": {
+          "playing_nodes": 144,
+          "paused_nodes": 0,
+          "bus_left_db": -199.999985
+        }
+      }
+    }
+  ]
+}

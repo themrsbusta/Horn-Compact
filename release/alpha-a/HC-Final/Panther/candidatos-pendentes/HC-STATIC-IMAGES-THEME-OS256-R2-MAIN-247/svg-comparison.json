@@ -1,0 +1,84 @@
+{
+  "format": "hc-os256-svg/1",
+  "godot_sha256": "aa19acae5bbc67bd7b79e20328ae2d7e2c2bb8589a2934c43c9126d742f60c97",
+  "mode": "Godot 3.6 desktop Image.load, GLES2, no window",
+  "sources": {
+    "color": {
+      "path": "docs/agents/gc-c-231-lean-runtime/fixture/assets/color.svg",
+      "sha256": "4c8c9a436acd56e7470eb634a47935b4a455fb5224eccfa8fbf436586a3529ac"
+    },
+    "badge": {
+      "path": "benchmarks/mahjong36/sprite25d/assets/badge.svg",
+      "sha256": "10172fb18c85d091d21d5ac44f80ab9c4ce12e3568a80fae1cf8ded07d160134"
+    },
+    "floor": {
+      "path": "benchmarks/mahjong36/sprite25d/assets/floor.svg",
+      "sha256": "08362f1fb7cb77da743750c4c2e23dc70908045ad433128c88e09c1cab150503"
+    },
+    "os196.apk": {
+      "path": "assets/.import/color.svg-f7fc9c9aabb8e60cf5527b01ada85013.stex",
+      "sha256": "5aff37c91a802f03bd8609b14a361f88da6fcaf7d9944e2c732fce87f061f640"
+    },
+    "os220.apk": {
+      "path": "assets/.import/color.svg-f7fc9c9aabb8e60cf5527b01ada85013.stex",
+      "sha256": "5aff37c91a802f03bd8609b14a361f88da6fcaf7d9944e2c732fce87f061f640"
+    }
+  },
+  "renders": {
+    "color": {
+      "size": [
+        16,
+        16
+      ],
+      "rgba_sha256": "71148323d8ad159544cac46b2d6af8d0ac8a899617d14cf354fa1a7401814eb1",
+      "rgba8_bytes": 1024,
+      "alpha_zero": 0,
+      "alpha_partial": 0,
+      "alpha_opaque": 256,
+      "fixed_rgba_sha256": "71148323d8ad159544cac46b2d6af8d0ac8a899617d14cf354fa1a7401814eb1",
+      "fix_changes_bytes": 0,
+      "os196.apk": {
+        "different_pixels": 0,
+        "fixed_different_pixels": 0,
+        "mean_absolute_channel_error": 0.0,
+        "imported_rgba_sha256": "71148323d8ad159544cac46b2d6af8d0ac8a899617d14cf354fa1a7401814eb1"
+      },
+      "os220.apk": {
+        "different_pixels": 0,
+        "fixed_different_pixels": 0,
+        "mean_absolute_channel_error": 0.0,
+        "imported_rgba_sha256": "71148323d8ad159544cac46b2d6af8d0ac8a899617d14cf354fa1a7401814eb1"
+      }
+    },
+    "badge": {
+      "size": [
+        96,
+        64
+      ],
+      "rgba_sha256": "753bb4570a1a063359551956c0ae365a5693b520024ece6eb68933b512674fa6",
+      "rgba8_bytes": 24576,
+      "alpha_zero": 0,
+      "alpha_partial": 0,
+      "alpha_opaque": 6144,
+      "fixed_rgba_sha256": "753bb4570a1a063359551956c0ae365a5693b520024ece6eb68933b512674fa6",
+      "fix_changes_bytes": 0
+    },
+    "floor": {
+      "size": [
+        800,
+        480
+      ],
+      "rgba_sha256": "81ad70aff94d291404c7ce38e451cb3570f3705239457c0b9e3c5d4bc0b547ca",
+      "rgba8_bytes": 1536000,
+      "alpha_zero": 0,
+      "alpha_partial": 0,
+      "alpha_opaque": 384000,
+      "fixed_rgba_sha256": "81ad70aff94d291404c7ce38e451cb3570f3705239457c0b9e3c5d4bc0b547ca",
+      "fix_changes_bytes": 0
+    }
+  },
+  "limits": [
+    "Sem Android, medição de RAM/CPU/GPU ou teste em jogo.",
+    "badge e floor não possuem correspondência STEX verificada na OS239."
+  ]
+}

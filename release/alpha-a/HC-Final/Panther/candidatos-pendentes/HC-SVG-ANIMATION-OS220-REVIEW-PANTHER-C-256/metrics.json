@@ -1,0 +1,1456 @@
+{
+  "animations": {
+    "east": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "north": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "south": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "west": [
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "archive_sha256": "5a5b88b3a6e85f5a7f1b575362a8b48fe7c0f7e4f0b471604be3d9504fcb49e7",
+  "atlas_regions": [
+    [
+      0,
+      0,
+      64,
+      64
+    ],
+    [
+      64,
+      0,
+      64,
+      64
+    ],
+    [
+      128,
+      0,
+      64,
+      64
+    ],
+    [
+      192,
+      0,
+      64,
+      64
+    ],
+    [
+      0,
+      64,
+      64,
+      64
+    ],
+    [
+      64,
+      64,
+      64,
+      64
+    ],
+    [
+      128,
+      64,
+      64,
+      64
+    ],
+    [
+      192,
+      64,
+      64,
+      64
+    ],
+    [
+      0,
+      128,
+      64,
+      64
+    ],
+    [
+      64,
+      128,
+      64,
+      64
+    ],
+    [
+      128,
+      128,
+      64,
+      64
+    ],
+    [
+      192,
+      128,
+      64,
+      64
+    ],
+    [
+      0,
+      192,
+      64,
+      64
+    ],
+    [
+      64,
+      192,
+      64,
+      64
+    ],
+    [
+      128,
+      192,
+      64,
+      64
+    ],
+    [
+      192,
+      192,
+      64,
+      64
+    ]
+  ],
+  "event_trace": [
+    [
+      0,
+      0,
+      "start"
+    ],
+    [
+      250,
+      0,
+      "quarter"
+    ],
+    [
+      1000,
+      0,
+      "end"
+    ],
+    [
+      1000,
+      1,
+      "start"
+    ],
+    [
+      1250,
+      1,
+      "quarter"
+    ],
+    [
+      2000,
+      1,
+      "end"
+    ]
+  ],
+  "floor_elements": {
+    "polygon": 81,
+    "rect": 3,
+    "svg": 1
+  },
+  "format": "hc256-vector-review/1",
+  "frames": [
+    {
+      "linear": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "linear_alpha": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "ms": 0,
+      "nearest": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "opacity_negative": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "pose": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "sha256": {
+        "linear": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "nearest": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409"
+      },
+      "sprite_frame": 0,
+      "sprite_regions": {
+        "east": [
+          0,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          0,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          0,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          11,
+          14,
+          85,
+          53
+        ],
+        "divergent_pixels": 388,
+        "max_error": 137
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          11,
+          34,
+          85,
+          53
+        ],
+        "divergent_pixels": 38,
+        "max_error": 4
+      },
+      "ms": 125,
+      "nearest": {
+        "bbox_xyxy": [
+          11,
+          32,
+          85,
+          53
+        ],
+        "divergent_pixels": 78,
+        "max_error": 172
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          11,
+          34,
+          85,
+          53
+        ],
+        "divergent_pixels": 38,
+        "max_error": 7
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          37,
+          27,
+          59,
+          39
+        ],
+        "divergent_pixels": 146,
+        "max_error": 5
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          1,
+          0,
+          95,
+          63
+        ],
+        "divergent_pixels": 4478,
+        "max_error": 7
+      },
+      "pose": [
+        0.515625,
+        0.171875,
+        0.9892578125,
+        0.97421875
+      ],
+      "sha256": {
+        "linear": "bf6fb7d6de505c03b700f9bd0e10dd19fbcb7bb505e52c9ebcccd220b4137fa7",
+        "nearest": "3da0a167165098d1ca96c278d2821114d159a5a8cc1bf200dba1effee7dce183",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "cff51a07e46c3706f527cd539436be47668950ce3765f76372b347cde211f6de"
+      },
+      "sprite_frame": 1,
+      "sprite_regions": {
+        "east": [
+          64,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          64,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          64,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 444,
+        "max_error": 177
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          12,
+          14,
+          84,
+          52
+        ],
+        "divergent_pixels": 362,
+        "max_error": 129
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          12,
+          16,
+          84,
+          52
+        ],
+        "divergent_pixels": 108,
+        "max_error": 15
+      },
+      "ms": 250,
+      "nearest": {
+        "bbox_xyxy": [
+          12,
+          18,
+          84,
+          52
+        ],
+        "divergent_pixels": 76,
+        "max_error": 151
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          12,
+          18,
+          84,
+          52
+        ],
+        "divergent_pixels": 38,
+        "max_error": 22
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          2,
+          1,
+          94,
+          62
+        ],
+        "divergent_pixels": 5612,
+        "max_error": 16
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          2,
+          1,
+          94,
+          62
+        ],
+        "divergent_pixels": 4246,
+        "max_error": 24
+      },
+      "pose": [
+        1.875,
+        0.625,
+        0.9609375,
+        0.90625
+      ],
+      "sha256": {
+        "linear": "4883ba19e0c36d4c576ec1caec64978d31ff970316c0515fc1b06b98785ef1aa",
+        "nearest": "4d9787009cb0434c594336e71d5300842ea8b8f51e032fb57cfaf95c04a2efdb",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "3540ad87fbd93fae4138acbb5630eeba5ce8e2420282490175c14b04fa760bdc"
+      },
+      "sprite_frame": 2,
+      "sprite_regions": {
+        "east": [
+          128,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          128,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          128,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          128,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 6144,
+        "max_error": 167
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          13,
+          14,
+          83,
+          50
+        ],
+        "divergent_pixels": 338,
+        "max_error": 116
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          13,
+          14,
+          83,
+          50
+        ],
+        "divergent_pixels": 154,
+        "max_error": 38
+      },
+      "ms": 375,
+      "nearest": {
+        "bbox_xyxy": [
+          13,
+          16,
+          83,
+          47
+        ],
+        "divergent_pixels": 68,
+        "max_error": 124
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          13,
+          16,
+          83,
+          47
+        ],
+        "divergent_pixels": 58,
+        "max_error": 39
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          4,
+          1,
+          92,
+          60
+        ],
+        "divergent_pixels": 5192,
+        "max_error": 29
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          4,
+          1,
+          92,
+          60
+        ],
+        "divergent_pixels": 4616,
+        "max_error": 48
+      },
+      "pose": [
+        3.796875,
+        1.265625,
+        0.9208984375,
+        0.81015625
+      ],
+      "sha256": {
+        "linear": "b2972b9525abcefc3f985ccab3f0636f66ee30726a9d88d63313db7a3a773bfb",
+        "nearest": "73786feeeb403a0279a19d206f08e7756a57d297aede395d10496ef43729d6c2",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "e4ec0b2aa3beea1d432beb0cbe4b750686f85aa3bc23e38b209840a957645574"
+      },
+      "sprite_frame": 3,
+      "sprite_regions": {
+        "east": [
+          192,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          192,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          192,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          192,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 6144,
+        "max_error": 153
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          15,
+          14,
+          81,
+          48
+        ],
+        "divergent_pixels": 294,
+        "max_error": 78
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          15,
+          14,
+          81,
+          49
+        ],
+        "divergent_pixels": 184,
+        "max_error": 39
+      },
+      "ms": 500,
+      "nearest": {
+        "bbox_xyxy": [
+          15,
+          14,
+          81,
+          48
+        ],
+        "divergent_pixels": 55,
+        "max_error": 106
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          15,
+          14,
+          81,
+          48
+        ],
+        "divergent_pixels": 55,
+        "max_error": 53
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          6,
+          2,
+          90,
+          58
+        ],
+        "divergent_pixels": 4704,
+        "max_error": 45
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          6,
+          2,
+          90,
+          58
+        ],
+        "divergent_pixels": 4585,
+        "max_error": 76
+      },
+      "pose": [
+        6.0,
+        2.0,
+        0.875,
+        0.7
+      ],
+      "sha256": {
+        "linear": "a5d849b68b274a091bd07f994afab60fa83eb8b6fd1c3f11696d315069b2be4f",
+        "nearest": "6c68963c1b38d1a93677b58e942c07e9a5ff36cbe50f66305da35059a855a80d",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "75efe04e3a4424872ed913214aebbd78802dc9892858fa7eb30393587cf99d36"
+      },
+      "sprite_frame": 0,
+      "sprite_regions": {
+        "east": [
+          0,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          0,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          0,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 6144,
+        "max_error": 151
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          45
+        ],
+        "divergent_pixels": 182,
+        "max_error": 67
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          18,
+          14,
+          78,
+          46
+        ],
+        "divergent_pixels": 202,
+        "max_error": 51
+      },
+      "ms": 750,
+      "nearest": {
+        "bbox_xyxy": [
+          20,
+          14,
+          76,
+          44
+        ],
+        "divergent_pixels": 52,
+        "max_error": 82
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          20,
+          14,
+          76,
+          44
+        ],
+        "divergent_pixels": 52,
+        "max_error": 64
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          10,
+          3,
+          86,
+          54
+        ],
+        "divergent_pixels": 3876,
+        "max_error": 85
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          10,
+          3,
+          86,
+          54
+        ],
+        "divergent_pixels": 3876,
+        "max_error": 129
+      },
+      "pose": [
+        10.125,
+        3.375,
+        0.7890625,
+        0.49375
+      ],
+      "sha256": {
+        "linear": "d6e70773c52e201febff4f560efd07d3fd668ac6411ad25eb9299a5806775abf",
+        "nearest": "f4b36b6e29358d0359743ad8b6468514275dfbee513bd72e0a17c85a85083858",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "aec7627d40eb552c31718b8ed36f6eddf45d14b60f042a4d23269e84b984efc5"
+      },
+      "sprite_frame": 2,
+      "sprite_regions": {
+        "east": [
+          128,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          128,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          128,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          128,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 6144,
+        "max_error": 203
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          44
+        ],
+        "divergent_pixels": 200,
+        "max_error": 68
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          44
+        ],
+        "divergent_pixels": 212,
+        "max_error": 61
+      },
+      "ms": 999,
+      "nearest": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          43
+        ],
+        "divergent_pixels": 46,
+        "max_error": 70
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          43
+        ],
+        "divergent_pixels": 46,
+        "max_error": 61
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          12,
+          4,
+          84,
+          52
+        ],
+        "divergent_pixels": 3456,
+        "max_error": 105
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          12,
+          4,
+          84,
+          52
+        ],
+        "divergent_pixels": 3456,
+        "max_error": 153
+      },
+      "pose": [
+        11.999964024,
+        3.9999880080000003,
+        0.7500007495,
+        0.4000017988
+      ],
+      "sha256": {
+        "linear": "6cb01a3396a8681d376c434ff56cba8d5e2b9f1f5b147dbf380ed335d6355094",
+        "nearest": "e6957e2146cdc62ea5caa39f19a737f30c1fbbbec4d40c2b8ffd133c658d266d",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "78dee761e6103411b1ada7467455b7aa7301da3b04e1ab771d3519c47cef05ef"
+      },
+      "sprite_frame": 3,
+      "sprite_regions": {
+        "east": [
+          192,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          192,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          192,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          192,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 6144,
+        "max_error": 204
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "linear_alpha": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "ms": 1000,
+      "nearest": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "opacity_negative": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      },
+      "pose": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "sha256": {
+        "linear": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "nearest": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409"
+      },
+      "sprite_frame": 0,
+      "sprite_regions": {
+        "east": [
+          0,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          0,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          0,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          11,
+          14,
+          85,
+          53
+        ],
+        "divergent_pixels": 388,
+        "max_error": 137
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          11,
+          34,
+          85,
+          53
+        ],
+        "divergent_pixels": 38,
+        "max_error": 4
+      },
+      "ms": 1125,
+      "nearest": {
+        "bbox_xyxy": [
+          11,
+          32,
+          85,
+          53
+        ],
+        "divergent_pixels": 78,
+        "max_error": 172
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          11,
+          34,
+          85,
+          53
+        ],
+        "divergent_pixels": 38,
+        "max_error": 7
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          37,
+          27,
+          59,
+          39
+        ],
+        "divergent_pixels": 146,
+        "max_error": 5
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          1,
+          0,
+          95,
+          63
+        ],
+        "divergent_pixels": 4478,
+        "max_error": 7
+      },
+      "pose": [
+        0.515625,
+        0.171875,
+        0.9892578125,
+        0.97421875
+      ],
+      "sha256": {
+        "linear": "bf6fb7d6de505c03b700f9bd0e10dd19fbcb7bb505e52c9ebcccd220b4137fa7",
+        "nearest": "3da0a167165098d1ca96c278d2821114d159a5a8cc1bf200dba1effee7dce183",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "cff51a07e46c3706f527cd539436be47668950ce3765f76372b347cde211f6de"
+      },
+      "sprite_frame": 1,
+      "sprite_regions": {
+        "east": [
+          64,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          64,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          64,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 444,
+        "max_error": 177
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          15,
+          14,
+          81,
+          48
+        ],
+        "divergent_pixels": 294,
+        "max_error": 78
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          15,
+          14,
+          81,
+          49
+        ],
+        "divergent_pixels": 184,
+        "max_error": 39
+      },
+      "ms": 1500,
+      "nearest": {
+        "bbox_xyxy": [
+          15,
+          14,
+          81,
+          48
+        ],
+        "divergent_pixels": 55,
+        "max_error": 106
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          15,
+          14,
+          81,
+          48
+        ],
+        "divergent_pixels": 55,
+        "max_error": 53
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          6,
+          2,
+          90,
+          58
+        ],
+        "divergent_pixels": 4704,
+        "max_error": 45
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          6,
+          2,
+          90,
+          58
+        ],
+        "divergent_pixels": 4585,
+        "max_error": 76
+      },
+      "pose": [
+        6.0,
+        2.0,
+        0.875,
+        0.7
+      ],
+      "sha256": {
+        "linear": "a5d849b68b274a091bd07f994afab60fa83eb8b6fd1c3f11696d315069b2be4f",
+        "nearest": "6c68963c1b38d1a93677b58e942c07e9a5ff36cbe50f66305da35059a855a80d",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "75efe04e3a4424872ed913214aebbd78802dc9892858fa7eb30393587cf99d36"
+      },
+      "sprite_frame": 0,
+      "sprite_regions": {
+        "east": [
+          0,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          0,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          0,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 6144,
+        "max_error": 151
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          44
+        ],
+        "divergent_pixels": 200,
+        "max_error": 68
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          44
+        ],
+        "divergent_pixels": 212,
+        "max_error": 61
+      },
+      "ms": 1999,
+      "nearest": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          43
+        ],
+        "divergent_pixels": 46,
+        "max_error": 70
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          19,
+          14,
+          77,
+          43
+        ],
+        "divergent_pixels": 46,
+        "max_error": 61
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          12,
+          4,
+          84,
+          52
+        ],
+        "divergent_pixels": 3456,
+        "max_error": 105
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          12,
+          4,
+          84,
+          52
+        ],
+        "divergent_pixels": 3456,
+        "max_error": 153
+      },
+      "pose": [
+        11.999964024,
+        3.9999880080000003,
+        0.7500007495,
+        0.4000017988
+      ],
+      "sha256": {
+        "linear": "6cb01a3396a8681d376c434ff56cba8d5e2b9f1f5b147dbf380ed335d6355094",
+        "nearest": "e6957e2146cdc62ea5caa39f19a737f30c1fbbbec4d40c2b8ffd133c658d266d",
+        "step_negative": "2547631f13e3486000b3c67a526eb59b341034aeccd358d2dbec9762e59de409",
+        "vector": "78dee761e6103411b1ada7467455b7aa7301da3b04e1ab771d3519c47cef05ef"
+      },
+      "sprite_frame": 3,
+      "sprite_regions": {
+        "east": [
+          192,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          192,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          192,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          192,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": [
+          0,
+          0,
+          96,
+          64
+        ],
+        "divergent_pixels": 6144,
+        "max_error": 204
+      }
+    },
+    {
+      "linear": {
+        "bbox_xyxy": [
+          19,
+          14,
+          76,
+          44
+        ],
+        "divergent_pixels": 190,
+        "max_error": 70
+      },
+      "linear_alpha": {
+        "bbox_xyxy": [
+          19,
+          14,
+          76,
+          44
+        ],
+        "divergent_pixels": 212,
+        "max_error": 61
+      },
+      "ms": 2000,
+      "nearest": {
+        "bbox_xyxy": [
+          19,
+          14,
+          75,
+          42
+        ],
+        "divergent_pixels": 44,
+        "max_error": 70
+      },
+      "nearest_alpha": {
+        "bbox_xyxy": [
+          19,
+          14,
+          75,
+          42
+        ],
+        "divergent_pixels": 44,
+        "max_error": 61
+      },
+      "opacity_negative": {
+        "bbox_xyxy": [
+          12,
+          4,
+          84,
+          52
+        ],
+        "divergent_pixels": 3456,
+        "max_error": 105
+      },
+      "opacity_negative_alpha": {
+        "bbox_xyxy": [
+          12,
+          4,
+          84,
+          52
+        ],
+        "divergent_pixels": 3456,
+        "max_error": 153
+      },
+      "pose": [
+        12.0,
+        4.0,
+        0.75,
+        0.4
+      ],
+      "sha256": {
+        "linear": "6cb01a3396a8681d376c434ff56cba8d5e2b9f1f5b147dbf380ed335d6355094",
+        "nearest": "9f5ed80f0a1ef46b775e8500135b5f2192e8ba1bacdb2d2e2ed4fb1056be5d6d",
+        "step_negative": "09c4051353d55a99f8797086e5a37e1269943068b2db0306968a5376e09d5eec",
+        "vector": "09c4051353d55a99f8797086e5a37e1269943068b2db0306968a5376e09d5eec"
+      },
+      "sprite_frame": 0,
+      "sprite_regions": {
+        "east": [
+          0,
+          128,
+          64,
+          64
+        ],
+        "north": [
+          0,
+          64,
+          64,
+          64
+        ],
+        "south": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "west": [
+          0,
+          192,
+          64,
+          64
+        ]
+      },
+      "step_negative": {
+        "bbox_xyxy": null,
+        "divergent_pixels": 0,
+        "max_error": 0
+      }
+    }
+  ],
+  "os252_helper_sha256": "e87cbe85e4867f4b22b759962e171bee2c737b1351550c2ee69e14c2be275eaf",
+  "os252_manifest_sha256": "2a83e73ccfbd6fb199a9b616e3a00f4f4714378506cbc95d38a3ad79f9f1ac7e",
+  "partition_invariant": true,
+  "runtime_executed": false,
+  "sheets": {
+    "sheet-0.png": "e2d0300d9bd4e0ac316664531ff328d9690a972eea63ac6896757c2cb854b8ec",
+    "sheet-6.png": "15ba9ca485ecb69b34178fe090258c05e47abf905582430423e9631733ec8e24"
+  },
+  "source_sha256": {
+    "benchmarks/mahjong36/sprite25d/assets/actor_frames.tres": "cd40640ac3333e967b1b0da988bad31ca67c7a3963304de30e00cbf7b5d42e2d",
+    "benchmarks/mahjong36/sprite25d/assets/badge.svg": "10172fb18c85d091d21d5ac44f80ab9c4ce12e3568a80fae1cf8ded07d160134",
+    "benchmarks/mahjong36/sprite25d/assets/floor.svg": "08362f1fb7cb77da743750c4c2e23dc70908045ad433128c88e09c1cab150503",
+    "docs/vector-android-ab-verification.json": "6fb5a7f57603c138db575fe79ab6a0f659b31f059d98032192b7e217c74c6d41",
+    "engine/addons/hc_anim/player.gd": "6043289f0e8bc1d082c1e21a57a79da618c636a3dc5de560df622b87b9fc0eeb",
+    "engine/addons/hc_anim/scheduler.gd": "c25769767bd9fd3d2dbe311537fb0fd2328f92da4fab409a189b55573618f008",
+    "engine/addons/hc_anim/sprite_renderer.gd": "018c9ef47ba9da23ec96e1e05220e79a9ba6fca014b8a0999739fa564b39f3fb",
+    "engine/addons/hc_anim/timeline.gd": "0b17b1a6a9c17e5af58a4339d157822516add5178cef2e312aae929082fafd6a",
+    "engine/addons/hc_anim/vector_player.gd": "82e56f7b8920736e140d996f11081c2a25f4848f275b5f69b4c4a759d5db4146"
+  },
+  "threshold_per_channel": 3
+}

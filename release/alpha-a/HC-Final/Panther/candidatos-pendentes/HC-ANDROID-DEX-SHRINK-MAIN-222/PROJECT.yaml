@@ -1,0 +1,15 @@
+project: HC-ANDROID-DEX-SHRINK-MAIN-222
+task: HC-ANDROID-DEX-SHRINK-222
+owner: Panther
+purpose: Redução opt-in de metadados DEX e validação de perfis AndroidX
+entrypoints:
+  transform: transform.py
+  build: build.py
+  verify: verify_pair.py
+  profile_tests: test_profile.py
+outputs: results
+documentation: README.md
+cleanup: cleanup.yaml
+seal: SHA256SUMS
+publication: Somente armazenamento privado do projeto
+runtime_android: NAO_VERIFICADO

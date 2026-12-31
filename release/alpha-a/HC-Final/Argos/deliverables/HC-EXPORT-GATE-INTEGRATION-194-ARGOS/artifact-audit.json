@@ -1,0 +1,166 @@
+{
+  "format": "hc-export-gate-audit/194",
+  "task_id": "HC-EXPORT-GATE-INTEGRATION-194",
+  "status": "completed_with_findings",
+  "source": {
+    "os189_bundle": {
+      "path": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-PROFILE-PREFLIGHT-189-1d07ca5853d65d51-3c7d435e.zip",
+      "bytes": 79298,
+      "sha256": "1d07ca5853d65d511cf40a775ec056dbaa5290b1862ffc066b2d3e164b2f8096",
+      "zip_members": 34,
+      "crc": "passed",
+      "manifest_payloads": 33,
+      "runtime_manifest_check": "complete_member_set_bytes_and_sha256"
+    },
+    "profiles": {
+      "173": {
+        "bundle_path": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-CANVAS-NO-FREETYPE-173-09b29b11f3093f6b-b8983537.zip",
+        "bundle_bytes": 5380126,
+        "bundle_sha256": "09b29b11f3093f6b9a4b30bf61117bc5b914aeddb61e28d383151351fa65aeaf",
+        "member": "profiles/godot36-hc-canvas-no-freetype-173.py",
+        "member_sha256": "93441a709180c5519a840e1ca6c3f593db7ba000122c34e531dfc3c0f783e821",
+        "policy": {
+          "freetype": false,
+          "regex": true,
+          "webp": false
+        }
+      },
+      "181": {
+        "bundle_path": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-CANVAS-NO-REGEX-181-255cd73077666c39-24662aeb.zip",
+        "bundle_bytes": 5280865,
+        "bundle_sha256": "255cd73077666c39a60bf931c15564bc950edb8ef6dbaea9c6825245bdc5be8b",
+        "member": "profiles/godot36-hc-canvas-no-regex-181.py",
+        "member_sha256": "b413709e5f8726bf1c80dec5dda0bbed5b978fff82677cf600d2a4e4a46f9f7e",
+        "policy": {
+          "freetype": false,
+          "regex": false,
+          "webp": false
+        }
+      }
+    },
+    "originals_modified": false,
+    "project_wrappers_modified": []
+  },
+  "integration": {
+    "file": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS/export_gate.py",
+    "default_mode": "exact argv passthrough; no preflight or option rewrite",
+    "strict_project_binding": "Checks the explicit Godot --path/-p against the preflighted directory; rejects mismatch/multiple paths. If omitted, child cwd is set to the preflighted directory.",
+    "mode_detection": "Strict is selected only when --hc-strict is argv[0]; later identical child arguments remain passthrough data.",
+    "driver_binding_limit": "Strict mode accepts only executable basenames matching the Godot CLI naming pattern. A custom build script that ignores cwd and hardcodes its own ROOT/app project is rejected and needs a driver-specific adapter.",
+    "engine_identity_limit": "The invoked executable/templates are not hash-pinned, so the gate does not prove the engine binary was built from profile 173/181.",
+    "source_mutation_limit": "Project files are not frozen between static preflight and engine reads; concurrent changes remain possible.",
+    "strict_order": [
+      "verify pinned inputs",
+      "run OS189 source preflight",
+      "start export/package/sign command only on certified_subset"
+    ],
+    "selected_insertion_point": "Before a direct Godot CLI export command with the preflighted project bound through --path/-p or cwd; custom build scripts require their own adapter. The bundled clean game.zip is not_certified by OS189 certify mode when project.binary is treated as opaque.",
+    "observed_export_zip_limit": "OS189 clean fixture project + clean.zip returns not_certified with certify=true; post-ZIP certification is not currently a viable passing path.",
+    "strict_acceptance": "status == certified_subset and rejected/unverified are empty",
+    "return_codes": {
+      "passed_child": 0,
+      "preflight_rejected": 1,
+      "indeterminate_or_invalid_or_child_launch_failure": 2,
+      "child_nonzero": "propagated"
+    },
+    "report": "deterministic JSON; exclusive creation; no overwrite; stores executable basename and argv count rather than raw args to avoid recording signing passwords",
+    "local_input_path_policy": "bundle inputs must be local regular files without symlink ancestors",
+    "runtime_staging": "TemporaryDirectory is cleaned on normal exit and on any __enter__ failure",
+    "preflight_exception_mapping": "Includes zlib.error from PNG deflate inspection in the structured indeterminate result",
+    "profile_resolution_limit": "Pinned profile hash and AST capability flags are checked; the live OS163 SCons resolver is not executed."
+  },
+  "tests": {
+    "file": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS/test_export_gate.py",
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B test_export_gate.py",
+    "passed": 17,
+    "failed": 0,
+    "cases": [
+      "default exact argv passthrough without loading preflight, including a same-named flag in child argv",
+      "valid OS189 clean fixture under profile 181",
+      "valid OS189 clean fixture under profile 173",
+      "prohibited capability blocks package command",
+      "WebP STEX blocks package command",
+      "indeterminate opaque fixture blocks package command",
+      "missing project path blocks package command",
+      "mismatched export project path blocks package command",
+      "symlinked OS189 bundle path blocks package command",
+      "clean project.binary in OS189 export ZIP remains not_certified",
+      "report bytes deterministic across repeated runs",
+      "real child exit code 7 propagated and recorded",
+      "missing child executable is recorded after a passing preflight and returns 2",
+      "signing secret argument is passed unchanged but absent from report",
+      "OS189 zlib.error becomes an indeterminate report and blocks child",
+      "non-Godot executable is rejected before child invocation",
+      "PreflightRuntime cleans temporary staging directory when OS189 module import fails"
+    ],
+    "godot_or_android_executed": false,
+    "original_apks_modified": false,
+    "run_observed": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B test_export_gate.py",
+      "result": "Ran 17 tests in 2.056s; OK",
+      "duration_seconds": 2.056,
+      "executed_by": "Argos B",
+      "godot_or_android_executed": false
+    },
+    "regression_test": {
+      "name": "test_runtime_cleans_temp_directory_when_import_fails",
+      "failure_injection": "unittest.mock patches importlib.util.module_from_spec to raise synthetic ImportError after the runtime has created the temporary directory and staged members",
+      "assertions": [
+        "ImportError propagates",
+        "temporary directory path no longer exists",
+        "runtime._temp is None"
+      ],
+      "external_dependencies": []
+    },
+    "test_file_bytes": 12695,
+    "test_file_sha256": "9f6201f9444815eec3328cb4e37a24685e82b83a270352a32e71e0d510420139"
+  },
+  "parallel_audits": {
+    "B": {
+      "task": "HC-EXPORT-GATE-INTEGRATION-194-B-DEPENDENCY-CLOSURE",
+      "status": "completed",
+      "report": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS-B-DEPENDENCIES/Report.md",
+      "artifact_audit": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS-B-DEPENDENCIES/artifact-audit.json"
+    },
+    "B_policy_review": {
+      "task": "HC-EXPORT-GATE-INTEGRATION-194-B-POLICY-ADAPTER-REVIEW",
+      "status": "completed",
+      "reviewed_code_sha256": "695a9ea7e24bcf8d614bd3ebe967b1a75a95c53edfb920b60aa62798b236149b",
+      "report": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS-B-POLICY-REVIEW/Report.md",
+      "report_sha256": "2a36d4b4ff2d96ed04ea126ef33d490dbe241e373d78384ef5d1b245b85ea09a",
+      "artifact_audit": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS-B-POLICY-REVIEW/artifact-audit.json",
+      "artifact_audit_sha256": "99d70459df4f10cf647d67c369b4cc9456d6c3c751ad2a20a198aaf615110150",
+      "scope_note": "The reviewed export_gate.py hash matches the final code. The review preceded the additional test and its report/audit count update; C reviewed the final complete snapshot."
+    },
+    "C_independent_review": {
+      "task": "HC-EXPORT-GATE-INTEGRATION-194-C-FINAL-INDEPENDENT-REVIEW",
+      "status": "completed",
+      "report": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS-C-REVIEW/Report.md",
+      "report_sha256": "24343b0624d9a833aabc25063e352a5b0644e56ef0e2d442bd35f5dc2f2c1f68",
+      "artifact_audit": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS-C-REVIEW/artifact-audit.json",
+      "artifact_audit_sha256": "cac1712810c30f81da60aded746e69f8fe311948a8eb63b343d8842d0157507b",
+      "finding": "C found no policy or test-count divergence; the stale in_progress metadata observed in its snapshot was reconciled in this final metadata update."
+    },
+    "C": {
+      "task": "HC-EXPORT-GATE-INTEGRATION-194-C-EXPORT-FLOW-AUDIT",
+      "status": "completed",
+      "report": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS-C-FLOW/Report.md",
+      "report_sha256": "9ed06df8a487e0258992258e92b4eded57b8f0cfd98a93f5c171d0bb6e6416dd",
+      "artifact_audit": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-EXPORT-GATE-INTEGRATION-194-ARGOS-C-FLOW/artifact-audit.json",
+      "artifact_audit_sha256": "2736de678e74755a645431473bf9d5641921944f40db0ce72e9371d7b388d1e5"
+    }
+  },
+  "deliverables": [
+    "Report.md",
+    "artifact-audit.json",
+    "export_gate.py",
+    "test_export_gate.py",
+    "cleanup.yaml",
+    "SHA256SUMS"
+  ],
+  "final_review": {
+    "status": "completed_with_findings",
+    "metadata_reconciled_after_independent_review": true,
+    "code_or_tests_changed_after_17_test_run": false
+  }
+}

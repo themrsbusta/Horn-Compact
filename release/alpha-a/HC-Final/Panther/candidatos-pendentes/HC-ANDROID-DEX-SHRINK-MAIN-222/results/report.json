@@ -1,0 +1,70 @@
+{
+  "artifacts": {
+    "control": {
+      "alignment_verified": true,
+      "bytes": 7477422,
+      "certificate_sha256": "9ebe55ba91899d67301f8088f09283588a17c506519332d2f8219795ec19c027",
+      "dex_bytes": 5008024,
+      "manifest_decoded": true,
+      "other_entries_identical_except_profile": true,
+      "sha256": "3f6e0fbd8a5fb3010513630b675c3a57fe115a83b4ccf629a8f9a20f17f5e8e5",
+      "signature_verified": true
+    },
+    "opt-in": {
+      "alignment_verified": true,
+      "bytes": 7326484,
+      "certificate_sha256": "9ebe55ba91899d67301f8088f09283588a17c506519332d2f8219795ec19c027",
+      "dex_bytes": 4874748,
+      "manifest_decoded": true,
+      "other_entries_identical_except_profile": true,
+      "sha256": "04ce8b2a5192fb1b782c17f79a67237ca4b14c8ee34c6d3eb33f20f250707064",
+      "signature_verified": true
+    }
+  },
+  "candidate": {
+    "bytes": 4874748,
+    "code_items": 25311,
+    "debug_items": 0,
+    "defined_classes": 3723,
+    "defined_fields": 8909,
+    "defined_methods": 26362,
+    "method_ids": 32491,
+    "native_methods": 36,
+    "sha256": "e8e2f07cd4c9d69cfa7dfa188255c53598fb80c8894f21d091a1f8ab6581e064",
+    "strings": 33092
+  },
+  "canonical_disassembly_identical": true,
+  "class_contract_identical": true,
+  "format": "hc222-dex/1",
+  "limitations": [
+    "Test certificate differs from the original signer.",
+    "No Android device or emulator runtime validation.",
+    "Full class shrinking and obfuscation require original Java classfiles or sources."
+  ],
+  "mode": "strip-debug",
+  "modified_instruction_rejected": true,
+  "opt_in": true,
+  "original": {
+    "bytes": 5008024,
+    "code_items": 25311,
+    "debug_items": 19846,
+    "defined_classes": 3723,
+    "defined_fields": 8909,
+    "defined_methods": 26362,
+    "method_ids": 32491,
+    "native_methods": 36,
+    "sha256": "f44057125b2ac0a4741aec50670d4715284a105284e8cee8b8e91d9247a9d3b5",
+    "strings": 33094
+  },
+  "profile_rebound": {
+    "candidate_crc32": "561203d7",
+    "class_definition_indices_remapped": 91,
+    "format": "010/002",
+    "method_ids": 32491,
+    "original_crc32": "749e04f6",
+    "type_method_field_proto_indices_identical": true
+  },
+  "profile_round_trip": true,
+  "scope": "Debug metadata only. No class removal or renaming.",
+  "source_apk_sha256": "3204f9e012f3fdd764f7a17ce0243cd10afb44f14e57765a5fc1152638e55a31"
+}

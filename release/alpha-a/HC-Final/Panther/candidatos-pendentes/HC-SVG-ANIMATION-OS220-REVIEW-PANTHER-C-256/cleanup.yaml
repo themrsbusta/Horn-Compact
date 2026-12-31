@@ -1,0 +1,13 @@
+project: HC-SVG-ANIMATION-OS220-REVIEW-PANTHER-C-256
+task: OS252 retomada OS256
+temporary_targets: []
+preserve:
+  - review.py
+  - metrics.json
+  - sheet-0.png
+  - sheet-6.png
+  - REPORT.md
+  - README.md
+  - PROJECT.yaml
+  - SHA256SUMS
+  - cleanup.yaml

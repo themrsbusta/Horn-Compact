@@ -1,0 +1,104 @@
+schema_version: 1
+project: Horn Compact
+order: HC-ALPHA-FINAL-CONSOLIDATION-01
+owner: GC
+status: pending_final_approval
+destination: /home/busta/armazenamento/HD-NTFS/HC-Final/GC/
+approved_copies: []
+unresolved:
+- source: E:\Codex\Horn-Compact\artifacts\horn-compact-sdk-v12.zip
+  bytes: 14733792
+  sha256: ff70bfe288c3607b2ca04e2d508f8de4eacb8c2fa4654c3c87566e67b992f181
+  source_hash_matches_record: true
+  evidence: docs/hc-fork-2d-sdk-14.json
+  observed_status: verified_historical
+  reason: SDK verificado historicamente; aprovação final do Alpha não registrada.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\artifacts\horn-compact-sdk-v17-canvas-experimental.zip
+  bytes: 12766565
+  sha256: b410409c396e320cfd53d2ec8a9740ae2ce71783106878f998ad57ba5b7b9148
+  source_hash_matches_record: true
+  evidence: docs/hc-sdk-v17-canvas.json
+  observed_status: packaged_experimental
+  reason: Versão explicitamente experimental.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\artifacts\horn-compact-godot36-2d-source-14.tar.xz
+  bytes: 27901004
+  sha256: 0bd2c5c64507bd835f1d6f4f319ae9d236f41ab136eaaebeee50201f2af90b2c
+  source_hash_matches_record: true
+  evidence: docs/hc-fork-2d-source-14.json
+  observed_status: verified_source_snapshot
+  reason: Snapshot anterior às alterações experimentais posteriores.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\delivery\HC-GC-BC-EVIDENCE-345.zip
+  bytes: 27185612
+  sha256: 41c00593eb31756aa528290b63ff9706f706fa61e41bda9a4777c5d813da1e6b
+  source_hash_matches_record: true
+  evidence: docs/HC-GC-BC-EVIDENCE-345-delivery.json
+  observed_status: verified_evidence_delivery
+  reason: Evidências de tarefas; recibo comprova transferência, não aprovação final
+    do Alpha.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\artifacts\experiments\hc-opensl-drain-runtime-341\armv7\libgodot_android.so
+  bytes: 12428764
+  sha256: de581b5b56b472b1cd45d21b16c53dd0da7541846545bfb6888b0fbe01d74b4c
+  source_hash_matches_record: true
+  evidence: '@341/armv7'
+  observed_status: native_built_runtime_pending
+  reason: Candidato OpenSL experimental; validação Android incompleta.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\artifacts\experiments\hc-opensl-drain-runtime-341\arm64\libgodot_android.so
+  bytes: 11659960
+  sha256: 61945619f4cc97069d458ed4ea504bd96fe47dd56a7333a13e9ca1ca181b816c
+  source_hash_matches_record: true
+  evidence: '@341/arm64'
+  observed_status: native_built_runtime_pending
+  reason: Candidato OpenSL experimental; validação Android incompleta.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\artifacts\experiments\hc-mahjong-opensl-pairs-342\control-armv7.apk
+  bytes: 14678637
+  sha256: 19dd2cf285a050d0bfd511352c078e7564aac34ff9acc20399bbfccb837b31c4
+  source_hash_matches_record: true
+  evidence: '@342/armv7/control'
+  observed_status: verified_static
+  reason: APK de ensaio OS342; aprovação final ausente.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\artifacts\experiments\hc-mahjong-opensl-pairs-342\experimental-armv7.apk
+  bytes: 14645869
+  sha256: ba31b128b0ac20b22d97f0bf35297c76a83755cc2d734077509c6529527ee73d
+  source_hash_matches_record: true
+  evidence: '@342/armv7/experimental'
+  observed_status: verified_static
+  reason: APK de ensaio OS342; aprovação final ausente.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\artifacts\experiments\hc-mahjong-opensl-pairs-342\control-arm64.apk
+  bytes: 13879915
+  sha256: a394ed261cfa5515acefbde627cd71c2c7025c58130fa6cdad533f6a6b8e784c
+  source_hash_matches_record: true
+  evidence: '@342/arm64/control'
+  observed_status: verified_static
+  reason: APK de ensaio OS342; aprovação final ausente.
+  state: unresolved
+  destination_verified: false
+- source: E:\Codex\Horn-Compact\artifacts\experiments\hc-mahjong-opensl-pairs-342\experimental-arm64.apk
+  bytes: 13879915
+  sha256: 2c3eb1779f4e55ebb09a2c7dd79cd519e11fca61f3299e015851378d9bb07f19
+  source_hash_matches_record: true
+  evidence: '@342/arm64/experimental'
+  observed_status: verified_static
+  reason: APK de ensaio OS342; aprovação final ausente.
+  state: unresolved
+  destination_verified: false
+limits:
+- Nenhum dos registros examinados comprova aprovação final do Alpha.
+- Os candidatos listados são referências identificadas, sem reclassificação como finais.
+- A consolidação dos demais responsáveis depende dos inventários deles.
+originals_preserved: true

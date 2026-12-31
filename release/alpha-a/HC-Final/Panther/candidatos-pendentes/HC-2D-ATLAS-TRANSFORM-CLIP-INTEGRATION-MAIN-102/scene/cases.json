@@ -1,0 +1,899 @@
+{
+  "format": "hc102-cases/1",
+  "width": 128,
+  "height": 96,
+  "cases": [
+    {
+      "id": "native_nearest",
+      "filter": "nearest",
+      "roi": [
+        22,
+        20,
+        20,
+        20
+      ],
+      "draws": [
+        {
+          "src": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            32,
+            30
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "native_linear",
+      "filter": "linear",
+      "roi": [
+        22,
+        20,
+        20,
+        20
+      ],
+      "draws": [
+        {
+          "src": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            32,
+            30
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "magnify_nearest",
+      "filter": "nearest",
+      "roi": [
+        18,
+        12,
+        40,
+        40
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            38,
+            32
+          ],
+          "scale": [
+            2.25,
+            2.25
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "magnify_linear",
+      "filter": "linear",
+      "roi": [
+        18,
+        12,
+        40,
+        40
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            38,
+            32
+          ],
+          "scale": [
+            2.25,
+            2.25
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "minify_nearest",
+      "filter": "nearest",
+      "roi": [
+        27,
+        24,
+        17,
+        17
+      ],
+      "draws": [
+        {
+          "src": [
+            0,
+            16,
+            16,
+            16
+          ],
+          "pos": [
+            35.35,
+            32.65
+          ],
+          "scale": [
+            0.72,
+            0.72
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "minify_linear",
+      "filter": "linear",
+      "roi": [
+        27,
+        24,
+        17,
+        17
+      ],
+      "draws": [
+        {
+          "src": [
+            0,
+            16,
+            16,
+            16
+          ],
+          "pos": [
+            35.35,
+            32.65
+          ],
+          "scale": [
+            0.72,
+            0.72
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "rotate_nearest",
+      "filter": "nearest",
+      "roi": [
+        37,
+        14,
+        39,
+        36
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "pos": [
+            56.4,
+            32.2
+          ],
+          "scale": [
+            1.7,
+            1.2
+          ],
+          "angle": 32,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "rotate_linear",
+      "filter": "linear",
+      "roi": [
+        37,
+        14,
+        39,
+        36
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "pos": [
+            56.4,
+            32.2
+          ],
+          "scale": [
+            1.7,
+            1.2
+          ],
+          "angle": 32,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "crop_clip_nearest",
+      "filter": "nearest",
+      "roi": [
+        22,
+        14,
+        52,
+        42
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            48,
+            34
+          ],
+          "scale": [
+            2.25,
+            1.5
+          ],
+          "angle": -18,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": true
+        }
+      ]
+    },
+    {
+      "id": "crop_clip_linear",
+      "filter": "linear",
+      "roi": [
+        22,
+        14,
+        52,
+        42
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            48,
+            34
+          ],
+          "scale": [
+            2.25,
+            1.5
+          ],
+          "angle": -18,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": true
+        }
+      ]
+    },
+    {
+      "id": "crop_unclipped_nearest",
+      "filter": "nearest",
+      "roi": [
+        22,
+        14,
+        52,
+        42
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            48,
+            34
+          ],
+          "scale": [
+            2.25,
+            1.5
+          ],
+          "angle": -18,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "crop_unclipped_linear",
+      "filter": "linear",
+      "roi": [
+        22,
+        14,
+        52,
+        42
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            48,
+            34
+          ],
+          "scale": [
+            2.25,
+            1.5
+          ],
+          "angle": -18,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "modulate_nearest",
+      "filter": "nearest",
+      "roi": [
+        22,
+        12,
+        36,
+        36
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            40,
+            30
+          ],
+          "scale": [
+            2,
+            2
+          ],
+          "angle": 0,
+          "color": [
+            0.6,
+            0.85,
+            0.5,
+            0.55
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "modulate_linear",
+      "filter": "linear",
+      "roi": [
+        22,
+        12,
+        36,
+        36
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            40,
+            30
+          ],
+          "scale": [
+            2,
+            2
+          ],
+          "angle": 0,
+          "color": [
+            0.6,
+            0.85,
+            0.5,
+            0.55
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "overlap_nearest",
+      "filter": "nearest",
+      "roi": [
+        26,
+        18,
+        55,
+        48
+      ],
+      "draws": [
+        {
+          "src": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            48,
+            40
+          ],
+          "scale": [
+            2.4,
+            2.4
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        },
+        {
+          "src": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "pos": [
+            59,
+            44
+          ],
+          "scale": [
+            2,
+            2
+          ],
+          "angle": 15,
+          "color": [
+            0.8,
+            1,
+            0.7,
+            0.62
+          ],
+          "clip": true
+        }
+      ]
+    },
+    {
+      "id": "overlap_linear",
+      "filter": "linear",
+      "roi": [
+        26,
+        18,
+        55,
+        48
+      ],
+      "draws": [
+        {
+          "src": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            48,
+            40
+          ],
+          "scale": [
+            2.4,
+            2.4
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        },
+        {
+          "src": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "pos": [
+            59,
+            44
+          ],
+          "scale": [
+            2,
+            2
+          ],
+          "angle": 15,
+          "color": [
+            0.8,
+            1,
+            0.7,
+            0.62
+          ],
+          "clip": true
+        }
+      ]
+    },
+    {
+      "id": "viewport_edge_nearest",
+      "filter": "nearest",
+      "roi": [
+        0,
+        0,
+        28,
+        29
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            5,
+            6
+          ],
+          "scale": [
+            2,
+            2
+          ],
+          "angle": 20,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": true
+        }
+      ]
+    },
+    {
+      "id": "viewport_edge_linear",
+      "filter": "linear",
+      "roi": [
+        0,
+        0,
+        28,
+        29
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            5,
+            6
+          ],
+          "scale": [
+            2,
+            2
+          ],
+          "angle": 20,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": true
+        }
+      ]
+    },
+    {
+      "id": "scissor_nearest",
+      "filter": "nearest",
+      "roi": [
+        22,
+        14,
+        52,
+        42
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            48,
+            34
+          ],
+          "scale": [
+            2.25,
+            1.5
+          ],
+          "angle": -18,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": true
+        }
+      ],
+      "scissor": [
+        40,
+        27,
+        18,
+        15
+      ]
+    },
+    {
+      "id": "scissor_linear",
+      "filter": "linear",
+      "roi": [
+        22,
+        14,
+        52,
+        42
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            48,
+            34
+          ],
+          "scale": [
+            2.25,
+            1.5
+          ],
+          "angle": -18,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": true
+        }
+      ],
+      "scissor": [
+        40,
+        27,
+        18,
+        15
+      ]
+    },
+    {
+      "id": "edge_clip_linear",
+      "filter": "linear",
+      "roi": [
+        28,
+        12,
+        72,
+        72
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            64,
+            48
+          ],
+          "scale": [
+            4,
+            4
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": true
+        }
+      ]
+    },
+    {
+      "id": "edge_bleed_linear",
+      "filter": "linear",
+      "roi": [
+        28,
+        12,
+        72,
+        72
+      ],
+      "draws": [
+        {
+          "src": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "pos": [
+            64,
+            48
+          ],
+          "scale": [
+            4,
+            4
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": false
+        }
+      ]
+    },
+    {
+      "id": "edge_inset_linear",
+      "filter": "linear",
+      "roi": [
+        28,
+        12,
+        72,
+        72
+      ],
+      "draws": [
+        {
+          "src": [
+            16.5,
+            0.5,
+            15,
+            15
+          ],
+          "pos": [
+            64,
+            48
+          ],
+          "scale": [
+            4,
+            4
+          ],
+          "angle": 0,
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "clip": true,
+          "dst_size": [
+            16,
+            16
+          ]
+        }
+      ]
+    }
+  ]
+}

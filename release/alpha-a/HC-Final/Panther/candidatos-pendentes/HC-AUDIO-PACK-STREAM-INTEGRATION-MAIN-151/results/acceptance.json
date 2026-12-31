@@ -1,0 +1,15 @@
+{
+  "format": "hc-acceptance/1",
+  "passed": true,
+  "criteria": {
+    "144": "Three real pause/resume cycles per profile, 144 active nodes, signal after resume, negative silent, released nodes zero. Stop grace is two frames; strict immediate Ogg stop failed.",
+    "145": "14 cases per profile, zero divergent pixels above 3 per channel against independent oracle with premultiplied alpha, negative bounding boxes verified.",
+    "148": "Eight runs including three matched sampled pairs, 900 frames each, four PSS snapshots per sampled run, source and process identity checked. No required performance target or exact peak.",
+    "151": "Eight cases per profile, duration tolerance WAV 0.005 s/Ogg 0.03 s, seek within 0.15 s in a 20-130 ms window, at least one observed wrap, stopped and weak reference released, missing resource detected."
+  },
+  "limitations": [
+    "AVD only",
+    "No acoustic output measurement",
+    "PSS is process sampling, not storage or exact peak"
+  ]
+}

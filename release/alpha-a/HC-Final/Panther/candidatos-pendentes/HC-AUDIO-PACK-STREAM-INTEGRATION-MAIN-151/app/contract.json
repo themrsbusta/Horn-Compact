@@ -1,0 +1,51 @@
+{
+  "format": "hc151-stream/1",
+  "pack_sha256": "adce9a90420555208e01faad8cfc7ddd3ed96c97bf91eb73064608ac5580d0cd",
+  "source_contract_sha256": "3a6dc21a3940b92e26b1e9068cde50fd93e4cf66f3a1e5f07ccda9b55264d191",
+  "cases": [
+    {
+      "id": "piece-000-wav",
+      "format": "wav",
+      "path": "res://hc151/wav/piece-000.wav",
+      "sha256": "1be5e6f2397c6d0ff2eef89b23a8482799b84f6c7c9ec271a14e02d4b48da568",
+      "source": "assets/wav/piece-000.wav",
+      "rate": 24000,
+      "channels": 1,
+      "frames": 9600,
+      "duration": 0.4
+    },
+    {
+      "id": "piece-000-ogg",
+      "format": "ogg",
+      "path": "res://hc151/ogg/piece-000.ogg",
+      "sha256": "c02ae5992d0b32c7cceec9dddd1fa0a73ff0fbd4105dcb4ec2784b916f2a95aa",
+      "source": "assets/ogg/piece-000.ogg",
+      "rate": 24000,
+      "channels": 1,
+      "frames": 9600,
+      "duration": 0.4
+    },
+    {
+      "id": "piece-001-wav",
+      "format": "wav",
+      "path": "res://hc151/wav/piece-001.wav",
+      "sha256": "ec1ec34103b3aebf3629cc8a778ac38119fc906ad917346a726797fef789385c",
+      "source": "assets/wav/piece-001.wav",
+      "rate": 24000,
+      "channels": 2,
+      "frames": 10560,
+      "duration": 0.44
+    },
+    {
+      "id": "piece-001-ogg",
+      "format": "ogg",
+      "path": "res://hc151/ogg/piece-001.ogg",
+      "sha256": "35d1ce3d37cc46de9563b1f1dff4c5795bf9dd5eb6b02c0a7ae7f5ae83f78db8",
+      "source": "assets/ogg/piece-001.ogg",
+      "rate": 24000,
+      "channels": 2,
+      "frames": 10560,
+      "duration": 0.44
+    }
+  ]
+}

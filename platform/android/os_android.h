@@ -70,7 +70,7 @@ class OS_Android : public OS_Unix {
 	bool use_apk_expansion;
 	bool secondary_gl_available = false;
 
-	VisualServer *visual_server;
+	VisualServer *visual_server = nullptr;
 
 	mutable String data_dir_cache;
 	mutable String cache_dir_cache;
@@ -79,7 +79,7 @@ class OS_Android : public OS_Unix {
 
 	const char *gl_extensions = nullptr;
 
-	InputDefault *input;
+	InputDefault *input = nullptr;
 	VideoMode default_videomode;
 	MainLoop *main_loop = nullptr;
 

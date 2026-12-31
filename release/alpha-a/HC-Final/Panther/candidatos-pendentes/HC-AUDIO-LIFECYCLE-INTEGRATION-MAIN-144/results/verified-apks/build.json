@@ -1,0 +1,18 @@
+{
+  "format": "hc144-build/1",
+  "engine_sha256": "aa19acae5bbc67bd7b79e20328ae2d7e2c2bb8589a2934c43c9126d742f60c97",
+  "pack_sha256": "50f357a089c2a59807053e208f3fa004b8d618c247e1dc8614710e009629781d",
+  "variants": {
+    "control": {
+      "apk_sha256": "730189b60e7552a2b704b19c8386eb1a24145c5e810427d48a43e7a71d61c9d6",
+      "native_sha256": "377319d62fdf7775cebbe5976cc448ccaaa0ef5b5e4a4a238d9b5d0c21621f19",
+      "bytes": 7927490
+    },
+    "lean": {
+      "apk_sha256": "472e88d55f78a28277d1cd5f9afe5a9a1cb90fca91ecb06a98ba0d999001823a",
+      "native_sha256": "7dce0c5155f9d395e0f2e5c8b2bba4f9f6126e60251f282a97605e51146d98e8",
+      "bytes": 7796258
+    }
+  },
+  "signing": "temporary debug key, excluded"
+}

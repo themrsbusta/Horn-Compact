@@ -1,0 +1,10 @@
+{
+  "task": 109,
+  "passed": true,
+  "cases": 8,
+  "tolerance": 2,
+  "max_error": 1,
+  "engine_sha256": "aa19acae5bbc67bd7b79e20328ae2d7e2c2bb8589a2934c43c9126d742f60c97",
+  "captures_sha256": "7bc8f30054dc4f18c34338e8744a9e08ba649627be179a31b9c48ac15026b89a",
+  "scope": "Godot desktop GLES3 partial and GLES2 full fallback versus independent CPU; Android/HC runtime untested"
+}

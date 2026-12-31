@@ -1,0 +1,17 @@
+project: HC-AUDIO-PACK-STREAM-PANTHER-C-151
+task: HC-AUDIO-PACK-STREAM-151
+owner: Panther C
+engine: Godot 3.6
+purpose: Sonda de carregamento e ciclo de vida de WAV e Ogg em PCK adicional.
+scene: scene/main.tscn
+contract: scene/contract.json
+pack: scene/fixtures.pck
+validation:
+  - python -B -m unittest -v test_offline
+  - python -B pack.py --verify
+  - python -B audio_check.py --output metadata-new.json
+  - python -B analyze.py --report report.json --output analysis-new.json
+provenance: provenance.json
+manifest: SHA256SUMS
+cleanup: cleanup.yaml
+status: prepared_offline_engine_unverified

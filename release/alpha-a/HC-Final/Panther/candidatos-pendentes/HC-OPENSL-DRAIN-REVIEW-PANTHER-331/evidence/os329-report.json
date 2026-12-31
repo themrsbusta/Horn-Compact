@@ -1,0 +1,41 @@
+{
+  "format": "hc-opensl-callback-drain-329/1",
+  "status": "candidate_model_only",
+  "source_sha256": [
+    "56f328fa2f8c52864a0544ce1865167d4fb4f04a23c38e1feb32717cc90d956f",
+    "4d87c518765e4ffb8f47892af7cefcb674fb5cf0c072dfd5fd6c0af8da10aeb6"
+  ],
+  "patch_sha256": "786ee1bcbd9f424d68eef0208a6f682df02daf0e153f5710b76edc430ec7c0bb",
+  "unguarded": {
+    "states": 24,
+    "terminal_states": 3,
+    "witnesses": {
+      "use_after_free": [
+        "callback initial check",
+        "finish stop",
+        "finish destroy",
+        "finish free",
+        "callback use buffers"
+      ],
+      "enqueue_after_destroy": [
+        "callback initial check",
+        "callback use buffers",
+        "callback final check",
+        "finish stop",
+        "finish destroy",
+        "callback enqueue"
+      ]
+    }
+  },
+  "guarded": {
+    "states": 28,
+    "terminal_states": 1,
+    "witnesses": {}
+  },
+  "limits": [
+    "One callback and one shutdown per model run, sequentially consistent atomic flag.",
+    "Playback and capture share this abstract ordering; each has a separate mutex.",
+    "No Android execution, native build, reentrancy or device callback contract proof.",
+    "Patch is experimental and is not applied to the runtime."
+  ]
+}

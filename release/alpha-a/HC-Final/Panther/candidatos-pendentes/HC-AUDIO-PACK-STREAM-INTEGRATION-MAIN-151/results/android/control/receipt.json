@@ -1,0 +1,9 @@
+{
+  "format": "hc151-receipt/1",
+  "apk_sha256": "84a80e18b7bddf0bdd93f274ce62f4666512f39c01fdfa92fdc176fa2cec5ef2",
+  "pack_sha256": "adce9a90420555208e01faad8cfc7ddd3ed96c97bf91eb73064608ac5580d0cd",
+  "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.panthera.hc.sdkconsumer/.GodotApp }\nStatus: ok\nActivity: com.panthera.hc.sdkconsumer/.GodotApp\nThisTime: 1830\nTotalTime: 1830\nWaitTime: 1885\nComplete",
+  "remote": "/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc151-1798663520-1332923",
+  "complete": true,
+  "passed": true
+}

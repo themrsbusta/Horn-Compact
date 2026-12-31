@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "targets": 110,
+  "remaining": [],
+  "conclusion": "status: completed\nfiles: 95\ndirectories: 15\nlogical_bytes: 212210821\nrecovered_bytes: 212210821\nelapsed: 0.172\nfailures: []\n",
+  "plan_sha256": "64a6a2a66cb84fef915636daec468ce204ea67f8defdba19b18875af6559ab7d"
+}

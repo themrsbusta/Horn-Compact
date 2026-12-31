@@ -1,0 +1,17 @@
+format: horn-compact-alpha-release-approval/v1
+project: Horn Compact
+release: Alpha A
+approved_by: Busta
+approval_record:
+  conversation_id: 6b338b2f-85dc-83e9-8a97-f2f7f2dbd01b
+  message_id: 01a2ca5a-269b-7175-9b6f-eaa5a34293c1
+  text: "Esse é o Alpha aprovado."
+release_instruction:
+  conversation_id: 01a2bde4-ea4d-7d30-af1d-673379ad4727
+  text: "os agentes já publicaram em HC-Final, consolida tudo e publica o alpha a"
+source_snapshot: /home/busta/armazenamento/HD-NTFS/HC-Final
+included_agent_sets: [GC, Panther, Argos]
+release_snapshot_created_at_utc: "2026-12-31T04:47:59Z"
+publication_scope: local_git_commit_and_tag_only
+external_push: false
+source_inventories_preserved: true

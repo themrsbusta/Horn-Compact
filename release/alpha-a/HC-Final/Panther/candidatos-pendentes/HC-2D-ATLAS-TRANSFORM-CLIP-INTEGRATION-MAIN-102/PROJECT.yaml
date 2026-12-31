@@ -1,0 +1,8 @@
+project: Horn Compact
+task: HC-2D-ATLAS-TRANSFORM-CLIP-102
+owner: Main Panther
+status: desktop_validated_android_unverified
+entrypoint: run_render.py
+scene: scene
+outputs: [diff-repeat.json, negative-shift.json, edge-audit.json, captures.zip, contact-sheet.png]
+cleanup: cleanup.yaml

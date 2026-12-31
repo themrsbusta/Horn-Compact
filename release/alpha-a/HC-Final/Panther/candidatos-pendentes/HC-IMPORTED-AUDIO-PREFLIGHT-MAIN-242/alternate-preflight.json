@@ -1,0 +1,79 @@
+{
+  "format": "hc-audio-preflight/1",
+  "scope": "capability_queries_only",
+  "ffmpeg": {
+    "available": true,
+    "path": "C:\\Users\\Busta\\AppData\\Local\\Programs\\FFmpeg-AMF-9.1\\ffmpeg-n9.1-latest-win64-gpl-9.1\\bin\\ffmpeg.exe",
+    "bytes": 171871744,
+    "sha256": "2fe2e532556cdcabb2dc5754eed3021ccee0e30cefbf26b94db13dfd8553cd53",
+    "version_line": "ffmpeg version n9.1-54-gc04ebf51dc-20261217 Copyright (c) 2000-2026 the FFmpeg developers",
+    "version_exit_code": 0,
+    "capabilities": {
+      "decoder:pcm_u8": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Decoder pcm_u8 [PCM unsigned 8-bit]:"
+      },
+      "decoder:pcm_s16le": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Decoder pcm_s16le [PCM signed 16-bit little-endian]:"
+      },
+      "decoder:pcm_s24le": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Decoder pcm_s24le [PCM signed 24-bit little-endian]:"
+      },
+      "decoder:pcm_s32le": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Decoder pcm_s32le [PCM signed 32-bit little-endian]:"
+      },
+      "decoder:pcm_f32le": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Decoder pcm_f32le [PCM 32-bit floating point little-endian]:"
+      },
+      "decoder:pcm_f64le": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Decoder pcm_f64le [PCM 64-bit floating point little-endian]:"
+      },
+      "decoder:vorbis": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Decoder vorbis [Vorbis]:"
+      },
+      "decoder:opus": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Decoder opus [Opus]:"
+      },
+      "demuxer:wav": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Demuxer wav [WAV / WAVE (Waveform Audio)]:"
+      },
+      "demuxer:ogg": {
+        "declared": true,
+        "exit_code": 0,
+        "first_line": "Demuxer ogg [Ogg]:"
+      }
+    }
+  },
+  "ffprobe": {
+    "available": true,
+    "path": "C:\\Users\\Busta\\AppData\\Local\\Programs\\FFmpeg-AMF-9.1\\ffmpeg-n9.1-latest-win64-gpl-9.1\\bin\\ffprobe.exe",
+    "bytes": 171656192,
+    "sha256": "df48b6d5ada08dc3734cb3c66d5bc205783a8883ee3cf6e6b9c0f595c562bbed",
+    "version_line": "ffprobe version n9.1-54-gc04ebf51dc-20261217 Copyright (c) 2007-2026 the FFmpeg developers",
+    "version_exit_code": 0
+  },
+  "audio_decoded": false,
+  "audio_generated": false,
+  "limits": [
+    "Declared support does not prove successful decoding of the source.",
+    "WAV bit depth and Ogg codec depend on the actual files.",
+    "OS231 and OS239 are required for the directed comparison."
+  ]
+}

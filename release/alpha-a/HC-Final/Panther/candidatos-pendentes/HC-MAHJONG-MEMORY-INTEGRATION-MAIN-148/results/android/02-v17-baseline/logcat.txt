@@ -1,0 +1,392 @@
+--------- beginning of main
+12-30 18:38:11.690  5527  5527 I ndk_translation: Initialized NDK translation
+12-30 18:38:11.816  5527  5527 W .hc.sdkconsume: Unexpected CPU variant for X86 using defaults: x86
+12-30 18:38:11.881  5527  5527 V FullScreenGodotApp: Creating new Godot fragment instance.
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume: Rejecting re-init on previously-failed class java.lang.Class<org.godotengine.godot.Godot$1>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/view/WindowInsetsAnimation$Callback;
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at org.godotengine.godot.Godot org.godotengine.godot.FullScreenGodotApp.initGodotInstance() (FullScreenGodotApp.java:178)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:73)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.view.WindowInsetsAnimation$Callback" on path: DexPathList[[zip file "/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk"],nativeLibraryDirectories=[/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/lib/arm, /data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk!/lib/armeabi-v7a, /system/lib]]
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at org.godotengine.godot.Godot org.godotengine.godot.FullScreenGodotApp.initGodotInstance() (FullScreenGodotApp.java:178)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:73)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.887  5527  5527 I .hc.sdkconsume: 
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume: Rejecting re-init on previously-failed class java.lang.Class<org.godotengine.godot.Godot$1>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/view/WindowInsetsAnimation$Callback;
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at org.godotengine.godot.Godot org.godotengine.godot.FullScreenGodotApp.initGodotInstance() (FullScreenGodotApp.java:178)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:73)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.view.WindowInsetsAnimation$Callback" on path: DexPathList[[zip file "/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk"],nativeLibraryDirectories=[/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/lib/arm, /data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk!/lib/armeabi-v7a, /system/lib]]
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at org.godotengine.godot.Godot org.godotengine.godot.FullScreenGodotApp.initGodotInstance() (FullScreenGodotApp.java:178)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:73)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume: 
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume: Rejecting re-init on previously-failed class java.lang.Class<org.godotengine.godot.Godot$1>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/view/WindowInsetsAnimation$Callback;
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at org.godotengine.godot.Godot org.godotengine.godot.FullScreenGodotApp.initGodotInstance() (FullScreenGodotApp.java:178)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:73)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.888  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.view.WindowInsetsAnimation$Callback" on path: DexPathList[[zip file "/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk"],nativeLibraryDirectories=[/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/lib/arm, /data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk!/lib/armeabi-v7a, /system/lib]]
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at org.godotengine.godot.Godot org.godotengine.godot.FullScreenGodotApp.initGodotInstance() (FullScreenGodotApp.java:178)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:73)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.889  5527  5527 I .hc.sdkconsume: 
+12-30 18:38:11.949  5527  5527 D OpenGLRenderer: HWUI GL Pipeline
+12-30 18:38:11.950  5527  5527 I .hc.sdkconsume: Rejecting re-init on previously-failed class java.lang.Class<kotlinx.coroutines.internal.ClassValueCtorCache$cache$1>: java.lang.NoClassDefFoundError: Failed resolution of: Ljava/lang/ClassValue;
+12-30 18:38:11.950  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot$$ExternalSyntheticApiModelOutline0.m(android.view.ScaleGestureDetector, boolean) (D8$$SyntheticClass:-1)
+12-30 18:38:11.950  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.input.GodotInputHandler.<init>(org.godotengine.godot.GodotView) (GodotInputHandler.java:90)
+12-30 18:38:11.950  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotView.<init>(android.content.Context, org.godotengine.godot.Godot, org.godotengine.godot.xr.XRMode, boolean, boolean, boolean) (GodotView.java:101)
+12-30 18:38:11.950  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onVideoInit() (Godot.java:396)
+12-30 18:38:11.950  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotLib.initialize(android.app.Activity, org.godotengine.godot.Godot, android.content.res.AssetManager, org.godotengine.godot.GodotIO, org.godotengine.godot.utils.GodotNetUtils, org.godotengine.godot.io.directory.DirectoryAccessHandler, org.godotengine.godot.io.file.FileAccessHandler, boolean) (GodotLib.java:-2)
+12-30 18:38:11.950  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.initializeGodot() (Godot.java:695)
+12-30 18:38:11.950  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onCreate(android.os.Bundle) (Godot.java:844)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.Fragment.performCreate(android.os.Bundle) (Fragment.java:3094)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.create() (FragmentStateManager.java:504)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.moveToExpectedState() (FragmentStateManager.java:268)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.executeOpsTogether(java.util.ArrayList, java.util.ArrayList, int, int) (FragmentManager.java:1943)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(java.util.ArrayList, java.util.ArrayList) (FragmentManager.java:1839)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.execSingleAction(androidx.fragment.app.FragmentManager$OpGenerator, boolean) (FragmentManager.java:1751)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.BackStackRecord.commitNowAllowingStateLoss() (BackStackRecord.java:323)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:74)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.951  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume: Caused by: java.lang.ClassNotFoundException: Didn't find class "java.lang.ClassValue" on path: DexPathList[[zip file "/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk"],nativeLibraryDirectories=[/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/lib/arm, /data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk!/lib/armeabi-v7a, /system/lib]]
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot$$ExternalSyntheticApiModelOutline0.m(android.view.ScaleGestureDetector, boolean) (D8$$SyntheticClass:-1)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.input.GodotInputHandler.<init>(org.godotengine.godot.GodotView) (GodotInputHandler.java:90)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotView.<init>(android.content.Context, org.godotengine.godot.Godot, org.godotengine.godot.xr.XRMode, boolean, boolean, boolean) (GodotView.java:101)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onVideoInit() (Godot.java:396)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotLib.initialize(android.app.Activity, org.godotengine.godot.Godot, android.content.res.AssetManager, org.godotengine.godot.GodotIO, org.godotengine.godot.utils.GodotNetUtils, org.godotengine.godot.io.directory.DirectoryAccessHandler, org.godotengine.godot.io.file.FileAccessHandler, boolean) (GodotLib.java:-2)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.initializeGodot() (Godot.java:695)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onCreate(android.os.Bundle) (Godot.java:844)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.Fragment.performCreate(android.os.Bundle) (Fragment.java:3094)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.create() (FragmentStateManager.java:504)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.moveToExpectedState() (FragmentStateManager.java:268)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.executeOpsTogether(java.util.ArrayList, java.util.ArrayList, int, int) (FragmentManager.java:1943)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(java.util.ArrayList, java.util.ArrayList) (FragmentManager.java:1839)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.execSingleAction(androidx.fragment.app.FragmentManager$OpGenerator, boolean) (FragmentManager.java:1751)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.BackStackRecord.commitNowAllowingStateLoss() (BackStackRecord.java:323)
+12-30 18:38:11.952  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:74)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume: 
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume: Rejecting re-init on previously-failed class java.lang.Class<kotlinx.coroutines.internal.ClassValueCtorCache$cache$1>: java.lang.NoClassDefFoundError: Failed resolution of: Ljava/lang/ClassValue;
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot$$ExternalSyntheticApiModelOutline0.m(android.view.ScaleGestureDetector, boolean) (D8$$SyntheticClass:-1)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.input.GodotInputHandler.<init>(org.godotengine.godot.GodotView) (GodotInputHandler.java:90)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotView.<init>(android.content.Context, org.godotengine.godot.Godot, org.godotengine.godot.xr.XRMode, boolean, boolean, boolean) (GodotView.java:101)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onVideoInit() (Godot.java:396)
+12-30 18:38:11.953  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotLib.initialize(android.app.Activity, org.godotengine.godot.Godot, android.content.res.AssetManager, org.godotengine.godot.GodotIO, org.godotengine.godot.utils.GodotNetUtils, org.godotengine.godot.io.directory.DirectoryAccessHandler, org.godotengine.godot.io.file.FileAccessHandler, boolean) (GodotLib.java:-2)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.initializeGodot() (Godot.java:695)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onCreate(android.os.Bundle) (Godot.java:844)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.Fragment.performCreate(android.os.Bundle) (Fragment.java:3094)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.create() (FragmentStateManager.java:504)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.moveToExpectedState() (FragmentStateManager.java:268)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.executeOpsTogether(java.util.ArrayList, java.util.ArrayList, int, int) (FragmentManager.java:1943)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(java.util.ArrayList, java.util.ArrayList) (FragmentManager.java:1839)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.execSingleAction(androidx.fragment.app.FragmentManager$OpGenerator, boolean) (FragmentManager.java:1751)
+12-30 18:38:11.954  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.BackStackRecord.commitNowAllowingStateLoss() (BackStackRecord.java:323)
+12-30 18:38:11.955  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:74)
+12-30 18:38:11.955  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.955  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.955  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.957  5527  5527 I .hc.sdkconsume: Caused by: java.lang.ClassNotFoundException: Didn't find class "java.lang.ClassValue" on path: DexPathList[[zip file "/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk"],nativeLibraryDirectories=[/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/lib/arm, /data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk!/lib/armeabi-v7a, /system/lib]]
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot$$ExternalSyntheticApiModelOutline0.m(android.view.ScaleGestureDetector, boolean) (D8$$SyntheticClass:-1)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.input.GodotInputHandler.<init>(org.godotengine.godot.GodotView) (GodotInputHandler.java:90)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotView.<init>(android.content.Context, org.godotengine.godot.Godot, org.godotengine.godot.xr.XRMode, boolean, boolean, boolean) (GodotView.java:101)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onVideoInit() (Godot.java:396)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotLib.initialize(android.app.Activity, org.godotengine.godot.Godot, android.content.res.AssetManager, org.godotengine.godot.GodotIO, org.godotengine.godot.utils.GodotNetUtils, org.godotengine.godot.io.directory.DirectoryAccessHandler, org.godotengine.godot.io.file.FileAccessHandler, boolean) (GodotLib.java:-2)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.initializeGodot() (Godot.java:695)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onCreate(android.os.Bundle) (Godot.java:844)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.Fragment.performCreate(android.os.Bundle) (Fragment.java:3094)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.create() (FragmentStateManager.java:504)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.moveToExpectedState() (FragmentStateManager.java:268)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.executeOpsTogether(java.util.ArrayList, java.util.ArrayList, int, int) (FragmentManager.java:1943)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(java.util.ArrayList, java.util.ArrayList) (FragmentManager.java:1839)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.execSingleAction(androidx.fragment.app.FragmentManager$OpGenerator, boolean) (FragmentManager.java:1751)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.BackStackRecord.commitNowAllowingStateLoss() (BackStackRecord.java:323)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:74)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume: 
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume: Rejecting re-init on previously-failed class java.lang.Class<kotlinx.coroutines.internal.ClassValueCtorCache$cache$1>: java.lang.NoClassDefFoundError: Failed resolution of: Ljava/lang/ClassValue;
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot$$ExternalSyntheticApiModelOutline0.m(android.view.ScaleGestureDetector, boolean) (D8$$SyntheticClass:-1)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.input.GodotInputHandler.<init>(org.godotengine.godot.GodotView) (GodotInputHandler.java:90)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotView.<init>(android.content.Context, org.godotengine.godot.Godot, org.godotengine.godot.xr.XRMode, boolean, boolean, boolean) (GodotView.java:101)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onVideoInit() (Godot.java:396)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotLib.initialize(android.app.Activity, org.godotengine.godot.Godot, android.content.res.AssetManager, org.godotengine.godot.GodotIO, org.godotengine.godot.utils.GodotNetUtils, org.godotengine.godot.io.directory.DirectoryAccessHandler, org.godotengine.godot.io.file.FileAccessHandler, boolean) (GodotLib.java:-2)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.initializeGodot() (Godot.java:695)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onCreate(android.os.Bundle) (Godot.java:844)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.Fragment.performCreate(android.os.Bundle) (Fragment.java:3094)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.create() (FragmentStateManager.java:504)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.moveToExpectedState() (FragmentStateManager.java:268)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.executeOpsTogether(java.util.ArrayList, java.util.ArrayList, int, int) (FragmentManager.java:1943)
+12-30 18:38:11.958  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(java.util.ArrayList, java.util.ArrayList) (FragmentManager.java:1839)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.execSingleAction(androidx.fragment.app.FragmentManager$OpGenerator, boolean) (FragmentManager.java:1751)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.BackStackRecord.commitNowAllowingStateLoss() (BackStackRecord.java:323)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:74)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume: Caused by: java.lang.ClassNotFoundException: Didn't find class "java.lang.ClassValue" on path: DexPathList[[zip file "/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk"],nativeLibraryDirectories=[/data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/lib/arm, /data/app/com.panthera.hc.sdkconsumer-AyXNSyfN1pY_w5W72hL1ZQ==/base.apk!/lib/armeabi-v7a, /system/lib]]
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot$$ExternalSyntheticApiModelOutline0.m(android.view.ScaleGestureDetector, boolean) (D8$$SyntheticClass:-1)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.input.GodotInputHandler.<init>(org.godotengine.godot.GodotView) (GodotInputHandler.java:90)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotView.<init>(android.content.Context, org.godotengine.godot.Godot, org.godotengine.godot.xr.XRMode, boolean, boolean, boolean) (GodotView.java:101)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onVideoInit() (Godot.java:396)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.GodotLib.initialize(android.app.Activity, org.godotengine.godot.Godot, android.content.res.AssetManager, org.godotengine.godot.GodotIO, org.godotengine.godot.utils.GodotNetUtils, org.godotengine.godot.io.directory.DirectoryAccessHandler, org.godotengine.godot.io.file.FileAccessHandler, boolean) (GodotLib.java:-2)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.initializeGodot() (Godot.java:695)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.Godot.onCreate(android.os.Bundle) (Godot.java:844)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.Fragment.performCreate(android.os.Bundle) (Fragment.java:3094)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.create() (FragmentStateManager.java:504)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentStateManager.moveToExpectedState() (FragmentStateManager.java:268)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.executeOpsTogether(java.util.ArrayList, java.util.ArrayList, int, int) (FragmentManager.java:1943)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(java.util.ArrayList, java.util.ArrayList) (FragmentManager.java:1839)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.FragmentManager.execSingleAction(androidx.fragment.app.FragmentManager$OpGenerator, boolean) (FragmentManager.java:1751)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void androidx.fragment.app.BackStackRecord.commitNowAllowingStateLoss() (BackStackRecord.java:323)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void org.godotengine.godot.FullScreenGodotApp.onCreate(android.os.Bundle) (FullScreenGodotApp.java:74)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.os.Looper.loop() (Looper.java:193)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume:   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+12-30 18:38:11.959  5527  5527 I .hc.sdkconsume: 
+12-30 18:38:11.997  5527  5547 D HostConnection: HostConnection::get() New Host Connection established 0xdc2791e0, tid 5547
+12-30 18:38:12.001  5527  5547 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2 
+12-30 18:38:12.003  5527  5547 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-30 18:38:12.003  5527  5547 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-30 18:38:12.003  5527  5547 I OpenGLRenderer: Initialized EGL, version 1.4
+12-30 18:38:12.003  5527  5547 D OpenGLRenderer: Swap behavior 1
+12-30 18:38:12.004  5527  5547 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-30 18:38:12.004  5527  5547 D EGL_emulation: eglCreateContext: 0xec084300: maj 2 min 0 rcv 2
+12-30 18:38:12.005  5527  5547 D EGL_emulation: eglMakeCurrent: 0xec084300: ver 2 0 (tinfo 0xec083760)
+12-30 18:38:12.014  5527  5547 D HostConnection: createUnique: call
+12-30 18:38:12.015  5527  5547 D HostConnection: HostConnection::get() New Host Connection established 0xdc279460, tid 5547
+12-30 18:38:12.016  5527  5547 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2 
+12-30 18:38:12.016  5527  5547 E eglCodecCommon: GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-30 18:38:12.021  5527  5547 D EGL_emulation: eglMakeCurrent: 0xec084300: ver 2 0 (tinfo 0xec083760)
+12-30 18:38:12.300  5527  5546 D HostConnection: HostConnection::get() New Host Connection established 0xd38733b0, tid 5546
+12-30 18:38:12.304  5527  5546 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2 
+12-30 18:38:12.306  5527  5546 W RegularContextFactory: creating OpenGL ES 2.0 context :
+12-30 18:38:12.307  5527  5546 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-30 18:38:12.307  5527  5546 D EGL_emulation: eglCreateContext: 0xd3757ce0: maj 2 min 0 rcv 2
+12-30 18:38:12.312  5527  5546 D EGL_emulation: eglMakeCurrent: 0xd3757ce0: ver 2 0 (tinfo 0xec14b650)
+12-30 18:38:12.315  5527  5546 W RegularContextFactory: creating OpenGL ES 2.0 context :
+12-30 18:38:12.317  5527  5546 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-30 18:38:12.317  5527  5546 D EGL_emulation: eglCreateContext: 0xd3757da0: maj 2 min 0 rcv 2
+12-30 18:38:12.320  5527  5546 I godot   : Godot Engine v3.6.stable.custom_build - https://godotengine.org
+12-30 18:38:12.311  5527  5527 W com.panthera.hc.sdkconsumer: type=1400 audit(0.0:32): avc: denied { getattr } for comm=474C54687265616420323835 path="/dev/pmsg0" dev="tmpfs" ino=4914 scontext=u:r:untrusted_app:s0:c85,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0
+12-30 18:38:12.330  5527  5547 D EGL_emulation: eglMakeCurrent: 0xec084300: ver 2 0 (tinfo 0xec083760)
+12-30 18:38:12.374  5527  5546 I godot   : OpenGL ES 2.0 Renderer: Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-30 18:38:12.458  5527  5546 I godot   :  
+12-30 18:38:12.470  5527  5546 D         : PlayerBase::PlayerBase()
+12-30 18:38:12.471  5527  5546 D         : TrackPlayerBase::TrackPlayerBase()
+12-30 18:38:12.471  5527  5546 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-30 18:38:12.472  5527  5546 W AudioTrack: AUDIO_OUTPUT_FLAG_FAST denied by server; frameCount 0 -> 2124
+12-30 18:38:12.894  5527  5547 D EGL_emulation: eglMakeCurrent: 0xec084300: ver 2 0 (tinfo 0xec083760)
+12-30 18:38:12.905  5527  5546 D EGL_emulation: eglMakeCurrent: 0xd3757ce0: ver 2 0 (tinfo 0xec14b650)
+12-30 18:38:12.930  5527  5527 I Choreographer: Skipped 35 frames!  The application may be doing too much work on its main thread.
+12-30 18:38:13.187  5527  5546 D Godot   : OnGodotSetupCompleted
+12-30 18:38:13.657  5527  5546 I godot   : HC_COLLISION_PROBE {"checks":530,"failures":[],"seed":20261230,"objects":144,"queries":360}
+12-30 18:38:13.663  5527  5546 E ndk_translation: Unknown IOCTL 5451 called - arguments passed unmodified.
+12-30 18:38:13.685  5527  5546 I godot   : HC_SVG_RUNTIME {"format":"hc-svg-runtime-probe/1","checks":["raw_source","unique_path","write_raw_svg","decode","dimensions","red_pixel","blue_pixel","transparent_pixel","texture_upload","remove_temporary"],"failures":[]}
+12-30 18:38:13.689  5527  5546 I godot   : HC_SERVICES {"billing":false,"review":false,"updates":false,"games":false,"integrity":false,"ads":false}
+12-30 18:38:13.701  5527  5546 D Godot   : OnGodotMainLoopStarted
+12-30 18:38:13.741  5527  5546 I godot   : HC_CODEC_PROBE {"format":"hc-codec-probe/1","passed":true,"checks":{"png_texture":true,"svg_texture":true,"audio_stream":true,"audio_playing":true}}
+12-30 18:38:14.348  5527  5546 I godot   : HC_CANVAS_PROBE {"passed":true,"rgba":[0.12549,0.74902,0.25098,1],"size":[40,8],"cases":[{"rgba":[0.12549,0.74902,0.25098,1],"passed":true},{"rgba":[0.25098,0.498039,0.74902,1],"passed":true},{"rgba":[0.25098,0.498039,0.498039,1],"passed":true},{"rgba":[0.247059,0.74902,0.498039,1],"passed":true},{"rgba":[0.498039,0,0.501961,1],"passed":true}],"physics":{"wall":true,"area":true,"empty":true,"motion":true}}
+12-30 18:38:14.494  5527  5546 E godot   : WARNING: 'Navigation2D' node and 'Navigation2D.get_simple_path()' are deprecated and will be removed in a future version. Use 'Navigation2DServer.map_get_path()' instead.
+12-30 18:38:14.495  5527  5546 E godot   :    at: get_simple_path (scene\2d\navigation_2d.cpp:81) - This method has been deprecated and will be removed in the future.
+12-30 18:38:14.498  5527  5546 I godot   : HC_OFFLINE_MODULES_PROBE {"regex":true,"navigation_2d_path":true,"button_event":true,"theme_font":true,"ogg_available":true,"webp_decoder":true}
+12-30 18:38:14.511  5527  5546 I godot   : HC_OPTIONAL_CLASSES {"native_script":false,"visual_script":false,"mp3":false,"enet":false,"websocket":false}
+12-30 18:38:14.514  5527  5546 I godot   : HC_PHYSICS3D_PROBE {"format":"hc-physics3d/1","passed":true,"checks":{"regex":true,"navigation_2d_path":true,"button_event":true,"theme_font":true,"ogg_available":true,"webp_decoder":true,"native_2d_collision":true,"animation_2d":true,"animation_tree_available":true,"dynamic_font_available":true,"gui_2d_available":true,"rigid_body_2d_available":true,"paused_and_resumed":true,"rigid_body_moves":true,"rigid_body_frozen_during_pause":true}}
+12-30 18:38:17.679  5527  5558 D ProfileInstaller: Installing profile for com.panthera.hc.sdkconsumer
+12-30 18:38:48.329  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":0,"values_ms":[34.103,31.772,34.292,34.614,30.338,34.544,33.799,33.144,32.035,36.041,31.524,32.673,33.738,35.387,31.421,33.448,33.252,34.079,32.949,32.875,33.278,34.251,32.502,33.154,33.716,33.194,32.665,34.992,32.954,33.347,32.766,34.765,32.223,33.066,32.924,34.179,32.947,34.075,33.588,33.382,33.126,34.029,31.198,33.767,33.193,32.68,34.619,33.901,31.91,34.636,34.26,32.337,33.267,32.81,33.124,33.704,34.216,31.658,33.54,33.958,32.492,35.243,31.849,33.528]}
+12-30 18:38:48.330  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":64,"values_ms":[33.303,32.655,35.245,32.062,33.16,33.799,32.907,33.025,33.852,33.2,33.364,34.429,32.127,33.298,33.624,33.846,33.553,32.66,33.04,33.034,34.105,32.586,34.765,31.74,35.578,32.017,33.497,32.68,32.547,34.412,32.793,33.865,33.614,32.728,33.022,34.959,32.106,32.363,35.146,33.881,32.797,32.651,34.322,31.522,35.785,31.452,33.706,33.445,32.592,33.793,34.646,31.955,33.22,33.039,35.181,33.188,32.286,34.192,33.009,32.591,33.464,32.612,33.416,33.687]}
+12-30 18:38:48.332  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":128,"values_ms":[32.752,34.482,32.117,33.879,33.451,33.962,35.041,31.785,34.443,32.755,33.813,31.825,34.382,32.625,32.859,34.292,33.241,32.015,34.417,32.432,33.044,35.685,32.288,31.62,34.864,33.893,31.577,33.175,33.896,35.426,31.432,33.979,38.204,27.518,32.966,33.656,33.419,34.458,34.35,31.887,33.13,33.778,32.209,33.216,33.245,33.092,34.168,33.07,34.387,32.304,33.406,32.911,33.752,33.528,32.672,34.048,32.99,33.742,33.332,32.984,33.179,33.372,32.96,33.85]}
+12-30 18:38:48.332  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":192,"values_ms":[33.274,33.123,33.566,34,33.837,33.449,32.288,33.208,33.755,32.599,33.042,35.708,33.064,31.008,34.682,33.125,32.341,34.694,32.994,32.395,33.998,33.81,32.138,33.584,33.516,33.998,31.985,35.565,31.526,34.321,33.665,32.628,33.016,35.581,32.592,31.856,33.35,35.049,33.054,32.888,33.102,32.867,35.428,32.224,32.059,33.343,33.067,34.277,33.608,34.021,33.737,32.472,33.167,31.817,35.091,31.784,34.023,32.806,35.321,32.33,33.083,34.58,31.698,33.937]}
+12-30 18:38:48.333  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":256,"values_ms":[32.768,33.956,32.225,34.884,33.202,32.269,33.573,32.546,34.101,33.998,32.287,32.883,33.074,33.193,34.061,33.354,33.832,32.465,33.946,32.782,33.99,33.034,33.913,32.274,34.342,33.711,32.415,33.437,33.674,32.854,32.813,35.674,31.573,33.834,32.093,34.997,32.61,33.444,33.63,32.856,35.298,32.576,31.887,33.684,34.096,32.104,33.856,33.837,33.834,32.037,33.349,33.752,32.785,34.37,33.577,32.432,33.754,33.595,33.058,32.464,33.667,34.088,33.15,33.869]}
+12-30 18:38:48.333  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":320,"values_ms":[33.002,34.129,33.27,31.823,35.113,32.703,31.921,35.116,32.632,33.145,33.901,33.632,31.373,33.899,32.983,32.798,34.809,32.914,33.713,34.688,32.262,33.166,33.199,32.76,33.829,32.575,33.964,34.11,32.8,32.934,35.878,30.559,33.152,32.893,33.965,34.276,32.409,32.994,37.389,30.083,33.148,33.187,34.519,33.88,31.115,33.538,36.508,30.818,31.797,34.491,32.755,33.18,34.642,33.996,31.999,33.01,34.124,33.019,32.276,34.982,31.988,33.01,34.623,32.547]}
+12-30 18:38:48.333  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":384,"values_ms":[32.61,34.647,33.304,33.208,33.102,36.073,31.473,33.438,32.546,32.995,33.751,32.631,36.219,33.893,30.803,35.158,31.764,32.548,33.813,33.436,38.93,28.684,32.159,33.525,32.531,33.727,34.814,31.687,34.569,33.785,33.438,31.496,35.289,32.75,32.223,33.818,35.989,30.41,34.066,33.629,32.467,32.757,33.675,33.173,32.864,33.341,34.946,31.657,33.094,34.092,33.404,35.591,31.055,34.908,31.296,35.207,32.182,32.558,34.662,33.599,32.305,33.104,33.222,32.607]}
+12-30 18:38:48.333  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":448,"values_ms":[35.047,31.969,33.541,34.406,32.184,33.003,34.482,32.781,33.709,34.028,32.961,32.652,33.585,32.521,34.987,32.373,34.107,34.292,32.44,31.694,36.188,31.776,32.141,35.269,32.488,35.174,31.964,32.323,34.375,32.891,33.11,33.293,32.617,36.115,33.572,30.51,34.678,32.568,34.074,31.598,35.192,32.791,31.959,34.424,32.573,32.917,35.017,33.612,32.353,34.806,38.951,28.097,31.704,32.507,35.64,32.426,36.019,38.379,29.433,41.979,38.055,18.11,33.585,31.54]}
+12-30 18:38:48.334  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":512,"values_ms":[33.743,31.677,32.897,33.65,33.179,34.497,33.07,34.179,31.333,34.09,33.592,32.791,33.072,33.024,34.031,35.185,30.573,35.228,32.067,34.098,33.791,32.088,32.966,34.05,33.114,35.385,32.331,32.883,34.012,32.892,32.584,33.94,31.8,34.621,33.986,33.159,31.833,33.87,33.21,34.826,31.621,33.413,33.169,33.56,34.635,33.002,32.374,33.216,34.78,32.784,33.019,32.726,33.714,33.258,33.882,33.675,33.566,31.473,36.236,31.252,34.689,32.257,35.042,31.36]}
+12-30 18:38:48.334  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":576,"values_ms":[33.967,32.696,33.166,33.635,33.278,33.305,33.508,33.796,38.161,29.011,31.972,33.038,34.125,34.969,31.229,33.551,33.712,32.894,35.004,31.822,33.478,34.295,31.799,33.362,33.807,33.113,32.888,35.257,31.947,32.918,34.067,33.616,34.19,32.647,33.333,32.488,33.048,36.61,31.508,33.371,32.218,34.338,33.68,31.909,35.132,31.94,33.273,32.397,34.754,32.907,33.442,33.221,33.71,32.924,32.849,35.103,32.693,32.014,34.094,33.793,33.149,33.578,32.245,34.434]}
+12-30 18:38:48.335  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":640,"values_ms":[35.426,31.06,34.239,33.739,31.615,33.983,31.924,33.8,33.734,32.932,33.865,33.193,32.277,34.24,32.986,33.88,31.872,35.769,31.421,33.951,33.754,31.918,34.83,31.687,34.121,33.889,32.818,32.87,33.68,33.231,34.258,32.468,33.321,35.083,32.985,32.309,33.392,32.403,34.068,33.704,32.972,33.172,34.123,31.788,34.505,33.122,32.596,34.553,32.622,33.151,34.503,32.981,32.176,35.107,32.698,34.246,31.919,34.008,33.92,31.624,35.018,32.081,33.396,34.724]}
+12-30 18:38:48.335  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":704,"values_ms":[32.203,33.512,33.214,33.053,32.468,34.347,32.744,35.072,32.355,34.625,31.398,34.454,33.116,32.17,35.861,31.294,34.175,34.802,31.959,32.194,33.043,34.324,33.361,32.489,33.897,34.042,33.547,33.368,31.27,35.176,32.194,32.961,34.129,32.424,33.235,35.244,31.68,33.8,33.815,32.467,33.407,34.106,31.973,34.733,34.008,32.571,32.386,33.924,32.402,34.49,32.623,33.972,32.889,32.824,35.098,32.997,35.117,30.581,33.649,32.443,35.566,32.642,33.473,33.292]}
+12-30 18:38:48.336  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":768,"values_ms":[33.657,32.991,32.011,33.438,34.88,33.842,32.93,33.673,31.91,33.79,34.028,32.552,33.018,34.118,34.729,32.904,30.989,35.026,33.597,32.424,33.119,32.58,35.206,31.795,33.33,32.918,33.481,34.676,32.045,33.339,35.657,30.992,33.535,34.443,33.228,31.596,33.966,34.412,31.903,34.757,33.699,32.998,33.156,32.332,33.11,36.083,31.034,33.781,33.179,33.574,32.372,34.85,31.884,34.578,31.893,33.971,33.956,31.781,34.416,33.346,33.337,35.13,30.963,33.052]}
+12-30 18:38:48.336  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":832,"values_ms":[33.665,34.426,31.608,34.076,34.264,32.495,34.212,31.779,35.202,32.914,32.774,32.798,36.883,29.555,34.115,33.028,34.058,33.066,35.282,31.22,37.113,30.798,31.622,33.866,32.952,33.046,34.894,32.01,34.865,32.18,32.629,32.901,33.346,34.047,32.998,34.658,35.111,30.595,32.935,34.301,32.272,34.314,32.537,37.075,29.605,34.944,32.12,33.462,33.609,33.434,32.681,33.43,34.438,32.51,33.251,33.153,32.654,34.209,34.071,32.192,33.651,33.147,32.499,34.773]}
+12-30 18:38:48.336  5527  5546 I godot   : HC_FRAME_SAMPLES {"index":896,"values_ms":[32.936,34.14,33.629,33.28]}
+12-30 18:38:48.341  5527  5546 I godot   : HC_BENCHMARK {"workload_version":6,"tile_count":144,"quick":false,"sample_frames":900,"mean_frame_ms":33.333759,"fps_from_mean":29.999617,"p95_frame_ms":35.269,"max_frame_ms":41.979,"static_memory_bytes":0,"dynamic_memory_bytes":0,"effect_quality":1,"redraw_all":false,"svg":false,"sound":true,"panther_effects":true,"procedural_glyphs":false,"os":"Android","packed_atlas":false,"mean_2d_draw_calls":null,"engine":{"major":3,"minor":6,"patch":0,"hex":198144,"status":"stable","build":"custom_build","year":2024,"hash":"unknown","string":"3.6-stable (custom_build)"},"note":"Engine allocator metrics are not Android process RSS."}
+12-30 18:38:48.371  5527  5546 D         : PlayerBase::stop() from IPlayer
+12-30 18:38:48.371  5527  5546 D AudioTrack: stop() called with 1583088 frames delivered
+12-30 18:38:48.409  5527  5527 V FullScreenGodotApp: Force quitting Godot instance
+12-30 18:38:48.410  5527  5527 I Process : Sending signal. PID: 5527 SIG: 9

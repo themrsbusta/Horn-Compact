@@ -1,0 +1,102 @@
+{
+  "format": "hc109-verification/1",
+  "passed": true,
+  "rows": [
+    {
+      "step": 0,
+      "scale": 1,
+      "paint_sha256": "0336cb46dda90963a72dc74f247a9d902f8d0924c8cab95290bcce1273771c8f",
+      "expected_sha256": "6c3ac2288f0b6ad10a941bd8f25e10174598c8d1e29674433c041a802879c73a",
+      "bbox": null
+    },
+    {
+      "step": 0,
+      "scale": 2,
+      "paint_sha256": "0336cb46dda90963a72dc74f247a9d902f8d0924c8cab95290bcce1273771c8f",
+      "expected_sha256": "3702d0d3bcd3996554abd839364d05678e0396e511ad5e9b90d85bd748814fb8",
+      "bbox": null
+    },
+    {
+      "step": 1,
+      "scale": 1,
+      "paint_sha256": "076ee05162466074a287e0b471a0b08d61c1ae30543d7b086528e0f862faeaa0",
+      "expected_sha256": "80576a321020a18ac885cb7b8096cc737191800b3820e781cfaf78361a34a4c9",
+      "bbox": [
+        4,
+        4,
+        20,
+        40
+      ]
+    },
+    {
+      "step": 1,
+      "scale": 2,
+      "paint_sha256": "076ee05162466074a287e0b471a0b08d61c1ae30543d7b086528e0f862faeaa0",
+      "expected_sha256": "59252dbf461ade44e8e860c486590dfb0f548134424aeeb9038a183cc1ce6463",
+      "bbox": [
+        4,
+        4,
+        20,
+        40
+      ]
+    },
+    {
+      "step": 2,
+      "scale": 1,
+      "paint_sha256": "339d8920a2962654bf1ac9db683debb1ea11e318f4b1d1b6ceed6bda0ef8b9e6",
+      "expected_sha256": "5f6c8c4afd7a4f0ea93c7b66050cddcc7dd6ad5b96be9c0e42f6518235776917",
+      "bbox": [
+        20,
+        4,
+        24,
+        40
+      ]
+    },
+    {
+      "step": 2,
+      "scale": 2,
+      "paint_sha256": "339d8920a2962654bf1ac9db683debb1ea11e318f4b1d1b6ceed6bda0ef8b9e6",
+      "expected_sha256": "bef4dd6d24e75859dcdd65c5e621622c53d3f2f114498f4e79d37afc1670caec",
+      "bbox": [
+        20,
+        4,
+        24,
+        40
+      ]
+    },
+    {
+      "step": 3,
+      "scale": 1,
+      "paint_sha256": "cf9fdaab43b9f30be74bf6b8995861db2a1f8bf6bf977726dd848f69cfee87b5",
+      "expected_sha256": "9894e9146ff3f3584dbba406b61ada465476bd4231171636b6263211ac75b42a",
+      "bbox": [
+        40,
+        4,
+        20,
+        40
+      ]
+    },
+    {
+      "step": 3,
+      "scale": 2,
+      "paint_sha256": "cf9fdaab43b9f30be74bf6b8995861db2a1f8bf6bf977726dd848f69cfee87b5",
+      "expected_sha256": "9c138b286c71c0703222e12d868e16d1210ccfb3875aba0121872306c0a6ad8c",
+      "bbox": [
+        40,
+        4,
+        20,
+        40
+      ]
+    }
+  ],
+  "negative": {
+    "leaked_pixels": 1484,
+    "paint_bbox": [
+      20,
+      4,
+      40,
+      40
+    ],
+    "leaky_paint_sha256": "efe1a3bfb5036de6172dec64f665de9b59bb45572f1e6945a986731bd3deb1b8"
+  }
+}

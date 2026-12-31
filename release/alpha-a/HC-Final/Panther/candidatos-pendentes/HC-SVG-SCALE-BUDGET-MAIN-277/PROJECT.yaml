@@ -1,0 +1,19 @@
+project: Horn Compact
+task: HC-SVG-SCALE-BUDGET-277
+owner: Panther
+status: measured_desktop
+scope: Rasterização desktop de SVGs autorais OS256 em três escalas
+entrypoint: run.py
+outputs:
+  - metrics.json
+  - scales.png
+  - REPORT.md
+  - review.json
+  - jewel-notes.md
+verification: verify.py
+dependencies:
+  - Godot 3.6 desktop verificado por SHA-256
+  - HC-SVG-PROCESS-MEASURE-PANTHER-B-277
+  - HC-SVG-SCALE-PANTHER-C-277
+  - Python 3.11 e Pillow
+distribution: private

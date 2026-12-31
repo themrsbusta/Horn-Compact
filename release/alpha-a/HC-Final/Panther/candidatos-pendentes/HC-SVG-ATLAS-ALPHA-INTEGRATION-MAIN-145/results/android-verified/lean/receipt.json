@@ -1,0 +1,25 @@
+{
+  "apk_sha256": "05af7633d6511e846663884670235a4592f0e74e83ef36fc825b1f28c54697ef",
+  "install": "Performing Streamed Install\nSuccess",
+  "serial": "emulator-5582",
+  "start": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.panthera.hc.sdkconsumer/.GodotApp }\nStatus: ok\nActivity: com.panthera.hc.sdkconsumer/.GodotApp\nThisTime: 1467\nTotalTime: 1467\nWaitTime: 1486\nComplete",
+  "actual_cycles": [],
+  "remote_path": "/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc145-1017419",
+  "files": [
+    "alpha-change.rgba",
+    "atlas-dark.rgba",
+    "atlas-light.rgba",
+    "atlas.rgba",
+    "region-swap.rgba",
+    "scale-tile.rgba",
+    "tile-00.rgba",
+    "tile-01.rgba",
+    "tile-02.rgba",
+    "tile-03.rgba",
+    "tile-04.rgba",
+    "tile-05.rgba",
+    "tile-06.rgba",
+    "tile-07.rgba"
+  ],
+  "completed": true
+}

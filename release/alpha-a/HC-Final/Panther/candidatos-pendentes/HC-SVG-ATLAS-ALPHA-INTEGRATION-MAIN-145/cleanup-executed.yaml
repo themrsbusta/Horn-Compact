@@ -1,0 +1,1083 @@
+{
+  "project": "Horn Compact",
+  "task": "145",
+  "owner": "Main Panther",
+  "status": "planned",
+  "files": [
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\bootcompleted.ini",
+      "bytes": 0,
+      "mtime_ns": 1798661933939502700,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\cache.img",
+      "bytes": 69206016,
+      "mtime_ns": 1798661890215416200
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\cache.img.qcow2",
+      "bytes": 197120,
+      "mtime_ns": 1798661890512396500,
+      "sha256": "e61566b0b4ff850255148b85fd91d068a2150b93186bd010c67a6a6028ce814f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\config.ini",
+      "bytes": 433,
+      "mtime_ns": 1798661890101921000,
+      "sha256": "ed8984955408c197984ef71742343dd52b6e3829820a818ff41719d5e2e09b47"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\emu-launch-params.txt",
+      "bytes": 468,
+      "mtime_ns": 1798661890006921700,
+      "sha256": "a52133c37cc884fa0f9b5aa98fd6e89e380faf5b1f504b7c369ac6b0fc31b52f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\emulator-user.ini",
+      "bytes": 119,
+      "mtime_ns": 1798662553401889900,
+      "sha256": "669aa0b4081b02df91b22fec0b29e46b83fcae1cdd7c08fa5947fe72af57ffbc"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\encryptionkey.img",
+      "bytes": 1048576,
+      "mtime_ns": 1798661528788685400,
+      "sha256": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\encryptionkey.img.qcow2",
+      "bytes": 393216,
+      "mtime_ns": 1798661913481162000,
+      "sha256": "6c2545cc6ee6a638311e5db2e9471d571244dc4f2b0992aca44ef536364dd1b7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\hardware-qemu.ini",
+      "bytes": 4554,
+      "mtime_ns": 1798661890334585700,
+      "sha256": "38a380ba11fbb64a8918684b09481576d952a4514f5faa11c0f41bf6761d00e4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\multiinstance.lock",
+      "bytes": 0,
+      "mtime_ns": 1798661890099922800,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\qemu-version.txt",
+      "bytes": 1,
+      "mtime_ns": 1798661890070921500,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\quickbootChoice.ini",
+      "bytes": 19,
+      "mtime_ns": 1798662552653160200,
+      "sha256": "549ad89a1d315629627fed29c30fffb1d8cade94dfb6edfb4c677c93139499b6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\read-snapshot.txt",
+      "bytes": 0,
+      "mtime_ns": 1798661890808394900,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\snapshots\\default_boot\\ram.img",
+      "bytes": 1610678272,
+      "mtime_ns": 1798661890815406300
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\userdata-qemu.img",
+      "bytes": 6442450944,
+      "mtime_ns": 1798661890201416100
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\userdata-qemu.img.qcow2",
+      "bytes": 493551616,
+      "mtime_ns": 1798662539111228300
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\version_num.cache",
+      "bytes": 9,
+      "mtime_ns": 1798661890808394900,
+      "sha256": "b5c6986d9063697988d10aceceae8470950a463829d37a4858953ae537b528a9"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.ini",
+      "bytes": 113,
+      "mtime_ns": 1798661887673553800,
+      "sha256": "3c09bb98829290695355dd293d1d10b26dc01bd1fad0eb3f17f46f5a638b4146"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\boot-ready.json",
+      "bytes": 41,
+      "mtime_ns": 1798661930395649700,
+      "sha256": "e8d3029aea80c1d49b625ce5211fc504205d2f2e7260e5f087817a40f8d96077"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\emulator.stderr.log",
+      "bytes": 0,
+      "mtime_ns": 1798661889962922600,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\emulator.stdout.log",
+      "bytes": 13245,
+      "mtime_ns": 1798662553634891200,
+      "sha256": "954c2a53f78a232a26d3fd206561d1c9c4cfeb2387f929f78ecaf0747d0676e7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-android_emulator_home\\adbkey",
+      "bytes": 1704,
+      "mtime_ns": 1534278320413532800,
+      "sha256": "054243bf737a4bc9c35d5427be8c962908d8b9bcb59c8af658eafd57c89e1bcb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-android_emulator_home\\adbkey.pub",
+      "bytes": 716,
+      "mtime_ns": 1534278320413532800,
+      "sha256": "852e4188fd699ef9955db94af705339aced63dae340131065a93404fc05d192c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-android_emulator_home\\emu-last-feature-flags.protobuf",
+      "bytes": 5010,
+      "mtime_ns": 1798661890456395000,
+      "sha256": "1ae207f45dba3ba22788ad15b10543722835e16c8979e5cbd382df4c6afe9f93"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-android_emulator_home\\emu-update-last-check.ini",
+      "bytes": 68,
+      "mtime_ns": 1798661891299404700,
+      "sha256": "29c710afdebde063e31b51d25b6a6f51e8d810f97a842fd329c1a88e7fb181a4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-android_emulator_home\\modem-nv-ram-5582",
+      "bytes": 171,
+      "mtime_ns": 1798661890880404300,
+      "sha256": "3cf191ce2d08970f201163f00b0221ca5dfd4586be13d36902b8518d967ef062"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-android_emulator_home\\userid",
+      "bytes": 36,
+      "mtime_ns": 1798661890893403200,
+      "sha256": "f62c262f28c69c5c07a7f0cc9054f398ace4d6256d990a780f14e8921fcf0b97"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-tmp\\adb.log",
+      "bytes": 806,
+      "mtime_ns": 1798662553738006800,
+      "sha256": "dd87c84cf5c5e227664ad1e8db6e8ca5c58307dc28a6bca4d90c8fe9e5fb6566"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-tmp\\AndroidEmulator\\emu-crash-37.3.10.db\\metadata",
+      "bytes": 0,
+      "mtime_ns": 1798661890066922800,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-tmp\\AndroidEmulator\\emu-crash-37.3.10.db\\settings.dat",
+      "bytes": 40,
+      "mtime_ns": 1798661890067921900,
+      "sha256": "534a3240f6ae8a393891068c0fdf53ebf9f5a293ae8845295ca4d660f4e985e4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\owned-processes.json",
+      "bytes": 394,
+      "mtime_ns": 1798661889966922900,
+      "sha256": "7b8a34573475b59df914b926c84b6f7ad94d16cd9b8d8cf0eaac70c713b01f2b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\sdk\\platform-tools\\adb.exe",
+      "bytes": 8659608,
+      "mtime_ns": 1798661887671553300
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\sdk\\platform-tools\\AdbWinApi.dll",
+      "bytes": 108184,
+      "mtime_ns": 1798661887672553500,
+      "sha256": "ed20abfb8b423029a2278d3947c1a1235774afd1b0e0e08405591e6f1d237a49"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\sdk\\platform-tools\\AdbWinUsbApi.dll",
+      "bytes": 73368,
+      "mtime_ns": 1798661887672553500,
+      "sha256": "ac658211ac7991ce581f4f2efff86358abdca8eb1bc0f38d7686cbf4215f7c1f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\stage.json",
+      "bytes": 70,
+      "mtime_ns": 1798661881572272000,
+      "sha256": "81cb4f12209d88311b53bcb2b2b24146c7c56a1847b8100584e579984c1fc002"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\stop.request",
+      "bytes": 0,
+      "mtime_ns": 1798662552323160000,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\apks\\build.json",
+      "bytes": 735,
+      "mtime_ns": 1798661785645684700,
+      "sha256": "96ab454544a1e31f16001388ea054eaf6ddaf6035e0823d546d8832f51f027e0"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\apks\\control.apk",
+      "bytes": 7804723,
+      "mtime_ns": 1798661783184654200
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\apks\\lean.apk",
+      "bytes": 7673492,
+      "mtime_ns": 1798661785176668900
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\control-align.log",
+      "bytes": 0,
+      "mtime_ns": 1798661782636237700,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\control-aligned.apk",
+      "bytes": 7794290,
+      "mtime_ns": 1798661782634238900
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\control-sign.log",
+      "bytes": 0,
+      "mtime_ns": 1798661783222652800,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\control-unsigned.apk",
+      "bytes": 7794222,
+      "mtime_ns": 1798661782606237300
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\control-verify.log",
+      "bytes": 136,
+      "mtime_ns": 1798661783603653200,
+      "sha256": "9e8fd00c9d5e4788cc82a8462587e9740e7a9053d2b5c9a8b024b178b54466eb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\editor_settings-3.tres",
+      "bytes": 7818,
+      "mtime_ns": 1798661781505143500,
+      "sha256": "228c9ca1f9425a0478af8eac94ae5ed4cd6a90126d12a212470b8d803fec778d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\projects\\filesystem_cache6",
+      "bytes": 457,
+      "mtime_ns": 1798661777370207500,
+      "sha256": "38d44adc4b812bada8e8e4440e8f9f9c344cce1a686a5e2014fa17db860fecf6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\projects\\main.gd-folding-daa4015e0f545c0a8834ef10f8cd9b2e.cfg",
+      "bytes": 49,
+      "mtime_ns": 1798661777685206800,
+      "sha256": "3677d900212e7328a4f42a3ee1630125b37eda5748130c45051d93fc82776367"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\projects\\Main.tscn-folding-bcb0d2eb5949c52b6a65bfe9de3e985b.cfg",
+      "bytes": 69,
+      "mtime_ns": 1798661777379210100,
+      "sha256": "268c1f55659e2638cfa662ad12a59f7338abccda4b1cced9acf8d974f837d34f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\projects\\project-6ea71de1037dbf2dba4efb55bd6b90f7\\filesystem_cache6",
+      "bytes": 457,
+      "mtime_ns": 1798661780642123700,
+      "sha256": "dc4158d19d5d5f6fc62a21e13e516fd177ad43a136f847c6d3cd29f8b3223d7e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\projects\\project-6ea71de1037dbf2dba4efb55bd6b90f7\\project_metadata.cfg",
+      "bytes": 163,
+      "mtime_ns": 1798661779952308900,
+      "sha256": "d0645c4700810efd98ed1935eb73bd1f60129e5669803b178afdea503689ad3e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\projects\\project_metadata.cfg",
+      "bytes": 237,
+      "mtime_ns": 1798661777401208300,
+      "sha256": "48973c508b06311648d26670f2c1e22582bd5889805e462e0120bb24d12ab5d6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\script_templates\\empty.gd",
+      "bytes": 16,
+      "mtime_ns": 1798661775411573400,
+      "sha256": "93458c857b2c6cc6d56b7c78485a2b6fbf7abe09e9513e3306b4cf8646265b93"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\script_templates\\no_comments.gd",
+      "bytes": 54,
+      "mtime_ns": 1798661775411573400,
+      "sha256": "31b37e4a40411ec7ea458fe4e879697958249e15f537f3214d45169ac1a7edbe"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\export.log",
+      "bytes": 1124,
+      "mtime_ns": 1798661781641970300,
+      "sha256": "008ae4d9dc2a1592c300d40ff9a85fa22480ccb67c86d7d117405b8111d5166b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\game.zip",
+      "bytes": 7535,
+      "mtime_ns": 1798661780655123400,
+      "sha256": "8d08e26b3bd82128c55c04c3ce0b61e740363d9676d05dd09f29f950f5a69c6b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\import.log",
+      "bytes": 120,
+      "mtime_ns": 1798661778379894400,
+      "sha256": "1fbc9893b1250631862bc9c44dbdb934384a34f64a363ccfa30f12bf88592a44"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\lean-align.log",
+      "bytes": 0,
+      "mtime_ns": 1798661784633223100,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\lean-aligned.apk",
+      "bytes": 7663058,
+      "mtime_ns": 1798661784631225700
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\lean-sign.log",
+      "bytes": 0,
+      "mtime_ns": 1798661785203667900,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\lean-unsigned.apk",
+      "bytes": 7662990,
+      "mtime_ns": 1798661784603223600
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\lean-verify.log",
+      "bytes": 136,
+      "mtime_ns": 1798661785582621200,
+      "sha256": "9e8fd00c9d5e4788cc82a8462587e9740e7a9053d2b5c9a8b024b178b54466eb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\.gdignore",
+      "bytes": 1,
+      "mtime_ns": 1798661775424571100,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\atlas-alpha-mutant.svg-41ecfd2c0b7fc684817b297cce926efd.md5",
+      "bytes": 91,
+      "mtime_ns": 1798661777316207600,
+      "sha256": "4df2ec4963dcc9adf4de85cd849b642d0491b9046b3b425db259b634b5228078"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\atlas-alpha-mutant.svg-41ecfd2c0b7fc684817b297cce926efd.stex",
+      "bytes": 330,
+      "mtime_ns": 1798661777314208500,
+      "sha256": "beba8d3e79f7e99ab62143f41980e7295f28aa31bbfdd9cf30adc427b33d9152"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\atlas-alpha-normalized.svg-a41918aa539ccf0fd44e4f422c5186e7.md5",
+      "bytes": 91,
+      "mtime_ns": 1798661777332208700,
+      "sha256": "95f4824ca0a5724c42c4cb65305dbdf6f7413df1b4ea1088f4061f95ab8b5d3c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\atlas-alpha-normalized.svg-a41918aa539ccf0fd44e4f422c5186e7.stex",
+      "bytes": 330,
+      "mtime_ns": 1798661777331207300,
+      "sha256": "beba8d3e79f7e99ab62143f41980e7295f28aa31bbfdd9cf30adc427b33d9152"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\atlas-normalized.svg-a2fcfcab8c6f769df4cab6f1e3c1fd4b.md5",
+      "bytes": 91,
+      "mtime_ns": 1798661777349208500,
+      "sha256": "51ba0752ccefc7de4af46b98a81b25a6ecacfa5b6a1e3104b4ca722397109b6f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\atlas-normalized.svg-a2fcfcab8c6f769df4cab6f1e3c1fd4b.stex",
+      "bytes": 330,
+      "mtime_ns": 1798661777347207600,
+      "sha256": "377781bb0f70ffa285d534a0f70764ef0ac149a5329968c7b1ae50e09ecb99b2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\atlas.svg-181e330abb4a21f0a618970b0eb38a82.md5",
+      "bytes": 91,
+      "mtime_ns": 1798661777366209200,
+      "sha256": "abadeadfac7b3dfef9eda13da3ef44180ab8dd2168477c141e4448e9e07100a2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import\\atlas.svg-181e330abb4a21f0a618970b0eb38a82.stex",
+      "bytes": 330,
+      "mtime_ns": 1798661777364208200,
+      "sha256": "377781bb0f70ffa285d534a0f70764ef0ac149a5329968c7b1ae50e09ecb99b2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas-alpha-mutant.svg",
+      "bytes": 2002,
+      "mtime_ns": 1798661696669141300,
+      "sha256": "c8d7e61d3e51c9d7b253d07b47ce1ab675037e9394341f61f91b6711106f4e79"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas-alpha-mutant.svg.import",
+      "bytes": 716,
+      "mtime_ns": 1798661777315207600,
+      "sha256": "ac2506f1d8258daad478d6dafd1b667637d388a56c33cb6b3a94ec17388dd9bc"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas-alpha-normalized.svg",
+      "bytes": 2064,
+      "mtime_ns": 1798661696671141100,
+      "sha256": "714e5cfcb37989f56233fedd2506d6a82f91dd2bb233b8556a9d494806bf0ada"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas-alpha-normalized.svg.import",
+      "bytes": 728,
+      "mtime_ns": 1798661777331207300,
+      "sha256": "c3d7ac0fc9fb2a0c46874745ec4aab548f003899cd42f98072eed8ffc1f44976"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas-normalized.svg",
+      "bytes": 2067,
+      "mtime_ns": 1798661696671141100,
+      "sha256": "01e7182cfe701d563909561825ab7cdfb0199c5980063269a18c4855d79b1adb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas-normalized.svg.import",
+      "bytes": 710,
+      "mtime_ns": 1798661777348206400,
+      "sha256": "ca36ba9e5c3d4a9754ba1388616be9f94b92cecabea3b85f578d526a8276c548"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas.json",
+      "bytes": 1598,
+      "mtime_ns": 1798661696670141200,
+      "sha256": "762c1037042277588c794dc608130200ff761bf298a0b7a40bee8d9b11264211"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas.svg",
+      "bytes": 2005,
+      "mtime_ns": 1798661696669141300,
+      "sha256": "60451698291a9b6758a9e981e43a3610e793d760af39a53686fdab09a0b0518c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\atlas.svg.import",
+      "bytes": 677,
+      "mtime_ns": 1798661777365209700,
+      "sha256": "d5c1c1910db8d82e986a7663c0800d71d355b33661ca64ad1c22f9d069e742fe"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\export_presets.cfg",
+      "bytes": 302,
+      "mtime_ns": 1798661696673141100,
+      "sha256": "410abbea3b7990f45a08e9be6aec7bf16bbff3f17a8012cd929251574ab4ecd3"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\main.gd",
+      "bytes": 3018,
+      "mtime_ns": 1798661777681208100,
+      "sha256": "188c697e5e4e8faffe5aee31172cd559ab41a5aefdae68e1d77337599a659ec1"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\Main.tscn",
+      "bytes": 145,
+      "mtime_ns": 1798661696672141100,
+      "sha256": "732a3a26669430ecd0fbdfe2ac9183bb82ab3472849471ef5817f9021bebedd7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\project.godot",
+      "bytes": 212,
+      "mtime_ns": 1798661696672141100,
+      "sha256": "f18136558c57b5b4b3c359be6fa40691ce90c8f8d003876d2755d0228df6ef60"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\stage.json",
+      "bytes": 37,
+      "mtime_ns": 1798661774846798700,
+      "sha256": "aa42b1d3cd2f8e24c6777dff2e22611ecb24661a4bb61816e03a4b32cbd65c11"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\apks\\build.json",
+      "bytes": 735,
+      "mtime_ns": 1798662404694712300,
+      "sha256": "66d5ce3cd3db88237ae4eeb60875628d62cb43643e5b511bd0648dde5a84172d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\apks\\control.apk",
+      "bytes": 7804978,
+      "mtime_ns": 1798662402221438700
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\apks\\lean.apk",
+      "bytes": 7673746,
+      "mtime_ns": 1798662404219999600
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\control-align.log",
+      "bytes": 0,
+      "mtime_ns": 1798662401669412800,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\control-aligned.apk",
+      "bytes": 7794543,
+      "mtime_ns": 1798662401667413100
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\control-sign.log",
+      "bytes": 0,
+      "mtime_ns": 1798662402260440100,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\control-unsigned.apk",
+      "bytes": 7794475,
+      "mtime_ns": 1798662401639412400
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\control-verify.log",
+      "bytes": 136,
+      "mtime_ns": 1798662402644785500,
+      "sha256": "9e8fd00c9d5e4788cc82a8462587e9740e7a9053d2b5c9a8b024b178b54466eb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\editor_settings-3.tres",
+      "bytes": 7818,
+      "mtime_ns": 1798662400519467500,
+      "sha256": "228c9ca1f9425a0478af8eac94ae5ed4cd6a90126d12a212470b8d803fec778d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\projects\\filesystem_cache6",
+      "bytes": 457,
+      "mtime_ns": 1798662395979652400,
+      "sha256": "707d50a5298184ccb4120ea95d7387cffee49b55b3b85178d04942480ed44f26"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\projects\\main.gd-folding-daa4015e0f545c0a8834ef10f8cd9b2e.cfg",
+      "bytes": 49,
+      "mtime_ns": 1798662396291777500,
+      "sha256": "3677d900212e7328a4f42a3ee1630125b37eda5748130c45051d93fc82776367"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\projects\\Main.tscn-folding-bcb0d2eb5949c52b6a65bfe9de3e985b.cfg",
+      "bytes": 69,
+      "mtime_ns": 1798662395987662900,
+      "sha256": "268c1f55659e2638cfa662ad12a59f7338abccda4b1cced9acf8d974f837d34f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\projects\\project-6b7dd3c42d6a06d85c346ac8bbc8c23a\\filesystem_cache6",
+      "bytes": 457,
+      "mtime_ns": 1798662399377428400,
+      "sha256": "1e0e0b42b12a6fd31a4eb59f8630b8799ebb2d6fce0c0736ba139030f70422d6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\projects\\project-6b7dd3c42d6a06d85c346ac8bbc8c23a\\project_metadata.cfg",
+      "bytes": 163,
+      "mtime_ns": 1798662398673034900,
+      "sha256": "d0645c4700810efd98ed1935eb73bd1f60129e5669803b178afdea503689ad3e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\projects\\project_metadata.cfg",
+      "bytes": 237,
+      "mtime_ns": 1798662396011243100,
+      "sha256": "48973c508b06311648d26670f2c1e22582bd5889805e462e0120bb24d12ab5d6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\script_templates\\empty.gd",
+      "bytes": 16,
+      "mtime_ns": 1798662394123115000,
+      "sha256": "93458c857b2c6cc6d56b7c78485a2b6fbf7abe09e9513e3306b4cf8646265b93"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\script_templates\\no_comments.gd",
+      "bytes": 54,
+      "mtime_ns": 1798662394123115000,
+      "sha256": "31b37e4a40411ec7ea458fe4e879697958249e15f537f3214d45169ac1a7edbe"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\export.log",
+      "bytes": 1124,
+      "mtime_ns": 1798662400654571300,
+      "sha256": "008ae4d9dc2a1592c300d40ff9a85fa22480ccb67c86d7d117405b8111d5166b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\game.zip",
+      "bytes": 7788,
+      "mtime_ns": 1798662399389426800,
+      "sha256": "a2b44848cf499b277a8cd8fee0be0040303d8f6f4e3aef57bb330bca6f6707ae"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\import.log",
+      "bytes": 120,
+      "mtime_ns": 1798662397121918400,
+      "sha256": "1fbc9893b1250631862bc9c44dbdb934384a34f64a363ccfa30f12bf88592a44"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\lean-align.log",
+      "bytes": 0,
+      "mtime_ns": 1798662403673476500,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\lean-aligned.apk",
+      "bytes": 7663311,
+      "mtime_ns": 1798662403672477100
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\lean-sign.log",
+      "bytes": 0,
+      "mtime_ns": 1798662404249003100,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\lean-unsigned.apk",
+      "bytes": 7663243,
+      "mtime_ns": 1798662403644476900
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\lean-verify.log",
+      "bytes": 136,
+      "mtime_ns": 1798662404631713000,
+      "sha256": "9e8fd00c9d5e4788cc82a8462587e9740e7a9053d2b5c9a8b024b178b54466eb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\.gdignore",
+      "bytes": 1,
+      "mtime_ns": 1798662394131113400,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\atlas-alpha-mutant.svg-41ecfd2c0b7fc684817b297cce926efd.md5",
+      "bytes": 91,
+      "mtime_ns": 1798662395924652700,
+      "sha256": "4df2ec4963dcc9adf4de85cd849b642d0491b9046b3b425db259b634b5228078"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\atlas-alpha-mutant.svg-41ecfd2c0b7fc684817b297cce926efd.stex",
+      "bytes": 330,
+      "mtime_ns": 1798662395922654300,
+      "sha256": "beba8d3e79f7e99ab62143f41980e7295f28aa31bbfdd9cf30adc427b33d9152"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\atlas-alpha-normalized.svg-a41918aa539ccf0fd44e4f422c5186e7.md5",
+      "bytes": 91,
+      "mtime_ns": 1798662395941652300,
+      "sha256": "95f4824ca0a5724c42c4cb65305dbdf6f7413df1b4ea1088f4061f95ab8b5d3c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\atlas-alpha-normalized.svg-a41918aa539ccf0fd44e4f422c5186e7.stex",
+      "bytes": 330,
+      "mtime_ns": 1798662395939653400,
+      "sha256": "beba8d3e79f7e99ab62143f41980e7295f28aa31bbfdd9cf30adc427b33d9152"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\atlas-normalized.svg-a2fcfcab8c6f769df4cab6f1e3c1fd4b.md5",
+      "bytes": 91,
+      "mtime_ns": 1798662395957652400,
+      "sha256": "51ba0752ccefc7de4af46b98a81b25a6ecacfa5b6a1e3104b4ca722397109b6f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\atlas-normalized.svg-a2fcfcab8c6f769df4cab6f1e3c1fd4b.stex",
+      "bytes": 330,
+      "mtime_ns": 1798662395956652000,
+      "sha256": "377781bb0f70ffa285d534a0f70764ef0ac149a5329968c7b1ae50e09ecb99b2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\atlas.svg-181e330abb4a21f0a618970b0eb38a82.md5",
+      "bytes": 91,
+      "mtime_ns": 1798662395974652700,
+      "sha256": "abadeadfac7b3dfef9eda13da3ef44180ab8dd2168477c141e4448e9e07100a2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import\\atlas.svg-181e330abb4a21f0a618970b0eb38a82.stex",
+      "bytes": 330,
+      "mtime_ns": 1798662395973654200,
+      "sha256": "377781bb0f70ffa285d534a0f70764ef0ac149a5329968c7b1ae50e09ecb99b2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas-alpha-mutant.svg",
+      "bytes": 2002,
+      "mtime_ns": 1798661696669141300,
+      "sha256": "c8d7e61d3e51c9d7b253d07b47ce1ab675037e9394341f61f91b6711106f4e79"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas-alpha-mutant.svg.import",
+      "bytes": 716,
+      "mtime_ns": 1798662395923653800,
+      "sha256": "ac2506f1d8258daad478d6dafd1b667637d388a56c33cb6b3a94ec17388dd9bc"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas-alpha-normalized.svg",
+      "bytes": 2064,
+      "mtime_ns": 1798661696671141100,
+      "sha256": "714e5cfcb37989f56233fedd2506d6a82f91dd2bb233b8556a9d494806bf0ada"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas-alpha-normalized.svg.import",
+      "bytes": 728,
+      "mtime_ns": 1798662395940652300,
+      "sha256": "c3d7ac0fc9fb2a0c46874745ec4aab548f003899cd42f98072eed8ffc1f44976"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas-normalized.svg",
+      "bytes": 2067,
+      "mtime_ns": 1798661696671141100,
+      "sha256": "01e7182cfe701d563909561825ab7cdfb0199c5980063269a18c4855d79b1adb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas-normalized.svg.import",
+      "bytes": 710,
+      "mtime_ns": 1798662395957652400,
+      "sha256": "ca36ba9e5c3d4a9754ba1388616be9f94b92cecabea3b85f578d526a8276c548"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas.json",
+      "bytes": 1598,
+      "mtime_ns": 1798661696670141200,
+      "sha256": "762c1037042277588c794dc608130200ff761bf298a0b7a40bee8d9b11264211"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas.svg",
+      "bytes": 2005,
+      "mtime_ns": 1798661696669141300,
+      "sha256": "60451698291a9b6758a9e981e43a3610e793d760af39a53686fdab09a0b0518c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\atlas.svg.import",
+      "bytes": 677,
+      "mtime_ns": 1798662395973654200,
+      "sha256": "d5c1c1910db8d82e986a7663c0800d71d355b33661ca64ad1c22f9d069e742fe"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\export_presets.cfg",
+      "bytes": 302,
+      "mtime_ns": 1798661696673141100,
+      "sha256": "410abbea3b7990f45a08e9be6aec7bf16bbff3f17a8012cd929251574ab4ecd3"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\main.gd",
+      "bytes": 3388,
+      "mtime_ns": 1798662396288783300,
+      "sha256": "dd016671f3ee2bb3a1c172927fcf85ad23414b11b24bfbf440e63ee4e5f5eb30"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\Main.tscn",
+      "bytes": 145,
+      "mtime_ns": 1798661696672141100,
+      "sha256": "732a3a26669430ecd0fbdfe2ac9183bb82ab3472849471ef5817f9021bebedd7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\project.godot",
+      "bytes": 212,
+      "mtime_ns": 1798661696672141100,
+      "sha256": "f18136558c57b5b4b3c359be6fa40691ce90c8f8d003876d2755d0228df6ef60"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\stage.json",
+      "bytes": 37,
+      "mtime_ns": 1798662393571463500,
+      "sha256": "aa42b1d3cd2f8e24c6777dff2e22611ecb24661a4bb61816e03a4b32cbd65c11"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\alpha-change.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494096079900,
+      "sha256": "b45d1ea9ec663c9b49f7d881d4e4e890d941c72381d213ce773e4d9118a1cea1"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\atlas-dark.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494145081300,
+      "sha256": "e9db82ad387a347a04b74e432cc2377745affe63a5135f9f5bdc2ee56a59be92"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\atlas-light.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494199083500,
+      "sha256": "9ac4a96c497c9b888c62500127aeb659383523ab64084bd9f351139ea62fcc12"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\atlas.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494239081100,
+      "sha256": "a51ff501fe60812ad848d82a0e15dfb2a7a99c8f54f8276d00bc06b20ae83370"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\host-receipt.json",
+      "bytes": 510,
+      "mtime_ns": 1798662493902083000,
+      "sha256": "a448f1557a0360814b3e9bdf86a375b26e9c7e8fa7eb023c7c21335f6490ed56"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\logcat.txt",
+      "bytes": 616,
+      "mtime_ns": 1798662493712082400,
+      "sha256": "2afc306af6fac8eccc141ac23cd9ddd05a54c5fb9cca2bdece85d6f9e166a2fd"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\receipt.json",
+      "bytes": 922,
+      "mtime_ns": 1798662494695093900,
+      "sha256": "c36642c4e25de25518fd99a940a1880b0dd7958c5b812eedaf95d6026c341422"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\region-swap.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494277084100,
+      "sha256": "0c884855ca5662ccba3e7533eb113a694f603d6342ebc621b9912b079a089159"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\scale-tile.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494326084000,
+      "sha256": "4be8a73a38fa970d19ae5c87dcf4fb68a3c208cc6fb9f52145423b98857fba36"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\tile-00.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494394082500,
+      "sha256": "1904f18a0c63840360c1ccfc6640def3be1ecb8dcff5c0f7bcd4413840075ba6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\tile-01.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494433083300,
+      "sha256": "0b37abf0bfdb75167734d815b8050ecda636aaba58aff9066899a5b4c2014712"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\tile-02.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494499096100,
+      "sha256": "0b00ea9180c79bea2f570da0414de2bf643d28a605e7a86c81c74e1073c4b851"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\tile-03.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494539094700,
+      "sha256": "f9d215643da69707f34a871ab68690ba92069057b3484923b39fcf495976300c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\tile-04.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494578093500,
+      "sha256": "552e564d00181d8d1dff7f34635b22dfe568bcd8fe83651d44b8910ab949d1e3"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\tile-05.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494617095300,
+      "sha256": "a8cbc99c4804a2ea21253618d891a12614651ed5f0c770da89a6fd897dd21209"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\tile-06.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494653096400,
+      "sha256": "a882d7e8346399afdbc2e5515c43462d8a99af99cb3d89e942446d5088c3d1af"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control\\tile-07.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662494690097300,
+      "sha256": "3bbe0ffa9a584c09204839b988dac4c03b59f141fc18df252517040c23cadc98"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\device.json",
+      "bytes": 240,
+      "mtime_ns": 1798662489720425400,
+      "sha256": "3ea4e5181ab359909b4538d84647fa3620a472baeb079576dad37b7e88779bb6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\installed-1798662489759428300.apk",
+      "bytes": 7796258,
+      "mtime_ns": 1798662489814425300
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\installed-1798662491486210100.apk",
+      "bytes": 7804978,
+      "mtime_ns": 1798662491573209100
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\installed-1798662496804912300.apk",
+      "bytes": 7673746,
+      "mtime_ns": 1798662496903913500
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\alpha-change.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499335879400,
+      "sha256": "b45d1ea9ec663c9b49f7d881d4e4e890d941c72381d213ce773e4d9118a1cea1"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\atlas-dark.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499375878000,
+      "sha256": "e9db82ad387a347a04b74e432cc2377745affe63a5135f9f5bdc2ee56a59be92"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\atlas-light.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499417879700,
+      "sha256": "9ac4a96c497c9b888c62500127aeb659383523ab64084bd9f351139ea62fcc12"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\atlas.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499476879800,
+      "sha256": "a51ff501fe60812ad848d82a0e15dfb2a7a99c8f54f8276d00bc06b20ae83370"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\host-receipt.json",
+      "bytes": 510,
+      "mtime_ns": 1798662499218879600,
+      "sha256": "01ba53b2ad4d620461f34168d11e6abd4f296402f64f598b11cb6dec231e4f1f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\logcat.txt",
+      "bytes": 617,
+      "mtime_ns": 1798662499020900000,
+      "sha256": "7adfa490a847b6cc7e8b8fc055a8238438ce669379606bad837f9cd5a62df211"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\receipt.json",
+      "bytes": 923,
+      "mtime_ns": 1798662499858878200,
+      "sha256": "8b21ba6266d6929d4e201013b13f46792c9da8d5c64463c03d60a59e22dbc286"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\region-swap.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499524876500,
+      "sha256": "0c884855ca5662ccba3e7533eb113a694f603d6342ebc621b9912b079a089159"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\scale-tile.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499563876100,
+      "sha256": "4be8a73a38fa970d19ae5c87dcf4fb68a3c208cc6fb9f52145423b98857fba36"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\tile-00.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499601879300,
+      "sha256": "1904f18a0c63840360c1ccfc6640def3be1ecb8dcff5c0f7bcd4413840075ba6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\tile-01.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499638879300,
+      "sha256": "0b37abf0bfdb75167734d815b8050ecda636aaba58aff9066899a5b4c2014712"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\tile-02.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499674879300,
+      "sha256": "0b00ea9180c79bea2f570da0414de2bf643d28a605e7a86c81c74e1073c4b851"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\tile-03.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499711879000,
+      "sha256": "f9d215643da69707f34a871ab68690ba92069057b3484923b39fcf495976300c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\tile-04.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499747879300,
+      "sha256": "552e564d00181d8d1dff7f34635b22dfe568bcd8fe83651d44b8910ab949d1e3"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\tile-05.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499783878900,
+      "sha256": "a8cbc99c4804a2ea21253618d891a12614651ed5f0c770da89a6fd897dd21209"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\tile-06.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499819876300,
+      "sha256": "a882d7e8346399afdbc2e5515c43462d8a99af99cb3d89e942446d5088c3d1af"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean\\tile-07.rgba",
+      "bytes": 12288,
+      "mtime_ns": 1798662499854876300,
+      "sha256": "3bbe0ffa9a584c09204839b988dac4c03b59f141fc18df252517040c23cadc98"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\stage.json",
+      "bytes": 91,
+      "mtime_ns": 1798662489510425100,
+      "sha256": "9bd538eadec51d6a83b23f1050a1cdfd3e76976fc023f1466bae7e6cd70237bf"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-SVG-ATLAS-ALPHA-INTEGRATION-MAIN-145\\plan_cleanup.py",
+      "bytes": 7039,
+      "mtime_ns": 1798662481301530700,
+      "sha256": "2cfb8e8873ae2dd9ae560d7fad496d1cd822b809a6b743f94f6fb29b242c1a81"
+    }
+  ],
+  "directories_after_files": [
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\snapshots\\default_boot",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-tmp\\AndroidEmulator\\emu-crash-37.3.10.db\\attachments",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-tmp\\AndroidEmulator\\emu-crash-37.3.10.db\\reports",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\app_userdata\\HC SVG Atlas Alpha 145",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\projects\\project-6b7dd3c42d6a06d85c346ac8bbc8c23a",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\app_userdata\\HC SVG Atlas Alpha 145",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\projects\\project-6ea71de1037dbf2dba4efb55bd6b90f7",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\snapshots",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd\\tmpAdbCmds",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-tmp\\AndroidEmulator\\emu-crash-37.3.10.db",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\app_userdata",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\feature_profiles",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\projects",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\script_templates",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\templates",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot\\text_editor_themes",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\app_userdata",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\feature_profiles",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\projects",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\script_templates",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\templates",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot\\text_editor_themes",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd\\hc128.avd",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-tmp\\AndroidEmulator",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\sdk\\platform-tools",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata\\Godot",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-localappdata\\Godot",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-tmp\\hsperfdata_Busta",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project\\.import",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata\\Godot",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-localappdata\\Godot",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-tmp\\hsperfdata_Busta",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project\\.import",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\avd",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-android_emulator_home",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-android_user_home",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-appdata",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-home",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-localappdata",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-temp",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-tmp",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\env-userprofile",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd\\sdk",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\apks",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-appdata",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-localappdata",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-temp",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\env-tmp",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd\\project",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\apks",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-appdata",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-localappdata",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-temp",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\env-tmp",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd\\project",
+    "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\control",
+    "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd\\lean",
+    "G:\\Horn-Compact\\HC-ANDROID-AVD-MAIN-144-145.tempd",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-FILE-MAIN-145.tempd",
+    "G:\\Horn-Compact\\HC-ANDROID-BUILD-MAIN-145.tempd",
+    "G:\\Horn-Compact\\HC-ANDROID-CAPTURE-MAIN-145.tempd"
+  ]
+}

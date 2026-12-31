@@ -1,0 +1,16 @@
+project: Horn Compact
+task: HC-HQ2X-VISUAL-DECISIONS-233
+owner: Panther
+status: completed_visual_review
+related_task:
+  id: HC-BC1-2D-REGRESSION-01
+  status: blocked_no_identified_bc1_fixture
+entrypoint: make_decisions.py
+inputs: ../HC-THEME-RESIZE-VISUAL-PANTHER-B-233
+results: decisions.json
+scope: Revisão qualitativa de 12 elementos de tema usando as saídas desktop OS211.
+limitations:
+  - Não executa Android nem mede desempenho.
+  - Recomendações dependem de validação na interface de destino.
+  - Reutiliza imagens e avisos de licença da entrada, sem gerar arte nova.
+distribution: private

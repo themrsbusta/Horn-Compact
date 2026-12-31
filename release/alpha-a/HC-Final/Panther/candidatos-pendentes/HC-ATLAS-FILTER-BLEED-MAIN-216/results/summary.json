@@ -1,0 +1,34 @@
+{
+  "adapter": "AMD Radeon RX 6600",
+  "tolerance": 3,
+  "summary": {
+    "nearest": {
+      "cases": 60,
+      "edge_divergent_cases": 3,
+      "interior_divergent_cases": 4,
+      "outside_divergent_cases": 15
+    },
+    "linear": {
+      "cases": 60,
+      "edge_divergent_cases": 57,
+      "interior_divergent_cases": 0,
+      "outside_divergent_cases": 15
+    },
+    "extruded": {
+      "cases": 60,
+      "edge_divergent_cases": 0,
+      "interior_divergent_cases": 0,
+      "outside_divergent_cases": 0
+    },
+    "clipped": {
+      "cases": 60,
+      "edge_divergent_cases": 57,
+      "interior_divergent_cases": 0,
+      "outside_divergent_cases": 15
+    }
+  },
+  "readbacks": 360,
+  "comparisons": 240,
+  "repeat_identical": 360,
+  "independent_regions": 720
+}

@@ -1,0 +1,11 @@
+{
+  "alpha_negative": true,
+  "format": "hc265-profile-smoke/1",
+  "frames": 12,
+  "kind": "synthetic",
+  "passed": true,
+  "positive": true,
+  "profile": "os256",
+  "profile_sha256": "854aa5901afc5f4a276b113816fb60ff6122a0c1fc0a3c868981951f941b456c",
+  "time_negative": true
+}

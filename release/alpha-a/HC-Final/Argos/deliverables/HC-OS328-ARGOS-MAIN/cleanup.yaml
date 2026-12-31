@@ -1,0 +1,12 @@
+format: horn-compact-cleanup/v1
+task_id: HC-SOURCE-BOUND-SUPPLY-VERIFY-328
+created_by: Argos
+output_directory: /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS328-ARGOS-MAIN
+temporary_paths: []
+retained_deliverables:
+  - /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS328-ARGOS-MAIN/verify_source_bound_328.py
+  - /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS328-ARGOS-MAIN/Report.md
+  - /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS328-ARGOS-MAIN/artifact-audit.json
+  - /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS328-ARGOS-MAIN/cleanup.yaml
+  - /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS328-ARGOS-MAIN/SHA256SUMS
+note: Inputs were read in memory; no temporary extraction or scratch files were created.

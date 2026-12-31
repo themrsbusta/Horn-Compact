@@ -1,0 +1,26 @@
+{
+  "piece-000-wav": {
+    "channels": 1,
+    "rate": 24000,
+    "frames": 9600,
+    "peak_pcm16": 3938
+  },
+  "piece-000-ogg": {
+    "channels": 1,
+    "rate": 24000,
+    "frames": 9600,
+    "pages": 3
+  },
+  "piece-001-wav": {
+    "channels": 2,
+    "rate": 24000,
+    "frames": 10560,
+    "peak_pcm16": 4023
+  },
+  "piece-001-ogg": {
+    "channels": 2,
+    "rate": 24000,
+    "frames": 10560,
+    "pages": 3
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "format": "hc109-static/1",
+  "tests": [
+    {
+      "args": [
+        "-B",
+        "generate.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"passed\": true, \"mismatches\": [], \"files\": 16}\r\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "-B",
+        "test_reference.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_bbox (__main__.Tests.test_bbox) ... ok\r\ntest_blank_and_scale (__main__.Tests.test_blank_and_scale) ... ok\r\ntest_buffers (__main__.Tests.test_buffers) ... ok\r\ntest_composition (__main__.Tests.test_composition) ... ok\r\ntest_cumulative (__main__.Tests.test_cumulative) ... ok\r\ntest_invalid_seeds (__main__.Tests.test_invalid_seeds) ... ok\r\ntest_negative_leak (__main__.Tests.test_negative_leak) ... ok\r\ntest_published (__main__.Tests.test_published) ... ok\r\ntest_round_half_up (__main__.Tests.test_round_half_up) ... ok\r\ntest_seeds_and_connected_regions (__main__.Tests.test_seeds_and_connected_regions) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 10 tests in 0.129s\r\n\r\nOK\r\n"
+    },
+    {
+      "args": [
+        "-B",
+        "verify.py",
+        "--output",
+        "verification.json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"passed\": true, \"cases\": 8, \"negative\": {\"leaked_pixels\": 1484, \"paint_bbox\": [20, 4, 40, 40], \"leaky_paint_sha256\": \"efe1a3bfb5036de6172dec64f665de9b59bb45572f1e6945a986731bd3deb1b8\"}}\r\n",
+      "stderr": ""
+    }
+  ],
+  "godot_executed": false,
+  "gpu_executed": false,
+  "android_executed": false
+}

@@ -1,0 +1,202 @@
+{
+  "archive": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-ART-INPUTS-256-5a5b88b3a6e85f5a-88b34c46.zip",
+  "archive_sha256": "5a5b88b3a6e85f5a7f1b575362a8b48fe7c0f7e4f0b471604be3d9504fcb49e7",
+  "assets": {
+    "badge": {
+      "derivatives": {
+        "double": {
+          "bytes": 424,
+          "dimensions": [
+            "192",
+            "128"
+          ],
+          "factor": "2",
+          "path": "scales/badge/double.svg",
+          "rgba8_payload_bytes": 98304,
+          "sha256": "5cfca0bf142c473c538414b389a4653f225928cc9281717dedbb09b15c4d643d",
+          "viewBox": [
+            "0",
+            "0",
+            "96",
+            "64"
+          ]
+        },
+        "half": {
+          "bytes": 422,
+          "dimensions": [
+            "48",
+            "32"
+          ],
+          "factor": "0.5",
+          "path": "scales/badge/half.svg",
+          "rgba8_payload_bytes": 6144,
+          "sha256": "4000cec67904b5755596f49319c07314a020f9437e8999d4d78de187d99ab74f",
+          "viewBox": [
+            "0",
+            "0",
+            "96",
+            "64"
+          ]
+        },
+        "native": {
+          "bytes": 422,
+          "dimensions": [
+            "96",
+            "64"
+          ],
+          "factor": "1",
+          "path": "scales/badge/native.svg",
+          "rgba8_payload_bytes": 24576,
+          "sha256": "10172fb18c85d091d21d5ac44f80ab9c4ce12e3568a80fae1cf8ded07d160134",
+          "viewBox": [
+            "0",
+            "0",
+            "96",
+            "64"
+          ]
+        }
+      },
+      "dimensions": [
+        "96",
+        "64"
+      ],
+      "source": "benchmarks/mahjong36/sprite25d/assets/badge.svg",
+      "source_bytes": 422,
+      "source_sha256": "10172fb18c85d091d21d5ac44f80ab9c4ce12e3568a80fae1cf8ded07d160134",
+      "viewBox": [
+        "0",
+        "0",
+        "96",
+        "64"
+      ]
+    },
+    "color": {
+      "derivatives": {
+        "double": {
+          "bytes": 135,
+          "dimensions": [
+            "32",
+            "32"
+          ],
+          "factor": "2",
+          "path": "scales/color/double.svg",
+          "rgba8_payload_bytes": 4096,
+          "sha256": "fb0020601c61ebaf14a2ea18666727222cd53bb4bb288b954fbbcedd4bbd1a8b",
+          "viewBox": [
+            "0",
+            "0",
+            "16",
+            "16"
+          ]
+        },
+        "half": {
+          "bytes": 133,
+          "dimensions": [
+            "8",
+            "8"
+          ],
+          "factor": "0.5",
+          "path": "scales/color/half.svg",
+          "rgba8_payload_bytes": 256,
+          "sha256": "49dfad09dbfed2a3e9cddf9e8196244a48aa7836620df592f7f4a04bcd408286",
+          "viewBox": [
+            "0",
+            "0",
+            "16",
+            "16"
+          ]
+        },
+        "native": {
+          "bytes": 115,
+          "dimensions": [
+            "16",
+            "16"
+          ],
+          "factor": "1",
+          "path": "scales/color/native.svg",
+          "rgba8_payload_bytes": 1024,
+          "sha256": "4c8c9a436acd56e7470eb634a47935b4a455fb5224eccfa8fbf436586a3529ac",
+          "viewBox": null
+        }
+      },
+      "dimensions": [
+        "16",
+        "16"
+      ],
+      "source": "docs/agents/gc-c-231-lean-runtime/fixture/assets/color.svg",
+      "source_bytes": 115,
+      "source_sha256": "4c8c9a436acd56e7470eb634a47935b4a455fb5224eccfa8fbf436586a3529ac",
+      "viewBox": null
+    },
+    "floor": {
+      "derivatives": {
+        "double": {
+          "bytes": 8370,
+          "dimensions": [
+            "1600",
+            "960"
+          ],
+          "factor": "2",
+          "path": "scales/floor/double.svg",
+          "rgba8_payload_bytes": 6144000,
+          "sha256": "b1caa9e018a42901ff30370c8de7a161389bae06c1ba1c8eea8ae0e7eb521815",
+          "viewBox": [
+            "0",
+            "0",
+            "800",
+            "480"
+          ]
+        },
+        "half": {
+          "bytes": 8369,
+          "dimensions": [
+            "400",
+            "240"
+          ],
+          "factor": "0.5",
+          "path": "scales/floor/half.svg",
+          "rgba8_payload_bytes": 384000,
+          "sha256": "c2071ffd279ffba35e0b9e9c86380083d7007476e61786f886fc34262858150d",
+          "viewBox": [
+            "0",
+            "0",
+            "800",
+            "480"
+          ]
+        },
+        "native": {
+          "bytes": 8369,
+          "dimensions": [
+            "800",
+            "480"
+          ],
+          "factor": "1",
+          "path": "scales/floor/native.svg",
+          "rgba8_payload_bytes": 1536000,
+          "sha256": "08362f1fb7cb77da743750c4c2e23dc70908045ad433128c88e09c1cab150503",
+          "viewBox": [
+            "0",
+            "0",
+            "800",
+            "480"
+          ]
+        }
+      },
+      "dimensions": [
+        "800",
+        "480"
+      ],
+      "source": "benchmarks/mahjong36/sprite25d/assets/floor.svg",
+      "source_bytes": 8369,
+      "source_sha256": "08362f1fb7cb77da743750c4c2e23dc70908045ad433128c88e09c1cab150503",
+      "viewBox": [
+        "0",
+        "0",
+        "800",
+        "480"
+      ]
+    }
+  },
+  "board_sha256": "eb8578b6f0bf1d133b44cd31aa45b123528d2e4d262da04343dba04bc6d81656",
+  "format": "hc277-svg-scale/1"
+}

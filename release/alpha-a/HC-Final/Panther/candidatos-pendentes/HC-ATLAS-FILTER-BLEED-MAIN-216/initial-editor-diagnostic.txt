@@ -1,0 +1,16 @@
+
+Godot Engine v3.6.stable.official.de2f0f147 - https://godotengine.org
+OpenGL ES 2.0 Renderer: AMD Radeon RX 6600
+ 
+ERROR: Condition "!is_inside_tree()" is true. Returned: Rect2()
+   at: get_viewport_rect (scene/2d/canvas_item.cpp:1019)
+ERROR: Condition "!is_inside_tree()" is true.
+   at: show_modal (scene/gui/control.cpp:2057)
+ERROR: Condition "!is_inside_tree()" is true. Returned: Rect2()
+   at: get_viewport_rect (scene/2d/canvas_item.cpp:1019)
+ERROR: Condition "!is_inside_tree()" is true.
+   at: grab_focus (scene/gui/control.cpp:2031)
+ERROR: Condition "!data.tree" is true. Returned: nullptr
+   at: get_tree (./scene/main/node.h:333)
+ERROR: Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus. If this is the case, please switch to Windows Defender or disable the 'safe save' option in editor settings. This makes it work, but increases the risk of file corruption in a crash.
+   at: (drivers/windows/file_access_windows.cpp:178)

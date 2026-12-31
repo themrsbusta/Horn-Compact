@@ -1,0 +1,12 @@
+format: horn-compact-cleanup/v1
+task_id: HC-DUAL-ABI-AAR-CANDIDATE-312
+created_by: Argos
+temporary_paths: []
+retained_deliverables:
+- /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS312-ARGOS-MAIN/horn-compact-gles2-fork-2d-dual-os312.aar
+- /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS312-ARGOS-MAIN/build_dual_aar_os312.py
+- /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS312-ARGOS-MAIN/Report.md
+- /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS312-ARGOS-MAIN/artifact-audit.json
+- /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS312-ARGOS-MAIN/cleanup.yaml
+- /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS312-ARGOS-MAIN/SHA256SUMS
+note: Nenhum temporário foi criado; inputs privados foram preservados.

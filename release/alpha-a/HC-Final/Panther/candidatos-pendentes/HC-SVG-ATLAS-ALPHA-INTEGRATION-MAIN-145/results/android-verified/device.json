@@ -1,0 +1,8 @@
+{
+  "ro.kernel.qemu": "1",
+  "ro.product.cpu.abi": "x86",
+  "ro.product.cpu.abilist": "x86,armeabi-v7a,armeabi",
+  "ro.build.version.sdk": "28",
+  "ro.dalvik.vm.native.bridge": "libndk_translation.so",
+  "sys.boot_completed": "1"
+}

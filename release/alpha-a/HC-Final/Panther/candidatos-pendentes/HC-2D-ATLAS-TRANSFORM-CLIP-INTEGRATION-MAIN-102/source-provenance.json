@@ -1,0 +1,11 @@
+{
+  "scene_source": "G:/Horn-Compact/HC-2D-ATLAS-TRANSFORM-CLIP-PANTHER-B-102",
+  "scene_manifest_sha256": "b4eeccde37414d4c12d427cfabc6f58a4d92ffeba676ad90d0d2559c8776ad15",
+  "comparator_source": "G:/Horn-Compact/HC-2D-ATLAS-TRANSFORM-CLIP-PANTHER-C-102",
+  "comparator_manifest_sha256": "39704bbe615fbfa28a750bf68af3a99b6a7696d10fbf6ea55a624062eb65d747",
+  "changes": [
+    "Geometric scissor on selected cases",
+    "Border probe and half-texel inset",
+    "Independent edge audit and desktop execution"
+  ]
+}

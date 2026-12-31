@@ -1,0 +1,8 @@
+schema_version: 1
+project: Horn Compact
+order: HC-2D-PAINT-FILL-ALPHA-109
+executor: Main Panther
+status: desktop_validated
+report_sha256: d629e15ceeb056ad2366f61ce05069042c820a29de073cbe3c27128968b828d4
+archive: /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-2D-PAINT-FILL-ALPHA-INTEGRATION-MAIN-109
+limitations: Android e runtime HC ainda não verificados.

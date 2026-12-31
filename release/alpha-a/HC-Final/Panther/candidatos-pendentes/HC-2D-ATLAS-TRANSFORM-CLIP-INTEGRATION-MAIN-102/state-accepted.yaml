@@ -1,0 +1,7 @@
+schema_version: 1
+project: Horn Compact
+order: HC-2D-ATLAS-TRANSFORM-CLIP-102
+executor: Main Panther
+status: accepted
+source_board_sha256: 436bc126fae614374661b630114f64b78d6168c51248c1be9ec72d8ccb5bd1f2
+progress: Cena e comparador delegados a Panther B e Panther C. Integração e validação sob minha responsabilidade.

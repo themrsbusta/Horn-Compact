@@ -1,0 +1,25 @@
+schema_version: 1
+project: "Horn Compact"
+task_id: "HC-APK-NOTICES-158-ARGOS"
+status: "completed_with_findings"
+storage:
+  mount: "/home/busta/armazenamento/HD-NTFS"
+  source: "/dev/sda3"
+  filesystem: "fuseblk"
+  task_directory: "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-APK-NOTICES-158-ARGOS"
+scope_paths:
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-BOARD-156-159-d6df7ccb077bf159-ab4f3054.yaml"
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-CALIGULA-DISTRIBUTION-156-159-79d9dab5a908a8e9-b6092fd3.yaml"
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-INTEGRATION-REVIEW-155-7215d3bc263e6bd8-934029e4.zip"
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-STARTUP-INTEGRATION-GC-V3-53e752a21d920167-d432e8c4.zip"
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-NOTICE-AUTHORS-104-19cf2a56c4030692-e7114726.zip"
+retention_rules:
+  preserve:
+    - "All input bundles and original notice/license bytes."
+    - "Acceptance, report, audit files, helper, tests and checksum manifest."
+temporary_paths: []
+removed_paths:
+  - path: "/tmp/hc158-aggregate.py"
+    removal: "removed directly after generating the aggregate audit JSON"
+estimated_recoverable_bytes: 0
+notes: "No APK derivative was written. Original inputs remain unchanged. Signing, alignment and startup were not verified because the required local toolchain is unavailable."

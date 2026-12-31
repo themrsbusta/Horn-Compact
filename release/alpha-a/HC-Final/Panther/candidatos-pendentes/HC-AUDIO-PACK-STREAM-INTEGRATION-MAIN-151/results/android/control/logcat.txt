@@ -1,0 +1,6 @@
+--------- beginning of main
+--------- beginning of system
+Godot Engine v3.6.stable.custom_build - https://godotengine.org
+OpenGL ES 2.0 Renderer: Android Emulator OpenGL ES Translator (Google SwiftShader)
+ 
+HC151_DONE|/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc151-1798663520-1332923|True

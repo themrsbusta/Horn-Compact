@@ -1,0 +1,47 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 468232 Realtime: 468232
+
+** MEMINFO in pid 5733 [com.panthera.hc.sdkconsumer] **
+                   Pss  Private  Private  SwapPss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------
+  Native Heap    43410    43356        0        0    60672    55908     4763
+  Dalvik Heap     1482     1436        0        0     2907     1371     1536
+ Dalvik Other      460      460        0        0                           
+        Stack       48       48        0        0                           
+       Ashmem       20        0        0        0                           
+    Other dev       32        0       32        0                           
+     .so mmap    33265      748    30752        0                           
+    .apk mmap     1315        0      616        0                           
+    .dex mmap     4739        4     3872        0                           
+    .oat mmap     1148        0       36        0                           
+    .art mmap     2067     1280      288        0                           
+   Other mmap      585       24      544        0                           
+      Unknown   114405   114392        0        0                           
+        TOTAL   202976   161748    36140        0    63579    57279     6299
+ 
+ App Summary
+                       Pss(KB)
+                        ------
+           Java Heap:     3004
+         Native Heap:    43356
+                Code:    36028
+               Stack:       48
+            Graphics:        0
+       Private Other:   115452
+              System:     5088
+ 
+               TOTAL:   202976       TOTAL SWAP PSS:        0
+ 
+ Objects
+               Views:        8         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:        2        AssetManagers:        0
+       Local Binders:       12        Proxy Binders:       29
+       Parcel memory:        6         Parcel count:       24
+    Death Recipients:        0      OpenSSL Sockets:        0
+            WebViews:        0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0

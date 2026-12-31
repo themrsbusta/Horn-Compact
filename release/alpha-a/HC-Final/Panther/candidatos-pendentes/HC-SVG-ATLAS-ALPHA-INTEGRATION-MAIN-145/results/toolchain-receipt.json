@@ -1,0 +1,20 @@
+[
+  {
+    "name": "emulator",
+    "url": "https://dl.google.com/android/repository/emulator-windows_x64-16970787.zip",
+    "sha256": "d069eab462ea1da4a18e21b0887c4f95ea240ffba26a1760db056a6f1b0c0338",
+    "bytes": 456613348
+  },
+  {
+    "name": "image",
+    "url": "https://dl.google.com/android/repository/sys-img/google_apis/x86-28_r12.zip",
+    "sha256": "5c5473ca8f214425106fa957e6648068ad949e7cadce3cc0e16549721bfdad3b",
+    "bytes": 994434707
+  },
+  {
+    "name": "current",
+    "url": "https://dl.google.com/android/repository/platform-tools_r37.0.3-win.zip",
+    "sha256": "89d108360a3bf2924d3bea837239edaccc22fd6ff5befd3787c4348a9fe4f09d",
+    "bytes": 8188601
+  }
+]

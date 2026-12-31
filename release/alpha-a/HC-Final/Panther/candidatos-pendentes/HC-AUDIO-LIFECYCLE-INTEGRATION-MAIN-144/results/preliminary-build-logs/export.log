@@ -1,0 +1,27 @@
+
+Godot Engine v3.6.stable.official.de2f0f147 - https://godotengine.org
+OpenGL ES 2.0 Renderer: AMD Radeon RX 6600
+ 
+savezip: begin: Packing steps: 102
+	savezip: step 2: Storing File: res://audio-contract.json
+	savezip: step 11: Storing File: res://.import/piece-000.ogg-37140a9273b342e03d3420976b600c7f.oggstr
+	savezip: step 11: Storing File: res://audio/ogg/piece-000.ogg.import
+	savezip: step 20: Storing File: res://.import/piece-001.ogg-89b8f3ea21ee04562d7ad86ed45b1986.oggstr
+	savezip: step 20: Storing File: res://audio/ogg/piece-001.ogg.import
+	savezip: step 29: Storing File: res://.import/piece-002.ogg-063564511f2642e7c430b71144355e69.oggstr
+	savezip: step 29: Storing File: res://audio/ogg/piece-002.ogg.import
+	savezip: step 38: Storing File: res://.import/piece-003.ogg-a27c78b81cd733c6dfcdeb71f60835ed.oggstr
+	savezip: step 38: Storing File: res://audio/ogg/piece-003.ogg.import
+	savezip: step 47: Storing File: res://.import/piece-000.wav-92fc773373ea486ea0f97976d2b12d17.sample
+	savezip: step 47: Storing File: res://audio/wav/piece-000.wav.import
+	savezip: step 56: Storing File: res://.import/piece-001.wav-6e237ef2a2f239d6e9bc4cf528d0b39d.sample
+	savezip: step 56: Storing File: res://audio/wav/piece-001.wav.import
+	savezip: step 65: Storing File: res://.import/piece-002.wav-92db6d32123580955d440e0c095b6f38.sample
+	savezip: step 65: Storing File: res://audio/wav/piece-002.wav.import
+	savezip: step 74: Storing File: res://.import/piece-003.wav-fd13e6bb293a86334be48710c740758f.sample
+	savezip: step 74: Storing File: res://audio/wav/piece-003.wav.import
+	savezip: step 83: Storing File: res://lifecycle.gdc
+	savezip: step 92: Storing File: res://main.tscn
+	savezip: step 102: Storing File: res://lifecycle.gd.remap
+	savezip: step 102: Storing File: res://project.binary
+savezip: end

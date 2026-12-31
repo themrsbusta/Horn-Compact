@@ -1,0 +1,18 @@
+--------- beginning of main
+--------- beginning of system
+Godot Engine v3.6.stable.custom_build - https://godotengine.org
+OpenGL ES 2.0 Renderer: Android Emulator OpenGL ES Translator (Google SwiftShader)
+ 
+HC144_READY|{"playing_nodes":144,"paused_nodes":0,"bus_left_db":-25.532719}
+HC144_SYSTEM|{"kind":"app_paused","time_us":1918427,"frame":20,"cycles":0,"snapshot":{"playing_nodes":144,"paused_nodes":144,"bus_left_db":-26.10499}}
+HC144_SYSTEM|{"kind":"app_resumed","time_us":2459538,"frame":20,"cycles":1,"snapshot":{"playing_nodes":144,"paused_nodes":0,"bus_left_db":-199.999985}}
+HC144_SYSTEM|{"kind":"app_paused","time_us":3001340,"frame":20,"cycles":1,"snapshot":{"playing_nodes":144,"paused_nodes":144,"bus_left_db":-28.434334}}
+HC144_SYSTEM|{"kind":"app_resumed","time_us":3425844,"frame":20,"cycles":2,"snapshot":{"playing_nodes":144,"paused_nodes":0,"bus_left_db":-31.832176}}
+HC144_SYSTEM|{"kind":"app_paused","time_us":3787341,"frame":20,"cycles":2,"snapshot":{"playing_nodes":144,"paused_nodes":144,"bus_left_db":-28.092039}}
+HC144_SYSTEM|{"kind":"app_resumed","time_us":4144268,"frame":20,"cycles":3,"snapshot":{"playing_nodes":144,"paused_nodes":0,"bus_left_db":-199.999985}}
+HC144_CASE|wav|active|/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc144-1053914/wav-active.json
+HC144_CASE|wav|negative|/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc144-1053914/wav-negative.json
+HC144_CASE|ogg|active|/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc144-1053914/ogg-active.json
+HC144_CASE|ogg|negative|/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc144-1053914/ogg-negative.json
+HC144_SUMMARY_SAVED|/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc144-1053914/summary.json
+HC144_DONE|/sdcard/Android/data/com.panthera.hc.sdkconsumer/files/hc144-1053914

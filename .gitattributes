@@ -15,3 +15,8 @@ thirdparty/* linguist-vendored
 *.jar binary
 *.png binary
 *.ttf binary
+# Keep the hash-addressed Alpha A release snapshot byte-for-byte.
+release/alpha-a/* -text -eol
+release/alpha-a/** -text -eol
+horn-compact-profile.py -text -eol
+platform/android/java/gradlew.bat -text -eol

@@ -1,0 +1,137 @@
+{
+  "pillow": "9.5.0",
+  "payload_sha256": {
+    "os196.apk": {
+      "raw_jpeg": "77981df980288d2ae11a87792d22b623122674266e2a6b8ef370f8e7462e20d1",
+      "png": "7dcc13c3520d6cb7f07b2a4174f75ab588b6d120e35a7976f385d03615fc63fe",
+      "jpeg": "ba6cd62204d91666db2f77e408a16d3ca40e6867f4d5e8fdb9efc81b383f354f"
+    },
+    "os220.apk": {
+      "raw_jpeg": "77981df980288d2ae11a87792d22b623122674266e2a6b8ef370f8e7462e20d1",
+      "png": "7dcc13c3520d6cb7f07b2a4174f75ab588b6d120e35a7976f385d03615fc63fe",
+      "jpeg": "ba6cd62204d91666db2f77e408a16d3ca40e6867f4d5e8fdb9efc81b383f354f"
+    }
+  },
+  "cross_profile": {
+    "raw_jpeg": {
+      "different_pixels": 0,
+      "alpha_different": 0,
+      "max_channel_error": 0,
+      "mean_absolute_channel_error": 0.0,
+      "reference_edge_pixels": 0,
+      "different_reference_edge_pixels": 0
+    },
+    "png": {
+      "different_pixels": 0,
+      "alpha_different": 0,
+      "max_channel_error": 0,
+      "mean_absolute_channel_error": 0.0,
+      "reference_edge_pixels": 0,
+      "different_reference_edge_pixels": 0
+    },
+    "jpeg": {
+      "different_pixels": 0,
+      "alpha_different": 0,
+      "max_channel_error": 0,
+      "mean_absolute_channel_error": 0.0,
+      "reference_edge_pixels": 32,
+      "different_reference_edge_pixels": 0
+    }
+  },
+  "jpeg_original_vs_import": {
+    "different_pixels": 60,
+    "alpha_different": 0,
+    "max_channel_error": 36,
+    "mean_absolute_channel_error": 1.4892578125,
+    "reference_edge_pixels": 0,
+    "different_reference_edge_pixels": 0
+  },
+  "alpha": {
+    "os196.apk": {
+      "raw_jpeg": {
+        "min": 255,
+        "max": 255,
+        "nonopaque_pixels": 0
+      },
+      "png": {
+        "min": 255,
+        "max": 255,
+        "nonopaque_pixels": 0
+      },
+      "jpeg": {
+        "min": 255,
+        "max": 255,
+        "nonopaque_pixels": 0
+      }
+    },
+    "os220.apk": {
+      "raw_jpeg": {
+        "min": 255,
+        "max": 255,
+        "nonopaque_pixels": 0
+      },
+      "png": {
+        "min": 255,
+        "max": 255,
+        "nonopaque_pixels": 0
+      },
+      "jpeg": {
+        "min": 255,
+        "max": 255,
+        "nonopaque_pixels": 0
+      }
+    }
+  },
+  "original_png_location": null,
+  "png_original_vs_import": null,
+  "scale_diagnostics": {
+    "png_nearest": {
+      "different_pixels": 0,
+      "alpha_different": 0,
+      "max_channel_error": 0,
+      "mean_absolute_channel_error": 0.0,
+      "reference_edge_pixels": 0,
+      "different_reference_edge_pixels": 0
+    },
+    "png_bilinear": {
+      "different_pixels": 0,
+      "alpha_different": 0,
+      "max_channel_error": 0,
+      "mean_absolute_channel_error": 0.0,
+      "reference_edge_pixels": 0,
+      "different_reference_edge_pixels": 0
+    },
+    "jpeg_nearest": {
+      "different_pixels": 0,
+      "alpha_different": 0,
+      "max_channel_error": 0,
+      "mean_absolute_channel_error": 0.0,
+      "reference_edge_pixels": 64,
+      "different_reference_edge_pixels": 0
+    },
+    "jpeg_bilinear": {
+      "different_pixels": 0,
+      "alpha_different": 0,
+      "max_channel_error": 0,
+      "mean_absolute_channel_error": 0.0,
+      "reference_edge_pixels": 0,
+      "different_reference_edge_pixels": 0
+    },
+    "jpeg_reference_vs_import_nearest": {
+      "different_pixels": 240,
+      "alpha_different": 0,
+      "max_channel_error": 36,
+      "mean_absolute_channel_error": 1.4892578125,
+      "reference_edge_pixels": 0,
+      "different_reference_edge_pixels": 0
+    },
+    "jpeg_reference_vs_import_bilinear": {
+      "different_pixels": 358,
+      "alpha_different": 0,
+      "max_channel_error": 36,
+      "mean_absolute_channel_error": 1.4814453125,
+      "reference_edge_pixels": 0,
+      "different_reference_edge_pixels": 0
+    }
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "format": "hc-os312-dual-aar-build-audit/1",
+  "task_id": "HC-DUAL-ABI-AAR-CANDIDATE-312",
+  "input_archive": {
+    "path": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-DUAL-AAR-INPUTS-312-63eb7dcb9f16a0b0-8bcde203.zip",
+    "bytes": 24680467,
+    "sha256": "63eb7dcb9f16a0b00bdccdd3a277b5ab1fee3f5024b3ae8924039b30332eae1e",
+    "manifest_entries_verified": 12
+  },
+  "base_aar": {
+    "path": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OFFLINE-DUAL-AAR-39/horn-compact-gles2-offline-modules-dual-experimental.aar",
+    "bytes": 12147219,
+    "sha256": "cb58fd7ae4d539188418c8012cffd80a37588fded8bac700c8c1c66616e79a16",
+    "non_jni_members": 49,
+    "candidate_non_jni_byte_equal": true,
+    "identity_as_build_helper_named_base_verified": false
+  },
+  "input_candidate_aar": {
+    "sha256": "cc8da2d9f3b3590518aa3671b9195e7162cf3c70452bd50b76ee6ef2b565c36b",
+    "bytes": 14579183,
+    "arm64_native_sha256": "04072dc31c4e5d89dd2155bb7c6fd13be94069ccb5930268aa2ad7192168ad91",
+    "armv7_native_sha256": "eebc7b140b179290eda5b79983ff9a742465574af68372c27dacdacfd15fc822",
+    "source_pair_matches": false
+  },
+  "source_pair": {
+    "arm64-v8a": {
+      "path": "artifacts/experiments/arm64-hc-canvas-lean-245/os220/libgodot_android.so",
+      "bytes": 11659896,
+      "sha256": "ad6f9e7d8341524e0825a4e789ad093eb3c2f444cd1946d39bf380098437584a",
+      "elf_class": 2,
+      "machine": 183,
+      "load_alignments": [
+        16384,
+        16384,
+        16384,
+        16384
+      ]
+    },
+    "armeabi-v7a": {
+      "path": "artifacts/experiments/armv7-hc-canvas-lean-formats-220/libgodot_android.so",
+      "bytes": 12460380,
+      "sha256": "0b946921da646bad36f4720aef29ba8edfb23a782d81a62492bd1c0e70a8571b",
+      "elf_class": 1,
+      "machine": 40,
+      "load_alignments": [
+        16384,
+        16384,
+        16384,
+        16384
+      ]
+    }
+  },
+  "output_aar": {
+    "path": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-OS312-ARGOS-MAIN/horn-compact-gles2-fork-2d-dual-os312.aar",
+    "bytes": 10615469,
+    "sha256": "26f95e0401467b810c1886e204749cbbcf1070918eea19f6c7ab67b244625718",
+    "non_jni_members_preserved": 49,
+    "native_sha256": {
+      "arm64-v8a": "ad6f9e7d8341524e0825a4e789ad093eb3c2f444cd1946d39bf380098437584a",
+      "armeabi-v7a": "0b946921da646bad36f4720aef29ba8edfb23a782d81a62492bd1c0e70a8571b"
+    }
+  },
+  "non_jni_comparison": {
+    "member_records": 49,
+    "byte_equal_to_input_candidate": true,
+    "historical_build_base_sha256": null,
+    "zip_metadata_differences_vs_os39": {
+      "compress_type": 0,
+      "file_size": 0,
+      "CRC": 0,
+      "compress_size": 11,
+      "date_time": 0,
+      "external_attr": 0,
+      "internal_attr": 0,
+      "create_system": 0,
+      "flag_bits": 0,
+      "extra": 0,
+      "comment": 0
+    },
+    "zip_metadata_differences_vs_input_candidate": {
+      "compress_type": 0,
+      "file_size": 0,
+      "CRC": 0,
+      "compress_size": 5,
+      "date_time": 0,
+      "external_attr": 0,
+      "internal_attr": 0,
+      "create_system": 0,
+      "flag_bits": 0,
+      "extra": 0,
+      "comment": 0
+    },
+    "compress_size_delta_bytes_vs_os39": -140,
+    "compress_size_delta_bytes_vs_input_candidate": -148
+  },
+  "independent_qa": [
+    {
+      "agent": "Argos B",
+      "task_id": "HC-OS312-B-OUTPUT-FINAL-QA",
+      "report_sha256": "fdf1c6b0348b4d03ac2b20b45a29be24af0f7ef88a1a45d071f5a33d8315640c",
+      "artifact_audit_sha256": "15380915c4eb12fced05591da6f6befe4c05705f50cf75988e42eb167d606d09",
+      "finding": "49/49 non-JNI payloads match OS39 and input candidate; only compress_size differs, 11 records vs OS39 and 5 vs input candidate; historical BASE identity unverified."
+    },
+    {
+      "agent": "Argos C",
+      "task_id": "HC-OS312-C-OUTPUT-FINAL-QA",
+      "report_sha256": "6c8c463e6807b42ddbc015bbf98f03435f04c94ff21b433b289381dc69becb8b",
+      "artifact_audit_sha256": "6ab18baf78cfb659d5104ce3a62b8125f48140b908288d6e0ec4fb3113f99136",
+      "finding": "Both JNI payloads match sources, ABI class/machine and all PT_LOAD alignments are correct; ABI swap and one-byte mutation rejected in memory."
+    }
+  ],
+  "member_inventory": [
+    {
+      "path": "R.txt",
+      "directory": false,
+      "bytes": 2486,
+      "compressed_bytes": 640,
+      "compression_method": 8,
+      "crc32": "8ca16c97",
+      "sha256": "cddc073fd448c29394ea190a1463362a014878f734c885e89b3adfb72fb7decd"
+    },
+    {
+      "path": "AndroidManifest.xml",
+      "directory": false,
+      "bytes": 1239,
+      "compressed_bytes": 502,
+      "compression_method": 8,
+      "crc32": "2f53341d",
+      "sha256": "45ec70c32486a2ddfc53d7d075483e824bf8794c37a5021a285605b67d1e0578"
+    },
+    {
+      "path": "classes.jar",
+      "directory": false,
+      "bytes": 292025,
+      "compressed_bytes": 267665,
+      "compression_method": 8,
+      "crc32": "ea38f22d",
+      "sha256": "8fa736effa77f75346c127b6ea5f44a72a25e9fdf8675f57bfba2c5c803c5528"
+    },
+    {
+      "path": "res/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/layout/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/layout/downloading_expansion.xml",
+      "directory": false,
+      "bytes": 6902,
+      "compressed_bytes": 860,
+      "compression_method": 8,
+      "crc32": "e99c1456",
+      "sha256": "daf456be5114c6e05c8949f77bf6174d016947c57d729837049e95c0c542cbf1"
+    },
+    {
+      "path": "res/layout/godot_app_layout.xml",
+      "directory": false,
+      "bytes": 233,
+      "compressed_bytes": 157,
+      "compression_method": 8,
+      "crc32": "4a3eb2a2",
+      "sha256": "b99476ea89a464cca17ec7d99e606a3b94923d83384c7434ca9f8f7d82495c7d"
+    },
+    {
+      "path": "res/layout/status_bar_ongoing_event_progress_bar.xml",
+      "directory": false,
+      "bytes": 4019,
+      "compressed_bytes": 1120,
+      "compression_method": 8,
+      "crc32": "d284f3c1",
+      "sha256": "6b602c348881ba30f63d678a9372b9fce64501493366a434ff33cd50eaab946f"
+    },
+    {
+      "path": "res/mipmap/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/mipmap/icon.png",
+      "directory": false,
+      "bytes": 11749,
+      "compressed_bytes": 11684,
+      "compression_method": 8,
+      "crc32": "9ff4f389",
+      "sha256": "14e5678e7c6c93ae38ed4e63c4ae060b0652c6d1c90b04a73b7000f0c2dc2607"
+    },
+    {
+      "path": "res/mipmap/icon_background.png",
+      "directory": false,
+      "bytes": 240,
+      "compressed_bytes": 138,
+      "compression_method": 8,
+      "crc32": "82b6904d",
+      "sha256": "9913e507978c5979d744985f3ec167c93b5cf3a39133006cb4ae5c7e9fd6867f"
+    },
+    {
+      "path": "res/mipmap/icon_foreground.png",
+      "directory": false,
+      "bytes": 1909,
+      "compressed_bytes": 1905,
+      "compression_method": 8,
+      "crc32": "98ee51cd",
+      "sha256": "e8c5196eff19e8e08f41a75ac5c2005f24da0d6e55659f8e0919767a15bf12ad"
+    },
+    {
+      "path": "res/mipmap-anydpi-v26/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/mipmap-anydpi-v26/icon.xml",
+      "directory": false,
+      "bytes": 253,
+      "compressed_bytes": 149,
+      "compression_method": 8,
+      "crc32": "a95f4ce7",
+      "sha256": "68c98138cd0063d2d9e9044a6b7cdeb786e628e5ff16b19e631ae075adb347ec"
+    },
+    {
+      "path": "res/mipmap-hdpi-v4/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/mipmap-hdpi-v4/icon.png",
+      "directory": false,
+      "bytes": 3762,
+      "compressed_bytes": 3767,
+      "compression_method": 8,
+      "crc32": "f0b5fd5e",
+      "sha256": "98ec2e762dcbd403d9150afa800b85fcfb4ac71a59f43b9d4315c46355e2c3d6"
+    },
+    {
+      "path": "res/mipmap-hdpi-v4/icon_background.png",
+      "directory": false,
+      "bytes": 375,
+      "compressed_bytes": 132,
+      "compression_method": 8,
+      "crc32": "346e2b34",
+      "sha256": "81e6b3336c3434c5ef1cfee221b0d5c6afc3c96fb3ae9e264761693c5b10f06a"
+    },
+    {
+      "path": "res/mipmap-hdpi-v4/icon_foreground.png",
+      "directory": false,
+      "bytes": 2998,
+      "compressed_bytes": 2912,
+      "compression_method": 8,
+      "crc32": "f9f3d70a",
+      "sha256": "7998a8f751041e9ec1809b17e8ce487743d0f4a75c265f0f24453f4790efcd80"
+    },
+    {
+      "path": "res/mipmap-mdpi-v4/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/mipmap-mdpi-v4/icon.png",
+      "directory": false,
+      "bytes": 2672,
+      "compressed_bytes": 2677,
+      "compression_method": 8,
+      "crc32": "ae575445",
+      "sha256": "a6f7fbd37c02b2daecdf65124f99f330cd57c9556308e95405b519fded4033ad"
+    },
+    {
+      "path": "res/mipmap-mdpi-v4/icon_background.png",
+      "directory": false,
+      "bytes": 240,
+      "compressed_bytes": 138,
+      "compression_method": 8,
+      "crc32": "82b6904d",
+      "sha256": "9913e507978c5979d744985f3ec167c93b5cf3a39133006cb4ae5c7e9fd6867f"
+    },
+    {
+      "path": "res/mipmap-mdpi-v4/icon_foreground.png",
+      "directory": false,
+      "bytes": 1909,
+      "compressed_bytes": 1905,
+      "compression_method": 8,
+      "crc32": "98ee51cd",
+      "sha256": "e8c5196eff19e8e08f41a75ac5c2005f24da0d6e55659f8e0919767a15bf12ad"
+    },
+    {
+      "path": "res/mipmap-xhdpi-v4/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/mipmap-xhdpi-v4/icon.png",
+      "directory": false,
+      "bytes": 5186,
+      "compressed_bytes": 5191,
+      "compression_method": 8,
+      "crc32": "8a6b62af",
+      "sha256": "05896fcb6c212ec445978012c5aada9152458f16dac7e61ed388d1f113fbc103"
+    },
+    {
+      "path": "res/mipmap-xhdpi-v4/icon_background.png",
+      "directory": false,
+      "bytes": 517,
+      "compressed_bytes": 174,
+      "compression_method": 8,
+      "crc32": "34fcf050",
+      "sha256": "c4dfc9c3b72cbc6006ce2af9c0a1fd0839699cec13cbc110f679c0d6a0c35539"
+    },
+    {
+      "path": "res/mipmap-xhdpi-v4/icon_foreground.png",
+      "directory": false,
+      "bytes": 4490,
+      "compressed_bytes": 4330,
+      "compression_method": 8,
+      "crc32": "b9b8182a",
+      "sha256": "cb71605603408bf83069a1bd81958b492967006b02061cb2227671966392b7ec"
+    },
+    {
+      "path": "res/mipmap-xxhdpi-v4/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/mipmap-xxhdpi-v4/icon.png",
+      "directory": false,
+      "bytes": 8154,
+      "compressed_bytes": 8150,
+      "compression_method": 8,
+      "crc32": "75fb213b",
+      "sha256": "330273f7fa5044612b9d3f594fa1a0b43e1df673c2c17701cf2f68fd7d0b6064"
+    },
+    {
+      "path": "res/mipmap-xxhdpi-v4/icon_background.png",
+      "directory": false,
+      "bytes": 905,
+      "compressed_bytes": 138,
+      "compression_method": 8,
+      "crc32": "7ff4055c",
+      "sha256": "a02a40f01709971339cc1917f37b9ea9baddc7a46b0b833cb59e4c59b414c6e3"
+    },
+    {
+      "path": "res/mipmap-xxhdpi-v4/icon_foreground.png",
+      "directory": false,
+      "bytes": 7415,
+      "compressed_bytes": 7068,
+      "compression_method": 8,
+      "crc32": "ed02b9e8",
+      "sha256": "8d285c2b2d264ea8973dd7514e64ea110624d356f2482c077b081bb102a4dee9"
+    },
+    {
+      "path": "res/mipmap-xxxhdpi-v4/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/mipmap-xxxhdpi-v4/icon.png",
+      "directory": false,
+      "bytes": 11749,
+      "compressed_bytes": 11684,
+      "compression_method": 8,
+      "crc32": "9ff4f389",
+      "sha256": "14e5678e7c6c93ae38ed4e63c4ae060b0652c6d1c90b04a73b7000f0c2dc2607"
+    },
+    {
+      "path": "res/mipmap-xxxhdpi-v4/icon_background.png",
+      "directory": false,
+      "bytes": 1360,
+      "compressed_bytes": 154,
+      "compression_method": 8,
+      "crc32": "6867d7e0",
+      "sha256": "d50e440dae04fc631dade2a78dd9efeb6cc860e14c9bf3979107cd83adcb6311"
+    },
+    {
+      "path": "res/mipmap-xxxhdpi-v4/icon_foreground.png",
+      "directory": false,
+      "bytes": 11325,
+      "compressed_bytes": 10649,
+      "compression_method": 8,
+      "crc32": "6a09020e",
+      "sha256": "bee3cdc257fe0b2b25fc1614cdd77c408f047491fb1a9c46876e04d62133554a"
+    },
+    {
+      "path": "res/values/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/values/values.xml",
+      "directory": false,
+      "bytes": 4054,
+      "compressed_bytes": 1057,
+      "compression_method": 8,
+      "crc32": "ec539663",
+      "sha256": "70966ca364bcbe7dfa64e73c36a058125bc168a692a27d281ee9f595fdd48a44"
+    },
+    {
+      "path": "res/values-fa/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/values-fa/values-fa.xml",
+      "directory": false,
+      "bytes": 1382,
+      "compressed_bytes": 514,
+      "compression_method": 8,
+      "crc32": "e5007d44",
+      "sha256": "d96b19f4d4cc7a693cb987c9cfbe3ed4d31c1e658ef5c7be9f6dbe643b322829"
+    },
+    {
+      "path": "res/values-ko/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/values-ko/values-ko.xml",
+      "directory": false,
+      "bytes": 3419,
+      "compressed_bytes": 974,
+      "compression_method": 8,
+      "crc32": "148c48a4",
+      "sha256": "04111a00fe12825b20d11aaf7f102261e5e668b14d1e746d86184fad6c1e544c"
+    },
+    {
+      "path": "res/xml/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "res/xml/godot_provider_paths.xml",
+      "directory": false,
+      "bytes": 212,
+      "compressed_bytes": 140,
+      "compression_method": 8,
+      "crc32": "0aec3ef1",
+      "sha256": "67d2d069cb6d166a63011ea739c260f6f5c4c33b69d279f9a2a9784bfd9d75ea"
+    },
+    {
+      "path": "assets/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "assets/hc-licenses/",
+      "directory": true,
+      "bytes": 0,
+      "compressed_bytes": 2,
+      "compression_method": 8,
+      "crc32": "00000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "assets/hc-licenses/AUTHORS.md",
+      "directory": false,
+      "bytes": 7609,
+      "compressed_bytes": 3971,
+      "compression_method": 8,
+      "crc32": "e5c9b2ca",
+      "sha256": "c8de74006eae89f295b47b6be2e49fc7ca795937a07d9ef895a93c79a8a1cb84"
+    },
+    {
+      "path": "assets/hc-licenses/COPYRIGHT.txt",
+      "directory": false,
+      "bytes": 70362,
+      "compressed_bytes": 21061,
+      "compression_method": 8,
+      "crc32": "eaceb0bf",
+      "sha256": "99fe137bab2c1f182fed0d6bf8ca5eef5261a3fd600b85ee1a3ae157aba16971"
+    },
+    {
+      "path": "assets/hc-licenses/LICENSE.txt",
+      "directory": false,
+      "bytes": 1149,
+      "compressed_bytes": 682,
+      "compression_method": 8,
+      "crc32": "b0cf0380",
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    {
+      "path": "assets/hc-licenses/LOGO_LICENSE.md",
+      "directory": false,
+      "bytes": 213,
+      "compressed_bytes": 165,
+      "compression_method": 8,
+      "crc32": "de345566",
+      "sha256": "a79a0ba4bc3dddb74b26be48241700575e0a8abdee13066a8bee931353c041cd"
+    },
+    {
+      "path": "META-INF/com/android/build/gradle/aar-metadata.properties",
+      "directory": false,
+      "bytes": 156,
+      "compressed_bytes": 111,
+      "compression_method": 8,
+      "crc32": "83d307b2",
+      "sha256": "9cc8517bbdf06d879f57a2cfd6f8c6914e48800d443421cd850971945f98e7b2"
+    },
+    {
+      "path": "jni/arm64-v8a/libgodot_android.so",
+      "directory": false,
+      "bytes": 11659896,
+      "compressed_bytes": 5037731,
+      "compression_method": 8,
+      "crc32": "aabb7a69",
+      "sha256": "ad6f9e7d8341524e0825a4e789ad093eb3c2f444cd1946d39bf380098437584a"
+    },
+    {
+      "path": "jni/armeabi-v7a/libgodot_android.so",
+      "directory": false,
+      "bytes": 12460380,
+      "compressed_bytes": 5198496,
+      "compression_method": 8,
+      "crc32": "cd267b9a",
+      "sha256": "0b946921da646bad36f4720aef29ba8edfb23a782d81a62492bd1c0e70a8571b"
+    }
+  ],
+  "comparison_with_input_candidate": {
+    "size_delta_bytes": -3963714,
+    "size_reduction_percent": 27.1875,
+    "note": "Native payloads differ; this is an artifact-size comparison, not an isolated packaging-only benchmark."
+  },
+  "negative_cases": [
+    {
+      "case": "ABI swap",
+      "rejected": true,
+      "reason": "Native SHA/content mismatch: arm64-v8a"
+    },
+    {
+      "case": "one-byte native member mutation",
+      "rejected": true,
+      "reason": "Native SHA/content mismatch: arm64-v8a"
+    }
+  ],
+  "limitations": [
+    "No Gradle consumer assembly, Android installation, runtime, or device performance was performed.",
+    "The build helper's named BASE AAR and its source-side native audit files are absent from the OS312 input ZIP; the local OS39 AAR was used only after byte-for-byte equality of all 49 non-JNI ZIP members (34 files and 15 directories) with the candidate AAR was verified.",
+    "The existing OS312 AAR's native entries do not match the OS220/OS245 source pair; a new candidate was assembled from that source pair."
+  ],
+  "actions": [
+    "input and base ZIP CRC/hash verification",
+    "in-memory source and non-JNI comparison",
+    "AAR assembly in storage",
+    "positive ABI/hash/alignment verification",
+    "in-memory ABI-swap and one-byte-mutation negative cases"
+  ]
+}

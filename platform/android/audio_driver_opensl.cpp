@@ -39,6 +39,9 @@
 
 void AudioDriverOpenSL::_buffer_callback(
 		SLAndroidSimpleBufferQueueItf queueItf) {
+	if (stopping.load()) {
+		return;
+	}
 	bool mix = true;
 
 	if (pause) {
@@ -69,7 +72,9 @@ void AudioDriverOpenSL::_buffer_callback(
 		ptr[i] = src_buff[i] >> 16;
 	}
 
-	(*queueItf)->Enqueue(queueItf, ptr, 4 * buffer_size);
+	if (!stopping.load()) {
+		(*queueItf)->Enqueue(queueItf, ptr, 4 * buffer_size);
+	}
 }
 
 void AudioDriverOpenSL::_buffer_callbacks(
@@ -85,6 +90,8 @@ const char *AudioDriverOpenSL::get_name() const {
 }
 
 Error AudioDriverOpenSL::init() {
+	// HC_OPENSL_RESTART_SAFE
+	stopping.store(false);
 	SLresult res;
 	SLEngineOption EngineOption[] = {
 		{ (SLuint32)SL_ENGINEOPTION_THREADSAFE, (SLuint32)SL_BOOLEAN_TRUE }
@@ -188,12 +195,18 @@ void AudioDriverOpenSL::start() {
 }
 
 void AudioDriverOpenSL::_record_buffer_callback(SLAndroidSimpleBufferQueueItf queueItf) {
+	if (stopping.load()) {
+		return;
+	}
 	for (int i = 0; i < rec_buffer.size(); i++) {
 		int32_t sample = rec_buffer[i] << 16;
 		input_buffer_write(sample);
 		input_buffer_write(sample); // call twice to convert to Stereo
 	}
 
+	if (stopping.load()) {
+		return;
+	}
 	SLresult res = (*recordBufferQueueItf)->Enqueue(recordBufferQueueItf, rec_buffer.ptrw(), rec_buffer.size() * sizeof(int16_t));
 	ERR_FAIL_COND(res != SL_RESULT_SUCCESS);
 }
@@ -317,7 +330,52 @@ void AudioDriverOpenSL::unlock() {
 }
 
 void AudioDriverOpenSL::finish() {
-	(*sl)->Destroy(sl);
+	// HC_OPENSL_SAFE_SHUTDOWN: stop callbacks before releasing their buffers.
+	stopping.store(true);
+	active = false;
+	if (recordItf) {
+		(*recordItf)->SetRecordState(recordItf, SL_RECORDSTATE_STOPPED);
+	}
+	if (recordBufferQueueItf) {
+		(*recordBufferQueueItf)->Clear(recordBufferQueueItf);
+	}
+	if (recorder) {
+		(*recorder)->Destroy(recorder);
+		recorder = nullptr;
+	}
+	recordItf = nullptr;
+	recordBufferQueueItf = nullptr;
+	if (playItf) {
+		(*playItf)->SetPlayState(playItf, SL_PLAYSTATE_STOPPED);
+	}
+	if (bufferQueueItf) {
+		(*bufferQueueItf)->Clear(bufferQueueItf);
+	}
+	if (player) {
+		(*player)->Destroy(player);
+		player = nullptr;
+	}
+	playItf = nullptr;
+	bufferQueueItf = nullptr;
+	if (OutputMix) {
+		(*OutputMix)->Destroy(OutputMix);
+		OutputMix = nullptr;
+	}
+	if (sl) {
+		(*sl)->Destroy(sl);
+		sl = nullptr;
+	}
+	EngineItf = nullptr;
+	if (mixdown_buffer) {
+		memdelete_arr(mixdown_buffer);
+		mixdown_buffer = nullptr;
+	}
+	for (int i = 0; i < BUFFER_COUNT; i++) {
+		if (buffers[i]) {
+			memdelete_arr(buffers[i]);
+			buffers[i] = nullptr;
+		}
+	}
 }
 
 void AudioDriverOpenSL::set_pause(bool p_pause) {

@@ -1,0 +1,46 @@
+format: "horn-compact-task-acceptance/v1"
+project: "Horn Compact"
+task_id: "HC-APK-NOTICES-158-ARGOS"
+accepted: true
+accepted_at_utc: "2026-12-30T21:32:00Z"
+accepted_by: "Argos"
+accepted_by_thread_id: "01a2bde4-ea4d-7d30-af1d-673379ad4727"
+source_board: "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-BOARD-156-159-d6df7ccb077bf159-ab4f3054.yaml"
+caligula_decision: "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-CALIGULA-DISTRIBUTION-156-159-79d9dab5a908a8e9-b6092fd3.yaml"
+start_gate:
+  os169: "completed_with_findings"
+scope_acknowledged:
+  - "Identify applicable third-party notices from OS155 and their original bytes/hashes."
+  - "Determine a reproducible Android packaging point and verify APK contents, signatures and startup where the local toolchain permits."
+  - "Keep original APKs and licenses unchanged; all outputs stay in private local storage."
+constraints_acknowledged:
+  - "no_git"
+  - "no_network"
+  - "no_publication_or_external_transfer"
+  - "no_original_apk_or_license_mutation"
+  - "do_not_read_or_expose_private_signing_key_material"
+*** Add File: /home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-APK-NOTICES-158-ARGOS/cleanup.yaml
+schema_version: 1
+project: "Horn Compact"
+task_id: "HC-APK-NOTICES-158-ARGOS"
+status: "in_progress"
+storage:
+  mount: "/home/busta/armazenamento/HD-NTFS"
+  source: "/dev/sda3"
+  filesystem: "fuseblk"
+  task_directory: "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-APK-NOTICES-158-ARGOS"
+scope_paths:
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-BOARD-156-159-d6df7ccb077bf159-ab4f3054.yaml"
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-CALIGULA-DISTRIBUTION-156-159-79d9dab5a908a8e9-b6092fd3.yaml"
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-INTEGRATION-REVIEW-155-7215d3bc263e6bd8-934029e4.zip"
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-STARTUP-INTEGRATION-GC-V3-53e752a21d920167-d432e8c4.zip"
+  - "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-GC-NOTICE-AUTHORS-104-19cf2a56c4030692-e7114726.zip"
+retention_rules:
+  preserve:
+    - "All input bundles, APKs and original notice/license bytes."
+    - "This task's acceptance, report, audit, integration helper, board records and checksum manifest."
+  cleanup_criterion: "Only task-owned temporary paths may be removed after exact-path and in-use checks."
+temporary_paths: []
+removed_paths: []
+estimated_recoverable_bytes: 0
+notes: "Read-only provenance and packaging feasibility work started; no original inputs modified and no temporary files created."

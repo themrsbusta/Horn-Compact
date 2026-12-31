@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "issues": [],
+  "platform": "Android",
+  "engine": {
+    "major": 3,
+    "minor": 6,
+    "patch": 0,
+    "hex": 198144,
+    "status": "stable",
+    "build": "custom_build",
+    "year": 2024,
+    "hash": "unknown",
+    "string": "3.6-stable (custom_build)"
+  },
+  "cases": [
+    {
+      "id": "piece-000-wav",
+      "iteration": 0,
+      "duration": 0.4,
+      "seek_observed": true,
+      "wraps": 3,
+      "release_ms": 0,
+      "before": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 664
+      },
+      "after": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 669
+      },
+      "load_ms": 3
+    },
+    {
+      "id": "piece-000-ogg",
+      "iteration": 0,
+      "duration": 0.4,
+      "seek_observed": true,
+      "wraps": 3,
+      "release_ms": 0,
+      "before": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 668
+      },
+      "after": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 670
+      },
+      "load_ms": 33
+    },
+    {
+      "id": "piece-001-wav",
+      "iteration": 0,
+      "duration": 0.44,
+      "seek_observed": true,
+      "wraps": 2,
+      "release_ms": 0,
+      "before": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 669
+      },
+      "after": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 670
+      },
+      "load_ms": 3
+    },
+    {
+      "id": "piece-001-ogg",
+      "iteration": 0,
+      "duration": 0.44,
+      "seek_observed": true,
+      "wraps": 2,
+      "release_ms": 0,
+      "before": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 669
+      },
+      "after": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 670
+      },
+      "load_ms": 8
+    },
+    {
+      "id": "piece-000-wav",
+      "iteration": 1,
+      "duration": 0.4,
+      "seek_observed": true,
+      "wraps": 3,
+      "release_ms": 0,
+      "before": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 669
+      },
+      "after": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 670
+      },
+      "load_ms": 2
+    },
+    {
+      "id": "piece-000-ogg",
+      "iteration": 1,
+      "duration": 0.4,
+      "seek_observed": true,
+      "wraps": 3,
+      "release_ms": 0,
+      "before": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 669
+      },
+      "after": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 670
+      },
+      "load_ms": 4
+    },
+    {
+      "id": "piece-001-wav",
+      "iteration": 1,
+      "duration": 0.44,
+      "seek_observed": true,
+      "wraps": 2,
+      "release_ms": 0,
+      "before": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 669
+      },
+      "after": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 670
+      },
+      "load_ms": 1
+    },
+    {
+      "id": "piece-001-ogg",
+      "iteration": 1,
+      "duration": 0.44,
+      "seek_observed": true,
+      "wraps": 3,
+      "release_ms": 0,
+      "before": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 669
+      },
+      "after": {
+        "static_bytes": 0,
+        "resources": 1,
+        "objects": 670
+      },
+      "load_ms": 3
+    }
+  ]
+}

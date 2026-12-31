@@ -1,0 +1,14 @@
+{
+  "derivatives": 9,
+  "errors": 0,
+  "failures": 0,
+  "format": "hc277-evidence/1",
+  "pixel_comparison": "not_run",
+  "prepare_check": "passed",
+  "process_memory": "not_measured",
+  "python": "3.11.9",
+  "raster_time": "not_measured",
+  "rasterization": "not_run",
+  "source_assets": 3,
+  "tests_run": 8
+}

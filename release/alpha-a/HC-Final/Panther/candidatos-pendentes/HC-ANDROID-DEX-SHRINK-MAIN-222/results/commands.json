@@ -1,0 +1,249 @@
+[
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\javac.exe",
+      "-cp",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\classes;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-dexlib2\\3.0.9\\smali-dexlib2-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-util\\3.0.9\\smali-util-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-baksmali\\3.0.9\\smali-baksmali-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\google\\guava\\guava\\33.7.2-jre\\guava-33.7.2-jre.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\google\\guava\\failureaccess\\1.0.3\\failureaccess-1.0.3.jar",
+      "-d",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\classes",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-MAIN-222\\StripDebug.java",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-MAIN-222\\CompareDex.java"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\java.exe",
+      "-Xmx1g",
+      "-Djava.io.tmpdir=G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build",
+      "-cp",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\classes;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-dexlib2\\3.0.9\\smali-dexlib2-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-util\\3.0.9\\smali-util-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-baksmali\\3.0.9\\smali-baksmali-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\google\\guava\\guava\\33.7.2-jre\\guava-33.7.2-jre.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\google\\guava\\failureaccess\\1.0.3\\failureaccess-1.0.3.jar",
+      "StripDebug",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\original.dex",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\stripped.dex"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\java.exe",
+      "-Xmx1g",
+      "-Djava.io.tmpdir=G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build",
+      "-cp",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\classes;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-dexlib2\\3.0.9\\smali-dexlib2-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-util\\3.0.9\\smali-util-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-baksmali\\3.0.9\\smali-baksmali-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\google\\guava\\guava\\33.7.2-jre\\guava-33.7.2-jre.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\google\\guava\\failureaccess\\1.0.3\\failureaccess-1.0.3.jar",
+      "CompareDex",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\original.dex",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\stripped.dex"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": "classes=3723 mismatches=0\n"
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\java.exe",
+      "-Xmx1g",
+      "-Djava.io.tmpdir=G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build",
+      "-cp",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\classes;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-dexlib2\\3.0.9\\smali-dexlib2-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-util\\3.0.9\\smali-util-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\android\\tools\\smali\\smali-baksmali\\3.0.9\\smali-baksmali-3.0.9.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\google\\guava\\guava\\33.7.2-jre\\guava-33.7.2-jre.jar;G:\\Horn-Compact\\HC-EMULATOR-SETUP-PANTHER-01\\sdk\\cmdline-tools\\latest\\lib\\external\\com\\google\\guava\\failureaccess\\1.0.3\\failureaccess-1.0.3.jar",
+      "CompareDex",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\original.dex",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\negative.dex"
+    ],
+    "exit": 1,
+    "stderr": "",
+    "stdout": "DIFF Landroid/support/v4/app/INotificationSideChannel$Default;\nclasses=3723 mismatches=1\n"
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\keytool.exe",
+      "-genkeypair",
+      "-keystore",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\test-only.jks",
+      "-storetype",
+      "JKS",
+      "-alias",
+      "hc222",
+      "-keyalg",
+      "RSA",
+      "-keysize",
+      "2048",
+      "-validity",
+      "2",
+      "-dname",
+      "CN=HC-222-Local-Test",
+      "-storepass:env",
+      "HC222_KS_PASS",
+      "-keypass:env",
+      "HC222_KS_PASS",
+      "-noprompt"
+    ],
+    "exit": 0,
+    "stderr": "Generating 2.048 bit RSA key pair and self-signed certificate (SHA256withRSA) with a validity of 2 days\n\tfor: CN=HC-222-Local-Test\n\nWarning:\nThe JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using \"keytool -importkeystore -srckeystore G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\test-only.jks -destkeystore G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\test-only.jks -deststoretype pkcs12\".\n",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\zipalign.exe",
+      "-p",
+      "4",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\control-unsigned.apk",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\control-aligned.apk"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\java.exe",
+      "-Xmx1g",
+      "-Djava.io.tmpdir=G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build",
+      "-jar",
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\lib\\apksigner.jar",
+      "sign",
+      "--ks",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\test-only.jks",
+      "--ks-key-alias",
+      "hc222",
+      "--ks-pass",
+      "env:HC222_KS_PASS",
+      "--key-pass",
+      "env:HC222_KS_PASS",
+      "--v1-signing-enabled",
+      "true",
+      "--v2-signing-enabled",
+      "true",
+      "--out",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\control.apk",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\control-aligned.apk"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\java.exe",
+      "-Xmx1g",
+      "-Djava.io.tmpdir=G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build",
+      "-jar",
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\lib\\apksigner.jar",
+      "verify",
+      "--verbose",
+      "--print-certs",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\control.apk"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": "Verifies\nVerified using v1 scheme (JAR signing): true\nVerified using v2 scheme (APK Signature Scheme v2): true\nNumber of signers: 1\nSigner #1 certificate DN: CN=HC-222-Local-Test\nSigner #1 certificate SHA-256 digest: 9ebe55ba91899d67301f8088f09283588a17c506519332d2f8219795ec19c027\nSigner #1 certificate SHA-1 digest: f3987e42b42ea8331398080edeff07f929b0cd54\nSigner #1 certificate MD5 digest: 3214d561f311cf82dd0abc9b57aa28d6\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: e79b0902fbb5722ae377ca72ceb34459a7bc1ae1be8400174f375b9b84e0ea08\nSigner #1 public key SHA-1 digest: 9723ee7bd8b0d187b313c8fcfe1e5c1f491d7227\nSigner #1 public key MD5 digest: 85d33273ebc6424c9e039611540c7b47\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\zipalign.exe",
+      "-c",
+      "-p",
+      "4",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\control.apk"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\aapt.exe",
+      "dump",
+      "xmltree",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\control.apk",
+      "AndroidManifest.xml"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": "N: android=http://schemas.android.com/apk/res/android\n  E: manifest (line=2)\n    A: android:versionCode(0x0101021b)=(type 0x10)0x1\n    A: android:versionName(0x0101021c)=\"1.0\" (Raw: \"1.0\")\n    A: android:compileSdkVersion(0x01010572)=(type 0x10)0x23\n    A: android:compileSdkVersionCodename(0x01010573)=\"15\" (Raw: \"15\")\n    A: package=\"com.panthera.hc.sdkconsumer\" (Raw: \"com.panthera.hc.sdkconsumer\")\n    A: platformBuildVersionCode=(type 0x10)0x23\n    A: platformBuildVersionName=(type 0x10)0xf\n    E: uses-sdk (line=7)\n      A: android:minSdkVersion(0x0101020c)=(type 0x10)0x13\n      A: android:targetSdkVersion(0x01010270)=(type 0x10)0x22\n    E: uses-feature (line=11)\n      A: android:glEsVersion(0x01010281)=(type 0x11)0x20000\n      A: android:required(0x0101028e)=(type 0x12)0xffffffff\n    E: application (line=15)\n      A: android:theme(0x01010000)=@0x103000a\n      A: android:label(0x01010001)=\"HC SDK consumer\" (Raw: \"HC SDK consumer\")\n      A: android:allowBackup(0x01010280)=(type 0x12)0x0\n      A: android:extractNativeLibs(0x010104ea)=(type 0x12)0xffffffff\n      A: android:appComponentFactory(0x0101057a)=\"androidx.core.app.CoreComponentFactory\" (Raw: \"androidx.core.app.CoreComponentFactory\")\n      E: activity (line=21)\n        A: android:name(0x01010003)=\"com.panthera.hc.sdkconsumer.GodotApp\" (Raw: \"com.panthera.hc.sdkconsumer.GodotApp\")\n        A: android:exported(0x01010010)=(type 0x12)0xffffffff\n        A: android:configChanges(0x0101001f)=(type 0x11)0x1ff0\n        E: intent-filter (line=25)\n          E: action (line=26)\n            A: android:name(0x01010003)=\"android.intent.action.MAIN\" (Raw: \"android.intent.action.MAIN\")\n          E: category (line=28)\n            A: android:name(0x01010003)=\"android.intent.category.LAUNCHER\" (Raw: \"android.intent.category.LAUNCHER\")\n      E: meta-data (line=31)\n        A: android:name(0x01010003)=\"org.godotengine.library.version\" (Raw: \"org.godotengine.library.version\")\n        A: android:value(0x01010024)=\"custom_build\" (Raw: \"custom_build\")\n      E: service (line=35)\n        A: android:name(0x01010003)=\"org.godotengine.godot.GodotDownloaderService\" (Raw: \"org.godotengine.godot.GodotDownloaderService\")\n      E: activity (line=37)\n        A: android:theme(0x01010000)=@0x1030010\n        A: android:name(0x01010003)=\"org.godotengine.godot.utils.ProcessPhoenix\" (Raw: \"org.godotengine.godot.utils.ProcessPhoenix\")\n        A: android:exported(0x01010010)=(type 0x12)0x0\n        A: android:process(0x01010011)=\":phoenix\" (Raw: \":phoenix\")\n      E: provider (line=43)\n        A: android:name(0x01010003)=\"androidx.core.content.FileProvider\" (Raw: \"androidx.core.content.FileProvider\")\n        A: android:exported(0x01010010)=(type 0x12)0x0\n        A: android:authorities(0x01010018)=\"com.panthera.hc.sdkconsumer.fileprovider\" (Raw: \"com.panthera.hc.sdkconsumer.fileprovider\")\n        A: android:grantUriPermissions(0x0101001b)=(type 0x12)0xffffffff\n        E: meta-data (line=48)\n          A: android:name(0x01010003)=\"android.support.FILE_PROVIDER_PATHS\" (Raw: \"android.support.FILE_PROVIDER_PATHS\")\n          A: android:resource(0x01010025)=@0x7f0e0000\n      E: provider (line=52)\n        A: android:name(0x01010003)=\"androidx.startup.InitializationProvider\" (Raw: \"androidx.startup.InitializationProvider\")\n        A: android:exported(0x01010010)=(type 0x12)0x0\n        A: android:authorities(0x01010018)=\"com.panthera.hc.sdkconsumer.androidx-startup\" (Raw: \"com.panthera.hc.sdkconsumer.androidx-startup\")\n        E: meta-data (line=56)\n          A: android:name(0x01010003)=\"androidx.profileinstaller.ProfileInstallerInitializer\" (Raw: \"androidx.profileinstaller.ProfileInstallerInitializer\")\n          A: android:value(0x01010024)=\"androidx.startup\" (Raw: \"androidx.startup\")\n      E: receiver (line=61)\n        A: android:name(0x01010003)=\"androidx.profileinstaller.ProfileInstallReceiver\" (Raw: \"androidx.profileinstaller.ProfileInstallReceiver\")\n        A: android:permission(0x01010006)=\"android.permission.DUMP\" (Raw: \"android.permission.DUMP\")\n        A: android:enabled(0x0101000e)=(type 0x12)0xffffffff\n        A: android:exported(0x01010010)=(type 0x12)0xffffffff\n        A: android:directBootAware(0x01010505)=(type 0x12)0x0\n        E: intent-filter (line=67)\n          E: action (line=68)\n            A: android:name(0x01010003)=\"androidx.profileinstaller.action.INSTALL_PROFILE\" (Raw: \"androidx.profileinstaller.action.INSTALL_PROFILE\")\n        E: intent-filter (line=70)\n          E: action (line=71)\n            A: android:name(0x01010003)=\"androidx.profileinstaller.action.SKIP_FILE\" (Raw: \"androidx.profileinstaller.action.SKIP_FILE\")\n        E: intent-filter (line=73)\n          E: action (line=74)\n            A: android:name(0x01010003)=\"androidx.profileinstaller.action.SAVE_PROFILE\" (Raw: \"androidx.profileinstaller.action.SAVE_PROFILE\")\n        E: intent-filter (line=76)\n          E: action (line=77)\n            A: android:name(0x01010003)=\"androidx.profileinstaller.action.BENCHMARK_OPERATION\" (Raw: \"androidx.profileinstaller.action.BENCHMARK_OPERATION\")\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\zipalign.exe",
+      "-p",
+      "4",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\opt-in-unsigned.apk",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\opt-in-aligned.apk"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\java.exe",
+      "-Xmx1g",
+      "-Djava.io.tmpdir=G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build",
+      "-jar",
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\lib\\apksigner.jar",
+      "sign",
+      "--ks",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\test-only.jks",
+      "--ks-key-alias",
+      "hc222",
+      "--ks-pass",
+      "env:HC222_KS_PASS",
+      "--key-pass",
+      "env:HC222_KS_PASS",
+      "--v1-signing-enabled",
+      "true",
+      "--v2-signing-enabled",
+      "true",
+      "--out",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\opt-in.apk",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\opt-in-aligned.apk"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Microsoft\\jdk-17.0.8.7-hotspot\\bin\\java.exe",
+      "-Xmx1g",
+      "-Djava.io.tmpdir=G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build",
+      "-jar",
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\lib\\apksigner.jar",
+      "verify",
+      "--verbose",
+      "--print-certs",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\opt-in.apk"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": "Verifies\nVerified using v1 scheme (JAR signing): true\nVerified using v2 scheme (APK Signature Scheme v2): true\nNumber of signers: 1\nSigner #1 certificate DN: CN=HC-222-Local-Test\nSigner #1 certificate SHA-256 digest: 9ebe55ba91899d67301f8088f09283588a17c506519332d2f8219795ec19c027\nSigner #1 certificate SHA-1 digest: f3987e42b42ea8331398080edeff07f929b0cd54\nSigner #1 certificate MD5 digest: 3214d561f311cf82dd0abc9b57aa28d6\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: e79b0902fbb5722ae377ca72ceb34459a7bc1ae1be8400174f375b9b84e0ea08\nSigner #1 public key SHA-1 digest: 9723ee7bd8b0d187b313c8fcfe1e5c1f491d7227\nSigner #1 public key MD5 digest: 85d33273ebc6424c9e039611540c7b47\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\zipalign.exe",
+      "-c",
+      "-p",
+      "4",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\opt-in.apk"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\Busta\\AppData\\Local\\Android\\Sdk\\build-tools\\27.0.3\\aapt.exe",
+      "dump",
+      "xmltree",
+      "G:\\Horn-Compact\\HC-ANDROID-DEX-SHRINK-RUN-MAIN-222.tempd\\repro-final-build\\opt-in.apk",
+      "AndroidManifest.xml"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": "N: android=http://schemas.android.com/apk/res/android\n  E: manifest (line=2)\n    A: android:versionCode(0x0101021b)=(type 0x10)0x1\n    A: android:versionName(0x0101021c)=\"1.0\" (Raw: \"1.0\")\n    A: android:compileSdkVersion(0x01010572)=(type 0x10)0x23\n    A: android:compileSdkVersionCodename(0x01010573)=\"15\" (Raw: \"15\")\n    A: package=\"com.panthera.hc.sdkconsumer\" (Raw: \"com.panthera.hc.sdkconsumer\")\n    A: platformBuildVersionCode=(type 0x10)0x23\n    A: platformBuildVersionName=(type 0x10)0xf\n    E: uses-sdk (line=7)\n      A: android:minSdkVersion(0x0101020c)=(type 0x10)0x13\n      A: android:targetSdkVersion(0x01010270)=(type 0x10)0x22\n    E: uses-feature (line=11)\n      A: android:glEsVersion(0x01010281)=(type 0x11)0x20000\n      A: android:required(0x0101028e)=(type 0x12)0xffffffff\n    E: application (line=15)\n      A: android:theme(0x01010000)=@0x103000a\n      A: android:label(0x01010001)=\"HC SDK consumer\" (Raw: \"HC SDK consumer\")\n      A: android:allowBackup(0x01010280)=(type 0x12)0x0\n      A: android:extractNativeLibs(0x010104ea)=(type 0x12)0xffffffff\n      A: android:appComponentFactory(0x0101057a)=\"androidx.core.app.CoreComponentFactory\" (Raw: \"androidx.core.app.CoreComponentFactory\")\n      E: activity (line=21)\n        A: android:name(0x01010003)=\"com.panthera.hc.sdkconsumer.GodotApp\" (Raw: \"com.panthera.hc.sdkconsumer.GodotApp\")\n        A: android:exported(0x01010010)=(type 0x12)0xffffffff\n        A: android:configChanges(0x0101001f)=(type 0x11)0x1ff0\n        E: intent-filter (line=25)\n          E: action (line=26)\n            A: android:name(0x01010003)=\"android.intent.action.MAIN\" (Raw: \"android.intent.action.MAIN\")\n          E: category (line=28)\n            A: android:name(0x01010003)=\"android.intent.category.LAUNCHER\" (Raw: \"android.intent.category.LAUNCHER\")\n      E: meta-data (line=31)\n        A: android:name(0x01010003)=\"org.godotengine.library.version\" (Raw: \"org.godotengine.library.version\")\n        A: android:value(0x01010024)=\"custom_build\" (Raw: \"custom_build\")\n      E: service (line=35)\n        A: android:name(0x01010003)=\"org.godotengine.godot.GodotDownloaderService\" (Raw: \"org.godotengine.godot.GodotDownloaderService\")\n      E: activity (line=37)\n        A: android:theme(0x01010000)=@0x1030010\n        A: android:name(0x01010003)=\"org.godotengine.godot.utils.ProcessPhoenix\" (Raw: \"org.godotengine.godot.utils.ProcessPhoenix\")\n        A: android:exported(0x01010010)=(type 0x12)0x0\n        A: android:process(0x01010011)=\":phoenix\" (Raw: \":phoenix\")\n      E: provider (line=43)\n        A: android:name(0x01010003)=\"androidx.core.content.FileProvider\" (Raw: \"androidx.core.content.FileProvider\")\n        A: android:exported(0x01010010)=(type 0x12)0x0\n        A: android:authorities(0x01010018)=\"com.panthera.hc.sdkconsumer.fileprovider\" (Raw: \"com.panthera.hc.sdkconsumer.fileprovider\")\n        A: android:grantUriPermissions(0x0101001b)=(type 0x12)0xffffffff\n        E: meta-data (line=48)\n          A: android:name(0x01010003)=\"android.support.FILE_PROVIDER_PATHS\" (Raw: \"android.support.FILE_PROVIDER_PATHS\")\n          A: android:resource(0x01010025)=@0x7f0e0000\n      E: provider (line=52)\n        A: android:name(0x01010003)=\"androidx.startup.InitializationProvider\" (Raw: \"androidx.startup.InitializationProvider\")\n        A: android:exported(0x01010010)=(type 0x12)0x0\n        A: android:authorities(0x01010018)=\"com.panthera.hc.sdkconsumer.androidx-startup\" (Raw: \"com.panthera.hc.sdkconsumer.androidx-startup\")\n        E: meta-data (line=56)\n          A: android:name(0x01010003)=\"androidx.profileinstaller.ProfileInstallerInitializer\" (Raw: \"androidx.profileinstaller.ProfileInstallerInitializer\")\n          A: android:value(0x01010024)=\"androidx.startup\" (Raw: \"androidx.startup\")\n      E: receiver (line=61)\n        A: android:name(0x01010003)=\"androidx.profileinstaller.ProfileInstallReceiver\" (Raw: \"androidx.profileinstaller.ProfileInstallReceiver\")\n        A: android:permission(0x01010006)=\"android.permission.DUMP\" (Raw: \"android.permission.DUMP\")\n        A: android:enabled(0x0101000e)=(type 0x12)0xffffffff\n        A: android:exported(0x01010010)=(type 0x12)0xffffffff\n        A: android:directBootAware(0x01010505)=(type 0x12)0x0\n        E: intent-filter (line=67)\n          E: action (line=68)\n            A: android:name(0x01010003)=\"androidx.profileinstaller.action.INSTALL_PROFILE\" (Raw: \"androidx.profileinstaller.action.INSTALL_PROFILE\")\n        E: intent-filter (line=70)\n          E: action (line=71)\n            A: android:name(0x01010003)=\"androidx.profileinstaller.action.SKIP_FILE\" (Raw: \"androidx.profileinstaller.action.SKIP_FILE\")\n        E: intent-filter (line=73)\n          E: action (line=74)\n            A: android:name(0x01010003)=\"androidx.profileinstaller.action.SAVE_PROFILE\" (Raw: \"androidx.profileinstaller.action.SAVE_PROFILE\")\n        E: intent-filter (line=76)\n          E: action (line=77)\n            A: android:name(0x01010003)=\"androidx.profileinstaller.action.BENCHMARK_OPERATION\" (Raw: \"androidx.profileinstaller.action.BENCHMARK_OPERATION\")\n"
+  }
+]

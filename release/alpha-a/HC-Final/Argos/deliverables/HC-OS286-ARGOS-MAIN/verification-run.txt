@@ -1,0 +1,6 @@
+HC-OS286 verifier: PASS
+OS285 board-pinned SHA-256: 4ba8ff4542fdef6ac23a171553d2086a94704badaf6df68e2400dd84a8788cc1
+OS285 manifest: 51/51; CRC pass
+OS270 auxiliary observed SHA-256: fc89eb7b683b93366575e40f56f06099e4b784f42086f694259648223ca62685 (not pinned by board)
+APKs: 199 members each; differing paths: 4
+Negative controls: 5/5 passed

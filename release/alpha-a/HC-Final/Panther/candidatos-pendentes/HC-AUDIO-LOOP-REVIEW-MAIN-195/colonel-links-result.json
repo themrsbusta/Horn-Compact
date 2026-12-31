@@ -1,0 +1,18 @@
+﻿{
+    "status":  "completed",
+    "links":  [
+                  {
+                      "path":  "G:\\Horn-Compact\\HC-AUDIO-LOOP-REVIEW-MAIN-195\\shared-audio\\tone.ogg",
+                      "sha256":  "589ccc4462aff78e056b0db5152f07cb4614699493451b70df5abf9a84ff3444",
+                      "target":  "G:\\Horn-Compact\\HC-CANVAS-168-SHARED-INPUTS-MAIN\\assets\\tone.ogg",
+                      "type":  "SymbolicLink"
+                  },
+                  {
+                      "path":  "G:\\Horn-Compact\\HC-AUDIO-LOOP-REVIEW-MAIN-195\\shared-audio\\click.wav",
+                      "sha256":  "f76b05b65436024f1c37a13983b29ba312638c5a62ea97f64cf263f40a1fdcbf",
+                      "target":  "G:\\Horn-Compact\\HC-CANVAS-168-SHARED-INPUTS-MAIN\\assets\\click.wav",
+                      "type":  "SymbolicLink"
+                  }
+              ],
+    "error":  null
+}

@@ -1,0 +1,13 @@
+{
+  "project": "Horn Compact",
+  "task": "144",
+  "status": "completed",
+  "owner": "Main Panther",
+  "reviewer": "Panther B",
+  "platform": "Android API28 x86 AVD with ARMv7 translation",
+  "evidence": "results/",
+  "limitations": [
+    "No physical device",
+    "No acoustic capture"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "project": "Horn Compact",
+  "owner": "Panther",
+  "task": "HC-AUDIO-LOOP-VALIDATION-195",
+  "status": "reviewed_with_stop_limitation",
+  "inputs": "shared-audio",
+  "review": "review.json",
+  "cleanup": "cleanup.yaml",
+  "coordination": "lousa.yaml"
+}

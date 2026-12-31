@@ -1,0 +1,28 @@
+{
+  "task": "HC-AUDIO-LOOP-VALIDATION-195",
+  "state": "reviewed_with_stop_limitation",
+  "independent_evidence": "G:\\Horn-Compact\\HC-AUDIO-LOOP-CONSOLIDATION-PANTHER-C-195\\evidence.json",
+  "evidence_sha256": "0b911f39c55d8505c2efa5f1e2c6879547fdbae13f86accf1cff8d2fe3201481",
+  "checks": 26,
+  "loops": [
+    {
+      "case": "wav_loop",
+      "samples": 210,
+      "wraps": 47,
+      "duration_us": 3504081,
+      "peak_db": -25.589849
+    },
+    {
+      "case": "ogg_loop",
+      "samples": 210,
+      "wraps": 4,
+      "duration_us": 3503340,
+      "peak_db": -26.489094
+    }
+  ],
+  "strict_stop_demonstrated": false,
+  "stop_first_sampled_silence_us": 49427,
+  "playing_true_after_false": 1,
+  "verified_links": 2,
+  "limitation": "Mixer digital Dummy; sem medição acústica ou Android físico."
+}

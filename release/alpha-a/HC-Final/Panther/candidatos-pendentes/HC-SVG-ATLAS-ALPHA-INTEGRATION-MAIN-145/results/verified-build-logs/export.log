@@ -1,0 +1,19 @@
+
+Godot Engine v3.6.stable.official.de2f0f147 - https://godotengine.org
+OpenGL ES 2.0 Renderer: AMD Radeon RX 6600
+ 
+savezip: begin: Packing steps: 102
+	savezip: step 2: Storing File: res://Main.tscn
+	savezip: step 16: Storing File: res://.import/atlas-alpha-mutant.svg-41ecfd2c0b7fc684817b297cce926efd.stex
+	savezip: step 16: Storing File: res://atlas-alpha-mutant.svg.import
+	savezip: step 30: Storing File: res://.import/atlas-alpha-normalized.svg-a41918aa539ccf0fd44e4f422c5186e7.stex
+	savezip: step 30: Storing File: res://atlas-alpha-normalized.svg.import
+	savezip: step 44: Storing File: res://.import/atlas-normalized.svg-a2fcfcab8c6f769df4cab6f1e3c1fd4b.stex
+	savezip: step 44: Storing File: res://atlas-normalized.svg.import
+	savezip: step 59: Storing File: res://atlas.json
+	savezip: step 73: Storing File: res://.import/atlas.svg-181e330abb4a21f0a618970b0eb38a82.stex
+	savezip: step 73: Storing File: res://atlas.svg.import
+	savezip: step 87: Storing File: res://main.gdc
+	savezip: step 102: Storing File: res://main.gd.remap
+	savezip: step 102: Storing File: res://project.binary
+savezip: end

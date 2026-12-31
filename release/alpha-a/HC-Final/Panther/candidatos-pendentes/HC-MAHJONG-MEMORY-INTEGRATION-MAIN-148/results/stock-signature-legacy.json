@@ -1,0 +1,5 @@
+{
+  "exit": 1,
+  "stdout": "",
+  "stderr": "DOES NOT VERIFY\nERROR: APK Signature Scheme v2 signer #1: Malformed additional attribute #1\n"
+}

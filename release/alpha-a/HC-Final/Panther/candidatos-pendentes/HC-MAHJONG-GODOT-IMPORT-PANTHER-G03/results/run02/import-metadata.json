@@ -1,0 +1,194 @@
+{
+  "tile-100": {
+    "scale": 1,
+    "original_sha256": "0f8612f09ec168ffd38711af98b27e2ae32d2125bd5c44908222201d2a5c2680",
+    "staged_sha256": "7a56512e666e4a10fe2fc4459f05b03debca782709e3ef057e50c0cefbde77cd",
+    "stex_sha256": "2d9f4ddc85e42779a03b13d387aa8ee85153d8f5be9293f75635426b0a3f0c45",
+    "header": {
+      "width": 96,
+      "height": 128,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 838,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/tile-100.svg-bd7d4a464c0c8ee05f9332b632948f22.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://tile-100.svg\"\ndest_files=[ \"res://.import/tile-100.svg-bd7d4a464c0c8ee05f9332b632948f22.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=1\n"
+  },
+  "tile-075": {
+    "scale": 0.75,
+    "original_sha256": "0f8612f09ec168ffd38711af98b27e2ae32d2125bd5c44908222201d2a5c2680",
+    "staged_sha256": "7a56512e666e4a10fe2fc4459f05b03debca782709e3ef057e50c0cefbde77cd",
+    "stex_sha256": "daf7d1eee6b1d068b3fe9f0c8818fc06af91659f38221ba02bf72d3dc6531bcd",
+    "header": {
+      "width": 72,
+      "height": 96,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 954,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/tile-075.svg-6030fbcb3bd8d50fdf02246d0f025f9b.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://tile-075.svg\"\ndest_files=[ \"res://.import/tile-075.svg-6030fbcb3bd8d50fdf02246d0f025f9b.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=0.75\n"
+  },
+  "tile-050": {
+    "scale": 0.5,
+    "original_sha256": "0f8612f09ec168ffd38711af98b27e2ae32d2125bd5c44908222201d2a5c2680",
+    "staged_sha256": "7a56512e666e4a10fe2fc4459f05b03debca782709e3ef057e50c0cefbde77cd",
+    "stex_sha256": "a1e2b5cc852ac2c4320220f54ccac409a17ced55dc62707abb5f9998454e3799",
+    "header": {
+      "width": 48,
+      "height": 64,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 520,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/tile-050.svg-79d75852701576093c917c3064ef4ed7.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://tile-050.svg\"\ndest_files=[ \"res://.import/tile-050.svg-79d75852701576093c917c3064ef4ed7.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=0.5\n"
+  },
+  "raio-100": {
+    "scale": 1,
+    "original_sha256": "e4fd51251a20270905977559af01b8eb51213a443d6821678dacd1224820c661",
+    "staged_sha256": "890e2f807d6a3774baaf4414e04decdf8417701f1027ecfd95420688d88df164",
+    "stex_sha256": "9837186f9a9279224b28d9056fad247e90d3c9816e842643e1f96c0ddebfb829",
+    "header": {
+      "width": 64,
+      "height": 64,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 2148,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/raio-100.svg-f8c951defe2534b4eb4b8bfb08d08ff3.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://raio-100.svg\"\ndest_files=[ \"res://.import/raio-100.svg-f8c951defe2534b4eb4b8bfb08d08ff3.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=1\n"
+  },
+  "raio-075": {
+    "scale": 0.75,
+    "original_sha256": "e4fd51251a20270905977559af01b8eb51213a443d6821678dacd1224820c661",
+    "staged_sha256": "890e2f807d6a3774baaf4414e04decdf8417701f1027ecfd95420688d88df164",
+    "stex_sha256": "0492de3834d5e2dd9220bb611d1c819788d4e17ab5b66e2938a1ba917a2fbb52",
+    "header": {
+      "width": 48,
+      "height": 48,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 1640,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/raio-075.svg-ff76564221a27bd8be87582b8f1af55b.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://raio-075.svg\"\ndest_files=[ \"res://.import/raio-075.svg-ff76564221a27bd8be87582b8f1af55b.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=0.75\n"
+  },
+  "raio-050": {
+    "scale": 0.5,
+    "original_sha256": "e4fd51251a20270905977559af01b8eb51213a443d6821678dacd1224820c661",
+    "staged_sha256": "890e2f807d6a3774baaf4414e04decdf8417701f1027ecfd95420688d88df164",
+    "stex_sha256": "6ba690f458cea0641a90f0dba828938eac7450766ed872a9defb4f75b2d1e02e",
+    "header": {
+      "width": 32,
+      "height": 32,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 918,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/raio-050.svg-77dd8e1817b25908047600454873e1e4.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://raio-050.svg\"\ndest_files=[ \"res://.import/raio-050.svg-77dd8e1817b25908047600454873e1e4.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=0.5\n"
+  },
+  "fogo-100": {
+    "scale": 1,
+    "original_sha256": "d0fa1e6045be7eb72f4f458735b609e561755ac9d3180b3bfcab9c0ed20197f7",
+    "staged_sha256": "7a1abf2de32d5a4098fbc5f0297aa88dae1a42f38670d748dd3d788433e94fa4",
+    "stex_sha256": "53a30fd1a4a2dc85b8b13b225f3485d39238b618db22a5a2bb020503be5954a0",
+    "header": {
+      "width": 64,
+      "height": 64,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 3040,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/fogo-100.svg-a9c34e63066f6f385899098cc37690b4.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://fogo-100.svg\"\ndest_files=[ \"res://.import/fogo-100.svg-a9c34e63066f6f385899098cc37690b4.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=1\n"
+  },
+  "fogo-075": {
+    "scale": 0.75,
+    "original_sha256": "d0fa1e6045be7eb72f4f458735b609e561755ac9d3180b3bfcab9c0ed20197f7",
+    "staged_sha256": "7a1abf2de32d5a4098fbc5f0297aa88dae1a42f38670d748dd3d788433e94fa4",
+    "stex_sha256": "2f7c0421405c431434e5c3cda9a8870e961be13820caa0bbf3981aca765a8287",
+    "header": {
+      "width": 48,
+      "height": 48,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 2196,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/fogo-075.svg-a50c77bc6f3216bd20e7da98826b7683.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://fogo-075.svg\"\ndest_files=[ \"res://.import/fogo-075.svg-a50c77bc6f3216bd20e7da98826b7683.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=0.75\n"
+  },
+  "fogo-050": {
+    "scale": 0.5,
+    "original_sha256": "d0fa1e6045be7eb72f4f458735b609e561755ac9d3180b3bfcab9c0ed20197f7",
+    "staged_sha256": "7a1abf2de32d5a4098fbc5f0297aa88dae1a42f38670d748dd3d788433e94fa4",
+    "stex_sha256": "8a5f69437bf71b081fb80e77e35ed24153a694ec7442aae4ace2aa4514cd54f0",
+    "header": {
+      "width": 32,
+      "height": 32,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 1360,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/fogo-050.svg-5b8e562714ca2e711adb2f6219b1e8cb.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://fogo-050.svg\"\ndest_files=[ \"res://.import/fogo-050.svg-5b8e562714ca2e711adb2f6219b1e8cb.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=0.5\n"
+  },
+  "vento-100": {
+    "scale": 1,
+    "original_sha256": "99e0b57acf3891f70cb741a30d138d954cb07a088c7ac622e2197feb1e5d1f2f",
+    "staged_sha256": "21a2eae3af3bc126bed304a057aaa0d29aa36efa5a0fd4822eebcae2838df131",
+    "stex_sha256": "7a42021b0fbd788e5406724a8c28fb33067f6b140cbe90aff7cb0bd98e9f1d97",
+    "header": {
+      "width": 64,
+      "height": 64,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 2396,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/vento-100.svg-6c5e5df87ca48cf6b059146bbabfa297.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://vento-100.svg\"\ndest_files=[ \"res://.import/vento-100.svg-6c5e5df87ca48cf6b059146bbabfa297.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=1\n"
+  },
+  "vento-075": {
+    "scale": 0.75,
+    "original_sha256": "99e0b57acf3891f70cb741a30d138d954cb07a088c7ac622e2197feb1e5d1f2f",
+    "staged_sha256": "21a2eae3af3bc126bed304a057aaa0d29aa36efa5a0fd4822eebcae2838df131",
+    "stex_sha256": "28d2868b6272beff123ccb5c98daebd19e473a6da3428891f04b592b9e23d7c5",
+    "header": {
+      "width": 48,
+      "height": 48,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 1792,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/vento-075.svg-e591d3debf3102d4d4512cdfefcef2b3.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://vento-075.svg\"\ndest_files=[ \"res://.import/vento-075.svg-e591d3debf3102d4d4512cdfefcef2b3.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=0.75\n"
+  },
+  "vento-050": {
+    "scale": 0.5,
+    "original_sha256": "99e0b57acf3891f70cb741a30d138d954cb07a088c7ac622e2197feb1e5d1f2f",
+    "staged_sha256": "21a2eae3af3bc126bed304a057aaa0d29aa36efa5a0fd4822eebcae2838df131",
+    "stex_sha256": "ddad9ad7a2ec7f3a32d7357b4ed84dcc238638d1e1ab8f84720dd63313d337d4",
+    "header": {
+      "width": 32,
+      "height": 32,
+      "flags": 4,
+      "format": 119537664,
+      "mips": 1,
+      "payload_bytes": 1074,
+      "codec": "WEBP"
+    },
+    "import_config": "[remap]\n\nimporter=\"texture\"\ntype=\"StreamTexture\"\npath=\"res://.import/vento-050.svg-48e35e444519751b717c6b869dfda461.stex\"\nmetadata={\n\"vram_texture\": false\n}\n\n[deps]\n\nsource_file=\"res://vento-050.svg\"\ndest_files=[ \"res://.import/vento-050.svg-48e35e444519751b717c6b869dfda461.stex\" ]\n\n[params]\n\ncompress/mode=0\ncompress/lossy_quality=0.7\ncompress/hdr_mode=0\ncompress/bptc_ldr=0\ncompress/normal_map=0\nflags/repeat=0\nflags/filter=true\nflags/mipmaps=false\nflags/anisotropic=false\nflags/srgb=2\nprocess/fix_alpha_border=true\nprocess/premult_alpha=false\nprocess/HDR_as_SRGB=false\nprocess/invert_color=false\nprocess/normal_map_invert_y=false\nstream=false\nsize_limit=0\ndetect_3d=true\nsvg/scale=0.5\n"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "tool": "CleanUp Express MCP",
+  "pid": 38716,
+  "conclusion": "status: completed\nfiles: 35\ndirectories: 2\nlogical_bytes: 240260\nrecovered_bytes: 240260\nelapsed: 0.062\nfailures: []\n",
+  "targets_absent": 37,
+  "plan_sha256": "e7771255f85ca37b2e91811d1d08aa8232fb234025553fac7e9c5c020c0b2148"
+}

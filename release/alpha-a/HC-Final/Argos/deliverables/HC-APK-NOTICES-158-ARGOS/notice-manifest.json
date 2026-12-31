@@ -1,0 +1,40 @@
+{
+  "format": "hc-apk-notices-158/1",
+  "task_id": "HC-APK-NOTICES-158-ARGOS",
+  "source_bundle": {
+    "path": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-STARTUP-INTEGRATION-GC-V3-53e752a21d920167-d432e8c4.zip",
+    "bytes": 44649382,
+    "sha256": "53e752a21d9201678e97c6e6e9760075da30a306f30ee1e82f700b19ac326af2"
+  },
+  "source_evidence_member": "docs/hc-integration-review-155/inputs/release/artifact-audit.json",
+  "source_evidence_sha256": "b0d2b0f26648096701e267c4fe05bdd0eac0c4d1089c48d8f1f9405c9511de69",
+  "destination_prefix": "assets/licenses/hc-startup-64-gc/",
+  "notice_files": [
+    {
+      "source_member": "licenses/hc-startup-64-gc/AUTHORS.md",
+      "destination": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-APK-NOTICES-158-ARGOS/notices/hc-startup-64-gc/AUTHORS.md",
+      "bytes": 7609,
+      "sha256": "c8de74006eae89f295b47b6be2e49fc7ca795937a07d9ef895a93c79a8a1cb84"
+    },
+    {
+      "source_member": "licenses/hc-startup-64-gc/COPYRIGHT.txt",
+      "destination": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-APK-NOTICES-158-ARGOS/notices/hc-startup-64-gc/COPYRIGHT.txt",
+      "bytes": 70362,
+      "sha256": "99fe137bab2c1f182fed0d6bf8ca5eef5261a3fd600b85ee1a3ae157aba16971"
+    },
+    {
+      "source_member": "licenses/hc-startup-64-gc/LICENSE.txt",
+      "destination": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-APK-NOTICES-158-ARGOS/notices/hc-startup-64-gc/LICENSE.txt",
+      "bytes": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    {
+      "source_member": "licenses/hc-startup-64-gc/LOGO_LICENSE.md",
+      "destination": "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-APK-NOTICES-158-ARGOS/notices/hc-startup-64-gc/LOGO_LICENSE.md",
+      "bytes": 213,
+      "sha256": "a79a0ba4bc3dddb74b26be48241700575e0a8abdee13066a8bee931353c041cd"
+    }
+  ],
+  "raw_notice_bytes": 79333,
+  "scope_limit": "Exactly the four notice files named by the OS155 release audit. This does not certify that the inventory covers every component or legal obligation."
+}

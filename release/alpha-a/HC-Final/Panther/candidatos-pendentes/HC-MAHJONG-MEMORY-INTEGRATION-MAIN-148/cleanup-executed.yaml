@@ -1,0 +1,1539 @@
+{
+  "project": "Horn Compact",
+  "task": "148",
+  "owner": "Main Panther",
+  "status": "planned",
+  "files": [
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\audio-download-receipt.json",
+      "bytes": 265,
+      "mtime_ns": 1798662861256766100,
+      "sha256": "75e66933550e79429d36ec07d8cf09352c28ac148e6f37632fff78d96e784308"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\download-receipt.json",
+      "bytes": 262,
+      "mtime_ns": 1798662731317967400,
+      "sha256": "0383417d5f1a18fed64d5329a963db69af4d84d41fc8f22ebdde5475949d3867"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\HC-GC-BOARD-148-151-46742b69ba55e14c-a3df0dda.yaml",
+      "bytes": 5906,
+      "mtime_ns": 1798662731279968700,
+      "sha256": "550e0cd9d70073bcfb83c7f065c1c7fc5d967427c7a370d25d9fba05f6346805"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\HC-GC-LIFECYCLE-PACK-134-135-0d875a8b3a9151e1-b4fa3812.zip",
+      "bytes": 24417,
+      "mtime_ns": 1798662861202022400,
+      "sha256": "0d875a8b3a9151e1b0cbb0b7d982bf694b27a559ef0fb8fe6e5762ffdbe29716"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\HC-GC-PACK-OVERLAY-131-e128ff3bd4928c69-cdbe14d5.zip",
+      "bytes": 45272740,
+      "mtime_ns": 1798662861173022900
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\HC-GC-STOCK-V17-MAHJONG-100-39fc89c5e4aa960b-05a1a1f5.zip",
+      "bytes": 23192787,
+      "mtime_ns": 1798662731250968000
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\stage.json",
+      "bytes": 85,
+      "mtime_ns": 1798662708415798500,
+      "sha256": "216e026e93cb901f94545e4f1f6793217214d3fa1b4d76ace87b233b1f15c109"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\artifacts\\experiments\\hc-stock-v17-mahjong-100\\stock.apk",
+      "bytes": 14489939,
+      "mtime_ns": 1798662750746890500
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\artifacts\\experiments\\hc-stock-v17-mahjong-100\\v17.apk",
+      "bytes": 8304901,
+      "mtime_ns": 1798662750755888300
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\BUNDLE-MANIFEST.json",
+      "bytes": 8962,
+      "mtime_ns": 1798662750733888300,
+      "sha256": "e7cf63ae696a4ab2e5b36bc3c54592fe141014629fb33e6e6325498dda36aa6c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\docs\\hc-stock-v17-mahjong-100-build.json",
+      "bytes": 1006,
+      "mtime_ns": 1798662750757887900,
+      "sha256": "a26a65b691add8465f7dffe90c22def4183869696e12b8803aaee7fd972c55f1"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\docs\\hc-stock-v17-mahjong-100.json",
+      "bytes": 5875,
+      "mtime_ns": 1798662750757887900,
+      "sha256": "fa07b575c16118a8b33ea7d1f9df21fcca71b2b04beaa5bb955f273012eb5e35"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\docs\\hc-stock-v17-mahjong-100.md",
+      "bytes": 1573,
+      "mtime_ns": 1798662750758888100,
+      "sha256": "12be1bc5979ba5bff4495db91555807fbd127563f88fe2623b09121adc6fa0b1"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\SHA256SUMS",
+      "bytes": 6053,
+      "mtime_ns": 1798662750733888300,
+      "sha256": "d22daa37b1c6f61f778d88514e7180f1f572bd8caced688b0cea3c3f0925c48c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\tools\\android_memory.py",
+      "bytes": 1920,
+      "mtime_ns": 1798662750758888100,
+      "sha256": "365491bbbe7143ec820c24f9c1aebea9b917bd3681aae23d4ce598db08b242a6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\tools\\test-android-benchmark.py",
+      "bytes": 20698,
+      "mtime_ns": 1798662750759891800,
+      "sha256": "d075922b7682b4e06b1f0b2717a164ae2f66e093455157b2a16935de48ba0612"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\build-tools.zip",
+      "bytes": 59878107,
+      "mtime_ns": 1798663504962137400
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\aapt.exe",
+      "bytes": 1646880,
+      "mtime_ns": 1798663505012138000
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\aapt2.exe",
+      "bytes": 4740896,
+      "mtime_ns": 1798663505032137500
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\aarch64-linux-android-ld.exe",
+      "bytes": 343,
+      "mtime_ns": 1798663505033137300,
+      "sha256": "5c7847596d256c5baeb406d3dcdd70e50e45c059b81b01cb6b673369099d47d2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\aidl.exe",
+      "bytes": 3206432,
+      "mtime_ns": 1798663505044137700
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\apksigner.bat",
+      "bytes": 3233,
+      "mtime_ns": 1798663505045137700,
+      "sha256": "549dd0028b0314a5112d6b56e2de7800e713f297da4508b513a735546e52ce38"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\arm-linux-androideabi-ld.exe",
+      "bytes": 343,
+      "mtime_ns": 1798663505045137700,
+      "sha256": "5c7847596d256c5baeb406d3dcdd70e50e45c059b81b01cb6b673369099d47d2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\bcc_compat.exe",
+      "bytes": 249120,
+      "mtime_ns": 1798663505047137600,
+      "sha256": "bf08a47676e3fffea6198dbad2aac018ecf1b2ecf4f177a6c9972c77699591c0"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\core-lambda-stubs.jar",
+      "bytes": 15149,
+      "mtime_ns": 1798663505047137600,
+      "sha256": "c8a21e0e653227d1fce74bd547c9e7278e17c016c405aa8e1f6c313b192ade31"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\d8.bat",
+      "bytes": 3156,
+      "mtime_ns": 1798663505047137600,
+      "sha256": "ccc279cdc020fc20cb7889d829b9dc36a462ce4fca8ac713088f6be100b714d0"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\dexdump.exe",
+      "bytes": 1004832,
+      "mtime_ns": 1798663505052138700,
+      "sha256": "076f745ff314fa7e78b0ecf06373f4809722d6568570da732bdaed2dd520c66e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\i686-linux-android-ld.exe",
+      "bytes": 343,
+      "mtime_ns": 1798663505052138700,
+      "sha256": "5c7847596d256c5baeb406d3dcdd70e50e45c059b81b01cb6b673369099d47d2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lib\\apksigner.jar",
+      "bytes": 1074241,
+      "mtime_ns": 1798663505269371100
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lib\\d8.jar",
+      "bytes": 16614740,
+      "mtime_ns": 1798663505335371800
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lib64\\libwinpthread-1.dll",
+      "bytes": 96544,
+      "mtime_ns": 1798663505336371000,
+      "sha256": "e5b49f9953b0406ed9cb55aba2fe14d1aa81ce7dbef53560383b1ebf3a4d7f51"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\libbcc.dll",
+      "bytes": 867616,
+      "mtime_ns": 1798663505056137200,
+      "sha256": "e67cb48cdfc9f449dc2e7733ab138e4ddefd7dd9df71ac5696813ac45e9b8c77"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\libbcinfo.dll",
+      "bytes": 544032,
+      "mtime_ns": 1798663505059138700,
+      "sha256": "9457f06e6244b03acdcbda0a7a603116c5d746bbe4d19ca2983781e97823693b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\libclang_android.dll",
+      "bytes": 17284896,
+      "mtime_ns": 1798663505131138400
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\libLLVM_android.dll",
+      "bytes": 27057952,
+      "mtime_ns": 1798663505240371100
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\libwinpthread-1.dll",
+      "bytes": 81184,
+      "mtime_ns": 1798663505241371100,
+      "sha256": "c8544462f6129139a4ccd1739afdaf8e93e73c9602b4a5f2610a30ecbc08f36b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lld-bin\\libwinpthread-1.dll",
+      "bytes": 95008,
+      "mtime_ns": 1798663505337371100,
+      "sha256": "4f82f658908a13f694f7543034fe53bc574913b9df751c06f708323625453486"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lld-bin\\lld.exe",
+      "bytes": 40506144,
+      "mtime_ns": 1798663505503371100
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lld.exe",
+      "bytes": 271136,
+      "mtime_ns": 1798663505243373500,
+      "sha256": "94b2271ab3307d0fa3ff580d14acca307b2f4e32e9d81621f68ba2f860c42c9a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\llvm-rs-cc.exe",
+      "bytes": 1324832,
+      "mtime_ns": 1798663505248371200
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\mipsel-linux-android-ld.exe",
+      "bytes": 343,
+      "mtime_ns": 1798663505249371000,
+      "sha256": "5c7847596d256c5baeb406d3dcdd70e50e45c059b81b01cb6b673369099d47d2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\NOTICE.txt",
+      "bytes": 1056312,
+      "mtime_ns": 1798663505252371500
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\__clang_cuda_cmath.h",
+      "bytes": 6595,
+      "mtime_ns": 1798663505540371500,
+      "sha256": "33bf7c7414833cd0f5197819cbc393da95a06ca2dd250999bbdb747d6e40594d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\__clang_cuda_intrinsics.h",
+      "bytes": 12973,
+      "mtime_ns": 1798663505540371500,
+      "sha256": "66df8192df3f2bcc78b6788e740f8c437b2f90fcaef6d0511681abf3d59aeeae"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\__clang_cuda_math_forward_declares.h",
+      "bytes": 8323,
+      "mtime_ns": 1798663505540371500,
+      "sha256": "af6583005ef907c8dc11b1801b0e639da41c992776bb2b92a25e8d2f496ea5b0"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\__clang_cuda_runtime_wrapper.h",
+      "bytes": 12041,
+      "mtime_ns": 1798663505541371000,
+      "sha256": "dcccad91e56beefc1d45d3c81a5123f193e87eacf37dd06d6e48f2e8c72fb688"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\__stddef_max_align_t.h",
+      "bytes": 1770,
+      "mtime_ns": 1798663505541371000,
+      "sha256": "5d26aeae66fc6f9cb969df50a2382536208f94dec476dd17239924e34550f33d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\__wmmintrin_aes.h",
+      "bytes": 6026,
+      "mtime_ns": 1798663505542371900,
+      "sha256": "0e098d72e16f5218e5a7f6623fd4bd280d07422c660af3ddde5c5f65585cf029"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\__wmmintrin_pclmul.h",
+      "bytes": 2804,
+      "mtime_ns": 1798663505542371900,
+      "sha256": "855750e2684c56b2838fd15e6e80d2c798d50988866c43b2e190a4974279497c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\adxintrin.h",
+      "bytes": 3247,
+      "mtime_ns": 1798663505504371300,
+      "sha256": "3898d9126f6c77f6c66ceefc078e0c425fa597ecc3552f9c072c127cbb243527"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\altivec.h",
+      "bytes": 527880,
+      "mtime_ns": 1798663505506370900,
+      "sha256": "b67ff88667d8b70a6450213acfaeab76eec850e045faac71ea2893dab9fcdee5"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\ammintrin.h",
+      "bytes": 8361,
+      "mtime_ns": 1798663505506370900,
+      "sha256": "eb315448c7b8f985b6a34e13a4004e8cfb1f3c54fe64dfd97b789082331a21a8"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\arm_acle.h",
+      "bytes": 8964,
+      "mtime_ns": 1798663505507371300,
+      "sha256": "c9e5bb14c141d40e5136095cd559ddbb7484fa1bd6b71b625c2c503fb31806d2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx2intrin.h",
+      "bytes": 49982,
+      "mtime_ns": 1798663505507371300,
+      "sha256": "64bf553d574e7f1bdc2264e39e371795e4c66ad462c7316dd6ad377a76994825"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512bwintrin.h",
+      "bytes": 91684,
+      "mtime_ns": 1798663505507371300,
+      "sha256": "7d1f0fdc40a6153384ea4a873143f5bc8b878997155cd921a06e0cb47c29d743"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512cdintrin.h",
+      "bytes": 4872,
+      "mtime_ns": 1798663505508371000,
+      "sha256": "09f36071c1826b10b742d8c6c6187a2398fadfe57ed25aabec51bcf901cc8c84"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512dqintrin.h",
+      "bytes": 59321,
+      "mtime_ns": 1798663505508371000,
+      "sha256": "81778e76df8b38a10be1952fb0f44623cd00c11beb4e51d7a8bed9968d5b8748"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512erintrin.h",
+      "bytes": 13472,
+      "mtime_ns": 1798663505509381500,
+      "sha256": "71de0a5a9abc0660753b3aa9497b1c9796992a7ea3a91f225d37bdba6b7c050b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512fintrin.h",
+      "bytes": 381676,
+      "mtime_ns": 1798663505510372400,
+      "sha256": "4889866e3fc610e329727787b084298547ef9dca45f31b66753c00b95ab99cb3"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512ifmaintrin.h",
+      "bytes": 3371,
+      "mtime_ns": 1798663505510372400,
+      "sha256": "27f68d18e7c1b1936a1d94d3eb0973f4bc79d5d9bb480559d3a4ec22c5fd59df"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512ifmavlintrin.h",
+      "bytes": 5119,
+      "mtime_ns": 1798663505511371200,
+      "sha256": "3bf453a240742975f0fccfc3ec56cab50ec5a150060c1f9b570de47db947e4f2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512pfintrin.h",
+      "bytes": 5823,
+      "mtime_ns": 1798663505511371200,
+      "sha256": "4937298200b9762557726e52a24e8a4d82bb194a98681629b47fbbca69729e7f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512vbmiintrin.h",
+      "bytes": 4742,
+      "mtime_ns": 1798663505511371200,
+      "sha256": "9c9f6e735ef34b857b01c805721dab58cc46bcbeba616c8ddcff7bc3c196126d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512vbmivlintrin.h",
+      "bytes": 8032,
+      "mtime_ns": 1798663505512371400,
+      "sha256": "60fbfdcf11169c32d8d7e172c688050638d2933306afa3fd2de6a13132be66f4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512vlbwintrin.h",
+      "bytes": 119300,
+      "mtime_ns": 1798663505512371400,
+      "sha256": "477113be5c5c6d18c5292f65dbbe93a7d1467d73067ec3613aa81fef9546341a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512vlcdintrin.h",
+      "bytes": 8277,
+      "mtime_ns": 1798663505513371200,
+      "sha256": "4869e223829069c6b97e3fc41eb98ecd1ffc07d37d556557cd31535849d026cf"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512vldqintrin.h",
+      "bytes": 47317,
+      "mtime_ns": 1798663505513371200,
+      "sha256": "d3fa1397112492ee1580e9419839154b67c8b7d501dd3a0f15eede643413d931"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avx512vlintrin.h",
+      "bytes": 333666,
+      "mtime_ns": 1798663505514371100,
+      "sha256": "df46211611d8a6b20c2de2e71b935a621bdf5315b44b4a04e87cc1ce1edcd788"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\avxintrin.h",
+      "bytes": 105821,
+      "mtime_ns": 1798663505515371300,
+      "sha256": "059f28b489c2f55f0ffcc51c14d7f9feaa29da7d219ab086f15bf15ed8ff3cbb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\bmi2intrin.h",
+      "bytes": 3177,
+      "mtime_ns": 1798663505515371300,
+      "sha256": "a0140406a28587796ddfda5184ffd20ad6d58aeef2727757604f6b0e66f1e2ae"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\bmiintrin.h",
+      "bytes": 18635,
+      "mtime_ns": 1798663505515371300,
+      "sha256": "f15207301c15043920a077e5b43fddd9a23f395c633d1c69d885cc6dfaca8399"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\clflushoptintrin.h",
+      "bytes": 1738,
+      "mtime_ns": 1798663505516371100,
+      "sha256": "36d07e40172313074d6233c7a1caf5c61d30090e7d9a7570c6af8e2dad36e58b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\CMakeLists.txt",
+      "bytes": 2863,
+      "mtime_ns": 1798663505516371100,
+      "sha256": "e7ba7d5655e7a51de18c5e991b682165dbfafc87c6b536f158b1217b8b604698"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\cpuid.h",
+      "bytes": 7494,
+      "mtime_ns": 1798663505516371100,
+      "sha256": "5fd20b58584ce02800d20df194bf8e132c52de336f6a97595d2a3f554ae77c04"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\cuda_builtin_vars.h",
+      "bytes": 5544,
+      "mtime_ns": 1798663505517371200,
+      "sha256": "23d9bdc9559e0e7d3c626280c8dc180b37d4d63a0657384b34b4dd9b784a33c7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\emmintrin.h",
+      "bytes": 78220,
+      "mtime_ns": 1798663505517371200,
+      "sha256": "60cb3cf6e811ad506618b232d777b3ae2c6b199c8669e860c54843b2c21ed4ff"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\f16cintrin.h",
+      "bytes": 4479,
+      "mtime_ns": 1798663505518372800,
+      "sha256": "804861d2e23a4220aebe5b10156e2af3ec9607adcca84b09528225d48150712a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\float.h",
+      "bytes": 4247,
+      "mtime_ns": 1798663505518372800,
+      "sha256": "04bcff491c487785fb5bfa9797607b7e055cbcbf973f5a5e19eb4c887db5e509"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\fma4intrin.h",
+      "bytes": 7558,
+      "mtime_ns": 1798663505518372800,
+      "sha256": "5adec42779857c8b30bd25b61a5f2974c295faa31971a2b5ba8cfe49fe292588"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\fmaintrin.h",
+      "bytes": 7561,
+      "mtime_ns": 1798663505519371100,
+      "sha256": "941047cecc6ef70d58c756b8176de32e561ec48f686448add07108b64b3bfc68"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\fxsrintrin.h",
+      "bytes": 1950,
+      "mtime_ns": 1798663505519371100,
+      "sha256": "340e0d6f00197f2153554e423a85330c45158fbdbaaad59bacc63da672dee22e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\htmintrin.h",
+      "bytes": 7154,
+      "mtime_ns": 1798663505520371100,
+      "sha256": "44924d8067e2342b54447f459fd1d8ae6d02f2bba84ac15f9dc29cf8fa93bb97"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\htmxlintrin.h",
+      "bytes": 10072,
+      "mtime_ns": 1798663505520371100,
+      "sha256": "e8a5e7cdea4ecbd3866ef0de1aa9ddfdd77cf9f8d74faf95eff2e397182f3436"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\ia32intrin.h",
+      "bytes": 2611,
+      "mtime_ns": 1798663505520371100,
+      "sha256": "3a9ab4282ad828f8c37345a66109cb3d7a2a8a60b7d0481c1c40be0a35e906dc"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\immintrin.h",
+      "bytes": 8516,
+      "mtime_ns": 1798663505520371100,
+      "sha256": "eecd376cf46c9ebce7b421d82de0a78d3e89fd3b61347e24222fb5c596e6dd4b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\intrin.h",
+      "bytes": 38723,
+      "mtime_ns": 1798663505521371100,
+      "sha256": "0c384100a9d86371f68aee041898cda997a9071ef2f181ad8b61624298323449"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\inttypes.h",
+      "bytes": 2939,
+      "mtime_ns": 1798663505521371100,
+      "sha256": "32b2086bc84c55b984d14bfa32e8e1c7e181541220697aa266e5e934f1ad0215"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\iso646.h",
+      "bytes": 1565,
+      "mtime_ns": 1798663505522371000,
+      "sha256": "938a87314be1c6c07afe46d8d4df38484c4f4c153e7d0a820ab10ecec880749a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\LICENSE.TXT",
+      "bytes": 2749,
+      "mtime_ns": 1798663505522371000,
+      "sha256": "de4c79665f0f5688b0ace17cba6f8e0343925bb95e0949d66d47bbd4527310d6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\limits.h",
+      "bytes": 3734,
+      "mtime_ns": 1798663505522371000,
+      "sha256": "bf25c7d82a41beee3f258c44664eeb179366222baa9dd2402d04b9d06620347f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\lzcntintrin.h",
+      "bytes": 2325,
+      "mtime_ns": 1798663505523371100,
+      "sha256": "1eaa2d708c2d3cdcd10f6a0d0b1085b21989922c8afa8ded3fa7e168b303aa5e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\mm3dnow.h",
+      "bytes": 5377,
+      "mtime_ns": 1798663505523371100,
+      "sha256": "44dba0f7f880def06f68132c46763e71c41e60c4cc5085f3dba5c32ff25dc2c7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\mm_malloc.h",
+      "bytes": 2611,
+      "mtime_ns": 1798663505524371000,
+      "sha256": "be7ba89d11bfc333aa42242fd2f81a2391bb90349f501f3385b4860ec085e5e6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\mmintrin.h",
+      "bytes": 57894,
+      "mtime_ns": 1798663505523371100,
+      "sha256": "9cfbdfff281fa1e54d822c96a3a33de992c807db465f17d4b74d068815934c0b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\module.modulemap",
+      "bytes": 3810,
+      "mtime_ns": 1798663505524371000,
+      "sha256": "31601b4e7a34a69c7a6672307f9551d0665c47ca92cfad25661da7e5cf13845e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\mwaitxintrin.h",
+      "bytes": 1977,
+      "mtime_ns": 1798663505524371000,
+      "sha256": "7635359cd1cb1b2eb6d654ba43eb978a390b4d39d980b29f8f952fb5cd107fe7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\nmmintrin.h",
+      "bytes": 1448,
+      "mtime_ns": 1798663505525371400,
+      "sha256": "bdbafc4ad380cc0e53d08dbf9adaba4b4a7e6e3cdc65f9da7eda4905cc6b790c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\opencl-c.h",
+      "bytes": 819406,
+      "mtime_ns": 1798663505527370800,
+      "sha256": "c59ac2981247f8b0d9b8087dc72c6599164be318310b381a0b40acdbd601ed9d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\pkuintrin.h",
+      "bytes": 1802,
+      "mtime_ns": 1798663505527370800,
+      "sha256": "eaf9e60c6fa1c46f2762c5ddd3c2f93aa4db89e179f80fc0ae13b73886ff3ba2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\pmmintrin.h",
+      "bytes": 11519,
+      "mtime_ns": 1798663505528371800,
+      "sha256": "b602b65d80b3183528ca9c774c46f145a74c60b6e4cc02339c5188aa0f8c277e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\popcntintrin.h",
+      "bytes": 3378,
+      "mtime_ns": 1798663505528371800,
+      "sha256": "75311b0fac1d45fd71b3ff48b74d230ba3bc61df8eddeb40e754c90f1233ea33"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\prfchwintrin.h",
+      "bytes": 1841,
+      "mtime_ns": 1798663505529371100,
+      "sha256": "089d677df62005f4a2217c431590da72e64e12a52894c051172f43c8aa086269"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\rdseedintrin.h",
+      "bytes": 2029,
+      "mtime_ns": 1798663505529371100,
+      "sha256": "79ee08dd2bb46eaea403b852b0639e4c4e056815585f565107e85d957cf336a2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\rtmintrin.h",
+      "bytes": 2137,
+      "mtime_ns": 1798663505529371100,
+      "sha256": "f0b75f05e433a8f52e9ff7724b89dcb7b83ad5b0b17c9bd5fe3899fb25583892"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\s390intrin.h",
+      "bytes": 1475,
+      "mtime_ns": 1798663505530371000,
+      "sha256": "b013d14d5bb225a32d60af7642274c0e5626f314fdcf285f0ac0824fbf5e7f42"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\shaintrin.h",
+      "bytes": 2776,
+      "mtime_ns": 1798663505530371000,
+      "sha256": "9cfa7c7550b906ed9ba55f7e08ff4c83bf47c9d44d7ca2add53dfb8f5a0b641b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\smmintrin.h",
+      "bytes": 20207,
+      "mtime_ns": 1798663505530371000,
+      "sha256": "01a5153e78e673617803e09672509de25da1217e9f9826e928d05461b2cc75c6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\stdalign.h",
+      "bytes": 1454,
+      "mtime_ns": 1798663505531371100,
+      "sha256": "9ec83bf3e2c0fb570496d782b78ae897e2044dcc93359315dadb9fd281d04e13"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\stdarg.h",
+      "bytes": 2094,
+      "mtime_ns": 1798663505531371100,
+      "sha256": "d259e763f1945f136c161ca033da9e2e75093f9f4d66a26f46e8ee5157dd5c62"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\stdatomic.h",
+      "bytes": 8162,
+      "mtime_ns": 1798663505531371100,
+      "sha256": "15295cffac75b32795f5b88912cd589387939665b45f970fcdda517a83795c91"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\stdbool.h",
+      "bytes": 1730,
+      "mtime_ns": 1798663505532371100,
+      "sha256": "a8b8b524c68f7241d2c3def2547a52dd0dd56dcbba33b2a1af0b70d75e2da8e3"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\stddef.h",
+      "bytes": 4498,
+      "mtime_ns": 1798663505532371100,
+      "sha256": "4fe29f8d1e821017f3cfc5dd56ba39160d7629a49f049e39aef8ffeeec008a60"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\stdint.h",
+      "bytes": 23608,
+      "mtime_ns": 1798663505532371100,
+      "sha256": "021dc659a6bfd1c0bcaa99549946e628b523847a680fd43e5804523c8f5a0103"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\stdnoreturn.h",
+      "bytes": 1381,
+      "mtime_ns": 1798663505533371000,
+      "sha256": "4919ed8a963bfe90fd830333718223bc3d30f24c370d70c10ef022832519f7a4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\tbmintrin.h",
+      "bytes": 4096,
+      "mtime_ns": 1798663505533371000,
+      "sha256": "5c4978340ff87be8561af2dfd2f3095f12059f403c028189107bc4d343b3615c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\tgmath.h",
+      "bytes": 30927,
+      "mtime_ns": 1798663505534371800,
+      "sha256": "f77bb715ed59913571f681364c421b41daa85fbac4f3dee5ea7a0d8fcffae284"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\tmmintrin.h",
+      "bytes": 30668,
+      "mtime_ns": 1798663505534371800,
+      "sha256": "42fe90308ab95e8651ec8d3c773eb5287df8bc020dde749e3fde9dfbae2e0c6c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\unwind.h",
+      "bytes": 10246,
+      "mtime_ns": 1798663505534371800,
+      "sha256": "6e7a7e97c0360486f8aab79142db44c6bbb173486778a7a60e9d64f90b1e784a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\vadefs.h",
+      "bytes": 2291,
+      "mtime_ns": 1798663505535371300,
+      "sha256": "596e6acf7a19399e9a936003fd4d4bb4000f4be9afd79c1df982de2382586494"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\varargs.h",
+      "bytes": 1334,
+      "mtime_ns": 1798663505535371300,
+      "sha256": "0b0258d0553a64e8501c02aaf73685891784596e27f25c3a754333c28f83ff62"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\vecintrin.h",
+      "bytes": 291982,
+      "mtime_ns": 1798663505536371900,
+      "sha256": "b6b7c53511adf0173ede848668e60fa6b50eb8710212b97cc83ba227bfe20366"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\wmmintrin.h",
+      "bytes": 1398,
+      "mtime_ns": 1798663505536371900,
+      "sha256": "c6c140cffa46363df13249ed14c3f26ca82b2a36a93ccc17e98f7aceee1c2a17"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\x86intrin.h",
+      "bytes": 2718,
+      "mtime_ns": 1798663505537371200,
+      "sha256": "f4585de8fca87cbaca4f6f9e784d0fa9d5b1a74df79b7497789ac28b3f4a74dd"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\xmmintrin.h",
+      "bytes": 106522,
+      "mtime_ns": 1798663505537371200,
+      "sha256": "079e8aafd0633b2150cfd985c16e52e4723fb657d910b6213b974eec05a0e4d1"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\xopintrin.h",
+      "bytes": 21409,
+      "mtime_ns": 1798663505538371100,
+      "sha256": "9f584f9ba3078a699508c4362b9d743061b17b21faee3c8f7311c6c6f4d9098e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\xsavecintrin.h",
+      "bytes": 1885,
+      "mtime_ns": 1798663505538371100,
+      "sha256": "264a339af508b63ec9a876881671261cb6ccd58cdbc2673e4a2f46af8cb536f1"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\xsaveintrin.h",
+      "bytes": 2157,
+      "mtime_ns": 1798663505538371100,
+      "sha256": "be5c36baac61aba097ab2168414bf2ccfc2b1f381e84e046704cd0f002471a3d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\xsaveoptintrin.h",
+      "bytes": 1919,
+      "mtime_ns": 1798663505539371200,
+      "sha256": "9af96aa2606d072c4e0c6849ed55583a3f6fde963824e01a7411d39e41e899e5"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\xsavesintrin.h",
+      "bytes": 2143,
+      "mtime_ns": 1798663505539371200,
+      "sha256": "b38737701646045775fe003cc8cdeb34f8d8cc52efab3c2d4a8c896ca57b1aa7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include\\xtestintrin.h",
+      "bytes": 1743,
+      "mtime_ns": 1798663505539371200,
+      "sha256": "9920e4dae0d032dff7119ca94e29c12b56ea19fc61c40dc097561d5b48f9cb79"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_allocation_create.rsh",
+      "bytes": 48009,
+      "mtime_ns": 1798663505543371600,
+      "sha256": "edbe944d675cf5c1aef275645e7b5830ffa1c51d70a5c9213db138f63ad4131a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_allocation_data.rsh",
+      "bytes": 116851,
+      "mtime_ns": 1798663505543371600,
+      "sha256": "dae9cf3e618c32d1f9a1f935a031be91db316dac16fe2c3a8cc1c8a19093845d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_atomic.rsh",
+      "bytes": 7825,
+      "mtime_ns": 1798663505544371800,
+      "sha256": "c90f40d669cf005353aafe6ae6b7a761b7e27b08f83a6c8a3da163ddeaedd266"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_convert.rsh",
+      "bytes": 44721,
+      "mtime_ns": 1798663505545370800,
+      "sha256": "e92ffc976f565e2410916110ceb5f5bbe0766b83bdc82c41f6145347a30a6c9b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_core.rsh",
+      "bytes": 2173,
+      "mtime_ns": 1798663505545370800,
+      "sha256": "ac900dbb26ff83a9b35902d61747c2ff38cfea4cc3ae5cb92317a49c51f07a00"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_debug.rsh",
+      "bytes": 7934,
+      "mtime_ns": 1798663505545370800,
+      "sha256": "ef68d6ca43a1f9ca486bc537d917325c3953ed4580dce3f5915ace433812445b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_for_each.rsh",
+      "bytes": 16910,
+      "mtime_ns": 1798663505546372700,
+      "sha256": "194f5025a0de87233057015f23636ce737c8f2b48e3b29f3f5cdae3c17dd8368"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_graphics.rsh",
+      "bytes": 40093,
+      "mtime_ns": 1798663505546372700,
+      "sha256": "964a4197b8c4b992b1843ae723f8fe4cdfa82439f5f052e8e5c4d180bcec532e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_io.rsh",
+      "bytes": 3276,
+      "mtime_ns": 1798663505546372700,
+      "sha256": "515598732dff831e4cc62c9007186a4ab6de853188c7442aeab794337525a58f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_math.rsh",
+      "bytes": 174632,
+      "mtime_ns": 1798663505547371100,
+      "sha256": "36a310e0f2fd17f8371f80e4d5d3b03dde50d37ec8b2422f7357ed1fb54428e9"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_matrix.rsh",
+      "bytes": 20855,
+      "mtime_ns": 1798663505547371100,
+      "sha256": "a984ea3936920387e678ee0e70183929274d1f4fdf4fa71299c051039b29f38a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_object_info.rsh",
+      "bytes": 14546,
+      "mtime_ns": 1798663505548371100,
+      "sha256": "9c99562dbf758d649b2d4f299bb28a0e049b54cc17be773c2290c7ffb979e751"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_object_types.rsh",
+      "bytes": 8188,
+      "mtime_ns": 1798663505548371100,
+      "sha256": "b254a77f5636c5e0947f5d45db46da01f3b7952206aeb081156d1fd203a9ad61"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_quaternion.rsh",
+      "bytes": 10913,
+      "mtime_ns": 1798663505548371100,
+      "sha256": "7579fe6ee51c86b6d3cda482e1b8599a7744fb679f6cd10dfa5106143652893a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_time.rsh",
+      "bytes": 4109,
+      "mtime_ns": 1798663505549371100,
+      "sha256": "6e53047d612b5505ed819ffec8c9227915a68592b9f4a6ff634fad08dd917b0d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_value_types.rsh",
+      "bytes": 14151,
+      "mtime_ns": 1798663505549371100,
+      "sha256": "82c61ef75a1380694070888ea3f3fb90dc62d274ccdd1e772edeb0598efb77bc"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include\\rs_vector_math.rsh",
+      "bytes": 13229,
+      "mtime_ns": 1798663505550372600,
+      "sha256": "985cfe140b9e5f9b2e43cf9fb928f35757eb793720c46c93a81923fcd9e00708"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\androidx-rs.jar",
+      "bytes": 155117,
+      "mtime_ns": 1798663505552372000,
+      "sha256": "174eb53df52a9cca7bf9c396ba93bf4ac0262a48f2a1375f626efddf405d4666"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc\\arm64-v8a\\libclcore.bc",
+      "bytes": 328396,
+      "mtime_ns": 1798663505555372000,
+      "sha256": "e66a979924bde5e54babfb4948381dc4efef5ccc35d66e334afe37647278a931"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc\\armeabi-v7a\\libclcore.bc",
+      "bytes": 297820,
+      "mtime_ns": 1798663505556370900,
+      "sha256": "22f36ddab71cf26313a29be083bf0857b68f64b94cbefeb8a5083e6be80fc2a2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc\\x86\\libclcore.bc",
+      "bytes": 296752,
+      "mtime_ns": 1798663505558371300,
+      "sha256": "40b98015aa7e8983dec044796866692264f37e49b70f3f0459ad3ea6c2b2f08e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc\\x86_64\\libclcore.bc",
+      "bytes": 327480,
+      "mtime_ns": 1798663505559372100,
+      "sha256": "016037bcaff825f8e9396ea3d792ffca10768c0f8d9b60c49300ad5af7c92163"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas\\arm64-v8a\\libblasV8.so",
+      "bytes": 1453592,
+      "mtime_ns": 1798663505566372000
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas\\armeabi-v7a\\libblasV8.so",
+      "bytes": 905428,
+      "mtime_ns": 1798663505570371200,
+      "sha256": "79611c8abff2b3c5871b1635e292df51f15edb5d55a13eb33dc6d2b8cc79ff3f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas\\x86\\libblasV8.so",
+      "bytes": 1721288,
+      "mtime_ns": 1798663505577371800
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas\\x86_64\\libblasV8.so",
+      "bytes": 2053256,
+      "mtime_ns": 1798663505585371300
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\arm64-v8a\\libc.so",
+      "bytes": 1135488,
+      "mtime_ns": 1798663505591371000
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\arm64-v8a\\libcompiler_rt.a",
+      "bytes": 884150,
+      "mtime_ns": 1798663505594370900,
+      "sha256": "d82cf0b20ea060e20ab4b46642bb56c9b5bd3d7a657ecd0543a88f5004681457"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\arm64-v8a\\libm.so",
+      "bytes": 265496,
+      "mtime_ns": 1798663505595371300,
+      "sha256": "06058af55fc85804d8a5f9b7b38ef726e22953e0a79b3b59cbcfad490872da85"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\armeabi-v7a\\libc.so",
+      "bytes": 786416,
+      "mtime_ns": 1798663505599371000,
+      "sha256": "112d910aaaa214789a430bfd508cf068d8deeb12be598638877621522c393940"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\armeabi-v7a\\libcompiler_rt.a",
+      "bytes": 512716,
+      "mtime_ns": 1798663505601371000,
+      "sha256": "58aadb7f01f643254ff18698ad26eb74fd439b736424bb8b6dd8ddfeee1f06f8"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\armeabi-v7a\\libm.so",
+      "bytes": 140720,
+      "mtime_ns": 1798663505602371700,
+      "sha256": "034f9ae227cbbe6775019b88bcec08f6436b8579c7f9f1d3c46d1b6c832ba2cb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\x86\\libc.so",
+      "bytes": 1057296,
+      "mtime_ns": 1798663505607371800
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\x86\\libcompiler_rt.a",
+      "bytes": 408768,
+      "mtime_ns": 1798663505608370700,
+      "sha256": "8cf2a5ba9d65ddfcc5165dcb8be6ce5cfe76e8e08ff417734806b8e9d15e3f60"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\x86\\libm.so",
+      "bytes": 232532,
+      "mtime_ns": 1798663505610372300,
+      "sha256": "fe45ea2bbd8e60517ca68c751171bb05f0c5a630b20cebb5a115a5fc611873fc"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\x86_64\\libc.so",
+      "bytes": 1106040,
+      "mtime_ns": 1798663505614371200
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\x86_64\\libcompiler_rt.a",
+      "bytes": 824626,
+      "mtime_ns": 1798663505617371000,
+      "sha256": "c18f1b43ac051a54c86f02c3b328deea886591ac054491d6bdbf52305958472e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\x86_64\\libm.so",
+      "bytes": 323448,
+      "mtime_ns": 1798663505618910300,
+      "sha256": "3d25fdb833cd12af7418c17d2dc06e11dfd7d1a2319c2bcb787186a5a88c63a2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\arm64-v8a\\librsjni.so",
+      "bytes": 72000,
+      "mtime_ns": 1798663505620909400,
+      "sha256": "78431e398edb78091f31079f47478df270d50e32c2bc52869542db17ec7c1c03"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\arm64-v8a\\librsjni_androidx.so",
+      "bytes": 70192,
+      "mtime_ns": 1798663505620909400,
+      "sha256": "2223c4b74b487e3cf863ea53004aae901c033a0be87d8f1b83fb7397db2ff0cb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\arm64-v8a\\libRSSupport.so",
+      "bytes": 1236904,
+      "mtime_ns": 1798663505624909200
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\armeabi-v7a\\librsjni.so",
+      "bytes": 59888,
+      "mtime_ns": 1798663505625909300,
+      "sha256": "ca754bc0d51764af3286ce6ef088473479062738648c596c8ff61fa21ab3530e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\armeabi-v7a\\librsjni_androidx.so",
+      "bytes": 54256,
+      "mtime_ns": 1798663505626910600,
+      "sha256": "b85df50798c21d3e68e7f1ad4e62fcd296cf6378a8c9c37ec3c2bc98ec05f604"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\armeabi-v7a\\libRSSupport.so",
+      "bytes": 866420,
+      "mtime_ns": 1798663505629908900,
+      "sha256": "76dfbfb158c03fa4257f4826e5cc776967d22a10472daad97471a5d4b002f56e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\x86\\librsjni.so",
+      "bytes": 57956,
+      "mtime_ns": 1798663505630909300,
+      "sha256": "297f7750e7b435938aa32459867c6a4d8623215034bbd66328c0628f9d1604bf"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\x86\\librsjni_androidx.so",
+      "bytes": 65288,
+      "mtime_ns": 1798663505630909300,
+      "sha256": "e462b50adf7864728229b340f594bcedb89fd3447167bd3b059880b6441d4aaa"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\x86\\libRSSupport.so",
+      "bytes": 1284312,
+      "mtime_ns": 1798663505635909300
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\x86_64\\librsjni.so",
+      "bytes": 67912,
+      "mtime_ns": 1798663505635909300,
+      "sha256": "d08807dd6762afe99625fcf9f0915be8aecad30fc4e5f0b7296407f09dcd0fd3"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\x86_64\\librsjni_androidx.so",
+      "bytes": 74256,
+      "mtime_ns": 1798663505636909500,
+      "sha256": "49165a8e0b5a2253d35e36ba4a44077dec03d0ee0fc99a2dc0edfa537c70f7c5"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\x86_64\\libRSSupport.so",
+      "bytes": 1301136,
+      "mtime_ns": 1798663505640909200
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\renderscript-v8.jar",
+      "bytes": 156575,
+      "mtime_ns": 1798663505553371200,
+      "sha256": "2b03606a16921f0b5a7fcba011aeb6259a699c05699a5a5bd7180eb3c0a765b0"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\runtime.properties",
+      "bytes": 17,
+      "mtime_ns": 1798663505252371500,
+      "sha256": "5c317bc7dfb52abf6e18b49ee439864869c1359f38c265fd7966b1e03578785d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\source.properties",
+      "bytes": 63,
+      "mtime_ns": 1798663505253371100,
+      "sha256": "084847d70abc41284feee7ea717e7c92eab0d1be05f048c27445a359cfe109d8"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\split-select.exe",
+      "bytes": 1592096,
+      "mtime_ns": 1798663505260372500
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\x86_64-linux-android-ld.exe",
+      "bytes": 343,
+      "mtime_ns": 1798663505261370800,
+      "sha256": "5c7847596d256c5baeb406d3dcdd70e50e45c059b81b01cb6b673369099d47d2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\zipalign.exe",
+      "bytes": 818976,
+      "mtime_ns": 1798663505264371000,
+      "sha256": "aa2475ce201962b871fb8daec020da03fd6292c9c1f422cd0fe2e39b20d4f673"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\receipt.json",
+      "bytes": 182,
+      "mtime_ns": 1798663505668911300,
+      "sha256": "b58212fddfc1f50293334cd650cb0ac6957a36476094ac7c72d434a292f51917"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\stage.json",
+      "bytes": 75,
+      "mtime_ns": 1798663499754631700,
+      "sha256": "593d41249fd62f9485e89a497b8550579c4c5db7c210c11dcf1a4c5e9b67346b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-CAPTURE-MAIN-148.tempd\\device.json",
+      "bytes": 210,
+      "mtime_ns": 1798662978349542700,
+      "sha256": "a62ac588a5a995337d3db7eb32a37dccd8e1bd950218473d77bdebc0dd775567"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-CAPTURE-MAIN-148.tempd\\guest-meminfo.txt",
+      "bytes": 1267,
+      "mtime_ns": 1798662978177961800,
+      "sha256": "8d81864e7841f1d174cc601a84635b2263eed35b8131da2125db36183e92688b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-CAPTURE-MAIN-148.tempd\\stage.json",
+      "bytes": 83,
+      "mtime_ns": 1798662978140960800,
+      "sha256": "2d392566d2069120ebf6e09bb7bf77e482ac4bf151b8521c1de7737f4048acf0"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\01-stock-baseline\\frames.json",
+      "bytes": 9819,
+      "mtime_ns": 1798663089366977000,
+      "sha256": "b57ba4fc88890612ce577bd084b47c7bbda3eb075499117241c964bcf6a8826d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\01-stock-baseline\\live-logcat.txt",
+      "bytes": 9904,
+      "mtime_ns": 1798663088158450500,
+      "sha256": "70046c550b8bf8df2e85753a45f8f2ec13006b6b65ad3a84e3074dc960b8915c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\01-stock-baseline\\logcat.txt",
+      "bytes": 74029,
+      "mtime_ns": 1798663089364976800,
+      "sha256": "9f5f3eae34427e9157ea04a14caf5ea08f64f168fcb7a33468e7ad1e2ac0e0f9"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\01-stock-baseline\\run.json",
+      "bytes": 1476,
+      "mtime_ns": 1798663089367977000,
+      "sha256": "dedede2e501cc9569902701fa5d1f31cb64288a23b443f97ca5ecb00f4f2a8bd"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\02-v17-baseline\\frames.json",
+      "bytes": 9804,
+      "mtime_ns": 1798663132768352800,
+      "sha256": "fd4c64b758936a61c7b77ba322192953450119fcab0c3db2b297462ad18f7883"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\02-v17-baseline\\live-logcat.txt",
+      "bytes": 9708,
+      "mtime_ns": 1798663128540155900,
+      "sha256": "dfee98d68bf9adc52f00baa9055acbb8540f180764f7a74f44c0c1c1ad51588a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\02-v17-baseline\\logcat.txt",
+      "bytes": 73539,
+      "mtime_ns": 1798663132765323500,
+      "sha256": "6270e1e6a394e6cd57358af3f6aeb83360de52649edb77ee01a18b9c4a2544ce"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\02-v17-baseline\\run.json",
+      "bytes": 1475,
+      "mtime_ns": 1798663132769330700,
+      "sha256": "301ef1ea43064fb2e26d855c4bbcbe71f96f2c30bf410fa7b109e605c6aec819"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled\\frames.json",
+      "bytes": 9800,
+      "mtime_ns": 1798663173976201300,
+      "sha256": "fa1d72b6c4aa69902e6115eb7bf9f97ab86694db01d24b2a653523d1383c0143"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled\\live-logcat.txt",
+      "bytes": 9886,
+      "mtime_ns": 1798663172793151500,
+      "sha256": "26b55d2392b549c6f3c67fb4046a460bbb9698f221bfc79dea757d77e43db983"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled\\logcat.txt",
+      "bytes": 74771,
+      "mtime_ns": 1798663173974203400,
+      "sha256": "2a22b39bd76fa4ff586336ef11617b1b9f26a4774e3108f486e01c6ebea3f72a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled\\meminfo-00.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663138963582300,
+      "sha256": "08b576a77885fc8d78ae1e642b62dba2e72a1d9496c9d2b9d69f9fe0dab5cd7a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled\\meminfo-05.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663143992685400,
+      "sha256": "e87541bc6f9d3e183b4d1d5e08c5a46ba32a1d1198398ae3de39d92604bc5391"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled\\meminfo-12.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663151007872800,
+      "sha256": "98ae5b01b6c27b63ebe56d9edad8011aa426378a91e0bbac91115bec9db5eed8"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled\\meminfo-22.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663161012402200,
+      "sha256": "eca576c25e5db7914171bbd2668130ba362178771617759f680ad1fb236bb1e6"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled\\run.json",
+      "bytes": 3978,
+      "mtime_ns": 1798663173976201300,
+      "sha256": "0352415ad3f999135a4fc195ddb4d47cba39bcb34b5aae374d9487ad550fe6c3"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled\\frames.json",
+      "bytes": 9800,
+      "mtime_ns": 1798663214634471900,
+      "sha256": "22ee16a0e935c233e9326d6a80edd505984825047f4da1aaf4f31db9d2da007d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled\\live-logcat.txt",
+      "bytes": 9704,
+      "mtime_ns": 1798663213429526400,
+      "sha256": "0474df9ccb1f9d4e17360bc45a8a675d3833be28a326e1cbf96f83f96c74109d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled\\logcat.txt",
+      "bytes": 74294,
+      "mtime_ns": 1798663214631471900,
+      "sha256": "58fdfcaf66ab0a3bd3db845cb60689cd601d5f135509e28ccc9ff02538c59bde"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled\\meminfo-00.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663179635694800,
+      "sha256": "1490872d17ad01e6b2bcdef250121709b131c262d51c352d17bc74d932fbef16"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled\\meminfo-05.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663184631816000,
+      "sha256": "d763d04410739fdd26dc899fe46c85ea32d1cc297c0447a1f0fb53c212476cae"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled\\meminfo-12.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663191628784700,
+      "sha256": "e49a236a4a98cac375ba788bbbddfbc5918e337df67cbfaa7e50f799ec72e2d7"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled\\meminfo-22.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663201671407700,
+      "sha256": "893a80221570497880a7afdca1ee2812294f829e14e605c65e7d6ffbbfa9f194"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled\\run.json",
+      "bytes": 3977,
+      "mtime_ns": 1798663214634471900,
+      "sha256": "6e2be23c635e4b11d7b9cebefbb2d6b3969f6abeacd21618113fa1ff358c7268"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled\\frames.json",
+      "bytes": 9781,
+      "mtime_ns": 1798663255231261900,
+      "sha256": "15780fe95602e003de230488b848e5fafc36887df4991a44c5b2c999f87ae527"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled\\live-logcat.txt",
+      "bytes": 9685,
+      "mtime_ns": 1798663254001082400,
+      "sha256": "a3f0c74db5e6ee0895501ff07f4cb5b873910b7d4d73b1ed650b6c8af0e12d37"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled\\logcat.txt",
+      "bytes": 74278,
+      "mtime_ns": 1798663255229264500,
+      "sha256": "c0ff60603dd27b4843be35398d71d1d2671c9e2f41d940ec143ddf0e15a87b45"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled\\meminfo-00.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663220205753400,
+      "sha256": "a95a52e5cf82143f13351a194db08b885835494d322e1550ff531e34f742f5ea"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled\\meminfo-05.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663225200874400,
+      "sha256": "baa2cb128bdfad948e5f5550c090353b9eab3de80d67eb022a647c6e6f86f1d0"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled\\meminfo-12.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663232207623900,
+      "sha256": "11b0684a1402e0c004b91d75274936046fefbefcd7133980011e00685c7af867"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled\\meminfo-22.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663242214082200,
+      "sha256": "07528ced0e0c6ed62df04150b54c8dc7bc9e0db64ce041a0949a0c16a4582cbe"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled\\run.json",
+      "bytes": 3976,
+      "mtime_ns": 1798663255231261900,
+      "sha256": "5848a0b89cf9a7487b14eb23ba4906cac0dfd54f252cc55f00a6e54c10cd0ae8"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled\\frames.json",
+      "bytes": 9793,
+      "mtime_ns": 1798663296359840500,
+      "sha256": "5a3c21d48f33ebd19c911beb9929b104cd576eac1d0ec2a5854869654afc12d2"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled\\live-logcat.txt",
+      "bytes": 9879,
+      "mtime_ns": 1798663295233630800,
+      "sha256": "75802d8a5b7e3dffa6dff1549053c7a26ebf48ebe46dc9297fa18a4dd0c3bfee"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled\\logcat.txt",
+      "bytes": 75140,
+      "mtime_ns": 1798663296358840800,
+      "sha256": "389f4e9043f8d2a13fb62232f0a975a81c7682ab69d6c3d6e8d098049ebb874a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled\\meminfo-00.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663261380135700,
+      "sha256": "f1c8d0f563e3c8bb0b7390e780d104e1d56989b383c34423acb932d685696a82"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled\\meminfo-05.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663266379326200,
+      "sha256": "81e2eb253bbca0063363f339f77e8d5fb5d1ed110c0e76e92abfbf205981c66c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled\\meminfo-12.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663273380165300,
+      "sha256": "ded42c079632a445205f1dce31c774ec040fa4e67b881604d359af10cc1491ef"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled\\meminfo-22.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663283386249800,
+      "sha256": "e390e9cd8db58b6a45dd32b3ca48cee31a81cd339e671c2e42b9d41d580f44de"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled\\run.json",
+      "bytes": 3978,
+      "mtime_ns": 1798663296360839800,
+      "sha256": "665ba034f42cbda3995dc53495790835c2bf1c7a11b2bad8c030f644c0233a28"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled\\frames.json",
+      "bytes": 9804,
+      "mtime_ns": 1798663337559886700,
+      "sha256": "1f8cd2cad111d835ec36ec1453538713e298b69b032eacafaa40379a51999590"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled\\live-logcat.txt",
+      "bytes": 9890,
+      "mtime_ns": 1798663336452672100,
+      "sha256": "67bdc0f2d440ccca5208c53567ea5d514a75f72c4183561bb6c3fb56d1ca4339"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled\\logcat.txt",
+      "bytes": 75151,
+      "mtime_ns": 1798663337557886300,
+      "sha256": "0d4f668333bc64af4b7ffd3e11502ec4f79c0cd09bfaa93ad48ee49ee18811eb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled\\meminfo-00.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663302583770100,
+      "sha256": "796d531b7f6cf348b0fa7332f8b3656a95350ff7f6196b3a7d2d3c262e6f853c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled\\meminfo-05.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663307571214700,
+      "sha256": "96e2de2bdfd9eed3f3a5a2d4dece6fcdeac530ba4591709c50f3d4d41a8df207"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled\\meminfo-12.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663314576057500,
+      "sha256": "b5fbcbc2a84632645b114209a485eb43dbc801e076b984d1385e3ada7e12dded"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled\\meminfo-22.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663324582542400,
+      "sha256": "8870adc5b949ea25acb0be6faa02c80c7c1f63b5e8723127c0a76758ab7549be"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled\\run.json",
+      "bytes": 3977,
+      "mtime_ns": 1798663337559886700,
+      "sha256": "298b87db87f0f0e820ea969325a1cbf1caa8664b44252aa7b3a77af76575dd2f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled\\frames.json",
+      "bytes": 9816,
+      "mtime_ns": 1798663378049608700,
+      "sha256": "23987732ef7acad043ae4a5371d558beb12e5fa08f44dcde25dd1468a62630ea"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled\\live-logcat.txt",
+      "bytes": 9719,
+      "mtime_ns": 1798663376820894900,
+      "sha256": "86c91d365efe1edc4abcba866d41398d4520af2872a2c7f92f2d00bace2f9393"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled\\logcat.txt",
+      "bytes": 74177,
+      "mtime_ns": 1798663378047609600,
+      "sha256": "c129f09b9d6c54d84c90f7a45cb427fbc424b6f351c77ee894c4b70237f09079"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled\\meminfo-00.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663343056377500,
+      "sha256": "86b56a5c500e369c8c2969b769e142ab2cba5308fcac1f1e5aa92298a582b86b"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled\\meminfo-05.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663348047381600,
+      "sha256": "a700b15f01e7dd98ddfc7cc3a7711450f7ae3bbd38936e89ae84abc76a7a45bb"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled\\meminfo-12.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663355055546700,
+      "sha256": "4e451c53ea441c5b3ca4d66abf066dfa0a32af07bc4f609f3a20edf666df4c5c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled\\meminfo-22.txt",
+      "bytes": 2359,
+      "mtime_ns": 1798663365066928200,
+      "sha256": "474fe635f42b8ad0f8d93e0573d2e62325a0ed1e771c1adc2f3587065834e6f9"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled\\run.json",
+      "bytes": 3975,
+      "mtime_ns": 1798663378049608700,
+      "sha256": "6af72b1d18a2c905dd6aa16fc91d17ced61f598a7ab7d4fe59cc5f6f66ca1b94"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\device.json",
+      "bytes": 210,
+      "mtime_ns": 1798663047964460900,
+      "sha256": "a62ac588a5a995337d3db7eb32a37dccd8e1bd950218473d77bdebc0dd775567"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\guest-meminfo.txt",
+      "bytes": 1267,
+      "mtime_ns": 1798663047797460900,
+      "sha256": "fddb57fa3d52a69741ab158d06abef5d11611dcb2572d2c2ddb0c721c8092db4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\stage.json",
+      "bytes": 83,
+      "mtime_ns": 1798663047763030900,
+      "sha256": "2d392566d2069120ebf6e09bb7bf77e482ac4bf151b8521c1de7737f4048acf0"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-MAHJONG-MEMORY-INTEGRATION-MAIN-148\\build_android.py",
+      "bytes": 5360,
+      "mtime_ns": 1798662668329376900,
+      "sha256": "3ae60ea2e4e8fa34d7b345f23b5a030366cd8645f09e41d608d3938becbf2acc"
+    }
+  ],
+  "directories_after_files": [
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc\\arm64-v8a",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc\\armeabi-v7a",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc\\x86",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc\\x86_64",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas\\arm64-v8a",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas\\armeabi-v7a",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas\\x86",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas\\x86_64",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\arm64-v8a",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\armeabi-v7a",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\x86",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates\\x86_64",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\arm64-v8a",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\armeabi-v7a",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\x86",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged\\x86_64",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\bc",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\blas",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\intermediates",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib\\packaged",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\clang-include",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\include",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript\\lib",
+    "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\artifacts\\experiments\\hc-stock-v17-mahjong-100",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lib",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lib64",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\lld-bin",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15\\renderscript",
+    "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\artifacts\\experiments",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted\\android-15",
+    "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\artifacts",
+    "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\docs",
+    "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked\\tools",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd\\extracted",
+    "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd\\unpacked",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-CAPTURE-MAIN-148.tempd\\01-stock-baseline",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\01-stock-baseline",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\02-v17-baseline",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\03-stock-sampled",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\04-v17-sampled",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\05-v17-sampled",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\06-stock-sampled",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\07-stock-sampled",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd\\08-v17-sampled",
+    "G:\\Horn-Compact\\HC-ANDROID-SIGNER-MAIN-148.tempd",
+    "G:\\Horn-Compact\\HC-INPUT-MAIN-148-151.tempd",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-CAPTURE-MAIN-148.tempd",
+    "G:\\Horn-Compact\\HC-MAHJONG-TIMELINE-R1-MAIN-148.tempd"
+  ]
+}

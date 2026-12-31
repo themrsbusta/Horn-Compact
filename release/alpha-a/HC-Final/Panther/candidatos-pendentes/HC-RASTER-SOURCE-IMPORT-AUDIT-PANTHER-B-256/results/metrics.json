@@ -1,0 +1,192 @@
+{
+  "pillow": "9.5.0",
+  "sha256": {
+    "source_png": "2a479a03a70b65f8ff029b846a891a1a68a57ceca78758825c1e61e1c362bba2",
+    "os196_png": "7dcc13c3520d6cb7f07b2a4174f75ab588b6d120e35a7976f385d03615fc63fe",
+    "os220_png": "7dcc13c3520d6cb7f07b2a4174f75ab588b6d120e35a7976f385d03615fc63fe",
+    "source_jpeg": "77981df980288d2ae11a87792d22b623122674266e2a6b8ef370f8e7462e20d1",
+    "os196_jpeg": "ba6cd62204d91666db2f77e408a16d3ca40e6867f4d5e8fdb9efc81b383f354f",
+    "os220_jpeg": "ba6cd62204d91666db2f77e408a16d3ca40e6867f4d5e8fdb9efc81b383f354f"
+  },
+  "source_bundle_sha256": "5a5b88b3a6e85f5a7f1b575362a8b48fe7c0f7e4f0b471604be3d9504fcb49e7",
+  "apk_bundle_sha256": "37e5a063494676b77631697ce384b7b806b1aed0a618cb90870b6cb33adbb4cf",
+  "alpha": {
+    "source_png": {
+      "range": [
+        255,
+        255
+      ],
+      "nonopaque": 0
+    },
+    "os196_png": {
+      "range": [
+        255,
+        255
+      ],
+      "nonopaque": 0
+    },
+    "os220_png": {
+      "range": [
+        255,
+        255
+      ],
+      "nonopaque": 0
+    },
+    "source_jpeg": {
+      "range": [
+        255,
+        255
+      ],
+      "nonopaque": 0
+    },
+    "os196_jpeg": {
+      "range": [
+        255,
+        255
+      ],
+      "nonopaque": 0
+    },
+    "os220_jpeg": {
+      "range": [
+        255,
+        255
+      ],
+      "nonopaque": 0
+    }
+  },
+  "comparisons": {
+    "png": {
+      "source_vs_196": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      },
+      "source_vs_220": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      },
+      "196_vs_220": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      }
+    },
+    "jpeg": {
+      "source_vs_196": {
+        "different_pixels": 60,
+        "alpha_different": 0,
+        "max_channel_error": 36,
+        "mean_absolute_channel_error": 1.4892578125,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      },
+      "source_vs_220": {
+        "different_pixels": 60,
+        "alpha_different": 0,
+        "max_channel_error": 36,
+        "mean_absolute_channel_error": 1.4892578125,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      },
+      "196_vs_220": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 32,
+        "different_reference_edge_pixels": 0
+      }
+    }
+  },
+  "scale": {
+    "png_nearest": {
+      "source_vs_196": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      },
+      "196_vs_220": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      }
+    },
+    "png_bilinear": {
+      "source_vs_196": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      },
+      "196_vs_220": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      }
+    },
+    "jpeg_nearest": {
+      "source_vs_196": {
+        "different_pixels": 240,
+        "alpha_different": 0,
+        "max_channel_error": 36,
+        "mean_absolute_channel_error": 1.4892578125,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      },
+      "196_vs_220": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 64,
+        "different_reference_edge_pixels": 0
+      }
+    },
+    "jpeg_bilinear": {
+      "source_vs_196": {
+        "different_pixels": 358,
+        "alpha_different": 0,
+        "max_channel_error": 36,
+        "mean_absolute_channel_error": 1.4814453125,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      },
+      "196_vs_220": {
+        "different_pixels": 0,
+        "alpha_different": 0,
+        "max_channel_error": 0,
+        "mean_absolute_channel_error": 0.0,
+        "reference_edge_pixels": 0,
+        "different_reference_edge_pixels": 0
+      }
+    }
+  },
+  "sprite25d": "Sem STEX correspondente no bundle OS256 ou nos APKs OS239; excluido da comparacao.",
+  "sprite_sources": [
+    "benchmarks/mahjong36/sprite25d/assets/actor.png",
+    "benchmarks/mahjong36/sprite25d/assets/badge.jpg",
+    "benchmarks/mahjong36/sprite25d/assets/badge.png",
+    "benchmarks/mahjong36/sprite25d/assets/pillar.png"
+  ]
+}

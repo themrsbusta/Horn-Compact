@@ -1,0 +1,14 @@
+{
+  "wav": [
+    "res://audio/wav/piece-000.wav",
+    "res://audio/wav/piece-001.wav",
+    "res://audio/wav/piece-002.wav",
+    "res://audio/wav/piece-003.wav"
+  ],
+  "ogg": [
+    "res://audio/ogg/piece-000.ogg",
+    "res://audio/ogg/piece-001.ogg",
+    "res://audio/ogg/piece-002.ogg",
+    "res://audio/ogg/piece-003.ogg"
+  ]
+}

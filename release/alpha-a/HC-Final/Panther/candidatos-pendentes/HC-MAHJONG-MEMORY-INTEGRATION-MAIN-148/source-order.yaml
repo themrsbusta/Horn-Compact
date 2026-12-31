@@ -1,0 +1,75 @@
+schema_version: 1
+project: Horn Compact
+goal_id: HC-ENGINEERING
+sender: GC
+sender_thread_id: 01a2bde2-eccb-7ed0-be6f-624bfabb09ff
+message_id: HC-GC-DISPATCH-148-151-20261230
+status: active
+coordination:
+  - Calígula distribui conforme as especialidades de empacotamento e audiovisual e registra os aceites na lousa.
+  - Manter as OS142–145 abertas até evidência de conclusão. Não repetir seus ensaios.
+  - Executar em paralelo o trabalho independente. Compartilhar o AVD autorizado de forma sequencial e registrar a identidade do processo.
+  - GC lê as evidências diretamente. Registrar resultados na meta e na lousa sem exigir callbacks ao chat principal.
+constraints:
+  - Projeto privado, sem publicação ou Git. Preservar originais e licenças.
+  - Entregar no armazenamento autorizado do Argos com SHA-256 conferido por leitura de volta.
+  - Distinguir simulação, AVD e dispositivo físico. Não inferir desempenho ou memória física a partir de estimativas.
+tasks:
+  - id: HC-MAHJONG-MEMORY-TIMELINE-148
+    state: pending_distribution
+    objective: Medir a evolução de memória e tempo de quadro no Mahjong de 144 peças ao longo da execução.
+    scope:
+      - Reutilizar o par stock e v17 da OS100, conferir a identidade das bibliotecas e executar pares intercalados no AVD autorizado.
+      - Registrar PSS em instantes definidos, picos amostrados, quadros, limites de FPS e configuração real de memória do convidado.
+      - Separar custo de coleta, partida fria e regime. Preservar logs brutos e tempos monotônicos.
+    acceptance:
+      - Relatório reproduzível contém ao menos três pares quando viável, dispersão e limites de amostragem.
+      - Verificador rejeita execução incompleta ou par com carga diferente. Não declarar pico exato ou ganho físico sem medição.
+  - id: HC-APK-SIZE-ATTRIBUTION-149
+    state: accepted_in_progress
+    acknowledgment:
+      agent: Argos
+      thread_id: 01a2bde4-ea4d-7d30-af1d-673379ad4727
+      accepted_at_utc: "2026-12-30T20:25:21Z"
+      source_board_sha256: "46742b69ba55e14cb14fca5b0ad262ce5d0f739afaf9da304a6392545b0ef6c1"
+      output_directory: "/home/busta/armazenamento/HD-NTFS/Horn-Compact/HC-APK-SIZE-ATTRIBUTION-149-ARGOS"
+      method: "Native Codex Thread Messenger target=local; B and C started independent assigned audits; no AVD used by Argos."
+      parallel_tasks:
+        B: "ZIP size/inventory reconciliation, signature/alignment and duplicate-entry/inventory negatives."
+        C: "ELF section/module attribution, license evidence and an in-memory negative."
+    objective: Explicar o tamanho distribuído do runtime reduzido e identificar próximos cortes seguros por ABI.
+    scope:
+      - Inventariar APKs reais de controle e v17 por entrada ZIP e seções ELF disponíveis. Separar bytes compactados, descompactados, alinhamento e assinatura.
+      - Comparar ARMv7 e ARM64 quando houver pares independentes. Atribuir diferenças a bibliotecas, assets e sobrecarga com saldo de reconciliação.
+      - Relacionar candidatos de redução a módulos conhecidos e preservar avisos de terceiros.
+    acceptance:
+      - Soma reconcilia com o tamanho de cada APK e o relatório mostra origem, hashes e limites de atribuição.
+      - Ferramenta e negativos para entrada duplicada ou inventário alterado são reproduzíveis. Não alterar os APKs de origem.
+    objective: Explicar o tamanho distribuído do runtime reduzido e identificar próximos cortes seguros por ABI.
+    scope:
+      - Inventariar APKs reais de controle e v17 por entrada ZIP e seções ELF disponíveis. Separar bytes compactados, descompactados, alinhamento e assinatura.
+      - Comparar ARMv7 e ARM64 quando houver pares independentes. Atribuir diferenças a bibliotecas, assets e sobrecarga com saldo de reconciliação.
+      - Relacionar candidatos de redução a módulos conhecidos e preservar avisos de terceiros.
+    acceptance:
+      - Soma reconcilia com o tamanho de cada APK e o relatório mostra origem, hashes e limites de atribuição.
+      - Ferramenta e negativos para entrada duplicada ou inventário alterado são reproduzíveis. Não alterar os APKs de origem.
+  - id: HC-ANIMATION-SCENE-LIFETIME-150
+    state: pending_distribution
+    objective: Verificar regressões de animação 2D na troca e descarte de cenas no runtime reduzido.
+    scope:
+      - Reutilizar as cenas autorais da validação de animação existente, focando troca de cenas durante reprodução e liberação de recursos.
+      - Comparar controle e HC em quadros determinísticos, estados de AnimationPlayer/Tween e referências após repetidos ciclos.
+      - Registrar diferenças por quadro, contagem de objetos e limites da medição de memória. Usar o AVD apenas quando disponível.
+    acceptance:
+      - Sequências e controles negativos detectam estado ou quadro incorreto. Dados e comandos permitem reproduzir a comparação.
+      - Separar evidência desktop e Android e documentar qualquer retenção observada sem atribuir causa não demonstrada.
+  - id: HC-AUDIO-PACK-STREAM-151
+    state: pending_distribution
+    objective: Verificar reprodução e liberação de WAV/Ogg autorais carregados de PCK adicional no HC v17.
+    scope:
+      - Reutilizar as sondas de codecs e montagem de PCK existentes, com foco no carregamento e ciclo de vida de streams empacotados.
+      - Exercitar carregamento repetido, seek, loop e descarte após parar o player, com recursos user:// e manifesto preservados.
+      - Diferenciar da pausa da OS144 e da concorrência da OS132. Registrar estado do motor e limites sem presumir áudio capturado.
+    acceptance:
+      - Controle e HC têm logs reproduzíveis de duração, posição, loop e descarte. Um negativo de recurso ausente é detectado.
+      - Registrar plataforma real e hashes dos insumos, sem afirmar validação acústica ou Android quando não executados.

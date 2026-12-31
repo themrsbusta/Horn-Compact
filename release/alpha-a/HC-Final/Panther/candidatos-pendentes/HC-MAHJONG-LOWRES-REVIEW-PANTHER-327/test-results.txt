@@ -1,0 +1,10 @@
+test_alpha_threshold_and_palette (test_visual.VisualTests.test_alpha_threshold_and_palette) ... ok
+test_components_are_four_connected (test_visual.VisualTests.test_components_are_four_connected) ... ok
+test_incompatible_images (test_visual.VisualTests.test_incompatible_images) ... ok
+test_pixels_and_channels (test_visual.VisualTests.test_pixels_and_channels) ... ok
+test_reference_size (test_visual.VisualTests.test_reference_size) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.015s
+
+OK

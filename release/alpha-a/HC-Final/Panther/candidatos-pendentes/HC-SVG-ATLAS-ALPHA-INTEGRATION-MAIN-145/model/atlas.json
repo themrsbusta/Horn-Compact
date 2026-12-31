@@ -1,0 +1,125 @@
+{
+  "format": "hc145-atlas/1",
+  "width": 64,
+  "height": 48,
+  "pixel_format": "RGBA8",
+  "orientation": "top-down",
+  "filter": "nearest",
+  "backgrounds": {
+    "dark": [
+      20,
+      25,
+      36
+    ],
+    "light": [
+      238,
+      231,
+      213
+    ]
+  },
+  "tiles": [
+    {
+      "id": "tile-00",
+      "rect": [
+        4,
+        4,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "tile-01",
+      "rect": [
+        18,
+        4,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "tile-02",
+      "rect": [
+        32,
+        4,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "tile-03",
+      "rect": [
+        46,
+        4,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "tile-04",
+      "rect": [
+        4,
+        24,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "tile-05",
+      "rect": [
+        18,
+        24,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "tile-06",
+      "rect": [
+        32,
+        24,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "tile-07",
+      "rect": [
+        46,
+        24,
+        14,
+        20
+      ]
+    }
+  ],
+  "tolerance": {
+    "premultiplied": 3,
+    "opaque": 3
+  },
+  "negatives": [
+    {
+      "id": "region-swap",
+      "kind": "swap",
+      "tiles": [
+        "tile-00",
+        "tile-01"
+      ],
+      "bbox_xyxy": [
+        4,
+        4,
+        32,
+        24
+      ]
+    },
+    {
+      "id": "alpha-change",
+      "kind": "source",
+      "file": "atlas-alpha-mutant.svg",
+      "bbox_xyxy": [
+        32,
+        4,
+        46,
+        24
+      ]
+    }
+  ]
+}

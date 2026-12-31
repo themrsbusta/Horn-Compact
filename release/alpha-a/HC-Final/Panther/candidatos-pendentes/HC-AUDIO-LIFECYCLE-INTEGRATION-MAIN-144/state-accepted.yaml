@@ -1,0 +1,10 @@
+{
+  "project": "Horn Compact",
+  "task": "144",
+  "status": "accepted_in_progress",
+  "source_board_sha256": "426384d5e0d8abfd073c65a8d6b49830cc2cdbc3d769b9f6a4e3a2dc2eb2857a",
+  "helpers": [
+    "Panther B"
+  ],
+  "execution": "offline preparation; Android AVD sequential"
+}

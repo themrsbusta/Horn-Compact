@@ -1,0 +1,12 @@
+project: HC-VECTOR-RUNTIME-COMPARATOR-PANTHER-C-265
+task: OS265
+temporary_targets: []
+preserve:
+  - comparator.py
+  - selftest.json
+  - test_os256.py
+  - selftest-os256.json
+  - README.md
+  - PROJECT.yaml
+  - cleanup.yaml
+  - SHA256SUMS

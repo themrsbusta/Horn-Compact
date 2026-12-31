@@ -1,0 +1,157 @@
+{
+  "format": "hc-theme-decisions/2",
+  "metrics_sha256": "b35627517c959be7af10c1b99e24a5ff51e343c335cd57ceed17f87f377fc7f3",
+  "decisions_sha256": "5558953a2710e7a1c38d3446b7ed0f934e523e427a981ab7e99e75fa062a4f33",
+  "theoretical_payloads": {
+    "source": {
+      "rgba8_bytes": 24272,
+      "encoded_png_bytes": 4058
+    },
+    "hq": {
+      "rgba8_bytes": 97088,
+      "encoded_png_bytes": 14250
+    },
+    "linear": {
+      "rgba8_bytes": 97088,
+      "encoded_png_bytes": 17883
+    }
+  },
+  "limits": [
+    "Sem medição de RAM, CPU ou GPU sob carga.",
+    "Escolhas visuais desktop; validação Android permanece aberta."
+  ],
+  "rows": [
+    {
+      "name": "arrow_down",
+      "choice": "bilinear",
+      "reason": "O triângulo permanece reconhecível e a borda fica suave.",
+      "source_size": [
+        12,
+        12
+      ],
+      "source_rgba8_bytes": 576,
+      "baked_rgba8_bytes": 2304
+    },
+    {
+      "name": "checked",
+      "choice": "hq2x_baked",
+      "reason": "O traço da marca fica mais definido na saída HQ2x existente.",
+      "source_size": [
+        16,
+        16
+      ],
+      "source_rgba8_bytes": 1024,
+      "baked_rgba8_bytes": 4096
+    },
+    {
+      "name": "unchecked",
+      "choice": "bilinear",
+      "reason": "O contorno permanece legível com cantos suaves.",
+      "source_size": [
+        16,
+        16
+      ],
+      "source_rgba8_bytes": 1024,
+      "baked_rgba8_bytes": 4096
+    },
+    {
+      "name": "button_normal",
+      "choice": "bilinear",
+      "reason": "O gradiente e a borda mantêm a forma com transição suave.",
+      "source_size": [
+        16,
+        16
+      ],
+      "source_rgba8_bytes": 1024,
+      "baked_rgba8_bytes": 4096
+    },
+    {
+      "name": "button_focus",
+      "choice": "hq2x_baked",
+      "reason": "A borda azul de foco fica mais definida.",
+      "source_size": [
+        16,
+        16
+      ],
+      "source_rgba8_bytes": 1024,
+      "baked_rgba8_bytes": 4096
+    },
+    {
+      "name": "close",
+      "choice": "hq2x_baked",
+      "reason": "O X fica mais nítido. Conferir contraste no fundo real.",
+      "source_size": [
+        16,
+        16
+      ],
+      "source_rgba8_bytes": 1024,
+      "baked_rgba8_bytes": 4096
+    },
+    {
+      "name": "dropdown",
+      "choice": "hq2x_baked",
+      "reason": "A ponta da seta fica mais definida na saída existente.",
+      "source_size": [
+        8,
+        8
+      ],
+      "source_rgba8_bytes": 256,
+      "baked_rgba8_bytes": 1024
+    },
+    {
+      "name": "tree_bg",
+      "choice": "bilinear",
+      "reason": "A diferença é discreta e a transição do fundo é suave.",
+      "source_size": [
+        10,
+        10
+      ],
+      "source_rgba8_bytes": 400,
+      "baked_rgba8_bytes": 1600
+    },
+    {
+      "name": "toggle_on",
+      "choice": "hq2x_baked",
+      "reason": "O texto ON e o anel colorido ficam mais definidos.",
+      "source_size": [
+        64,
+        32
+      ],
+      "source_rgba8_bytes": 8192,
+      "baked_rgba8_bytes": 32768
+    },
+    {
+      "name": "toggle_off",
+      "choice": "hq2x_baked",
+      "reason": "O texto OFF e o anel ficam mais definidos.",
+      "source_size": [
+        64,
+        32
+      ],
+      "source_rgba8_bytes": 8192,
+      "baked_rgba8_bytes": 32768
+    },
+    {
+      "name": "error_icon",
+      "choice": "identical",
+      "reason": "Saídas idênticas e transparentes. Verificar a intenção de uso antes de exibir.",
+      "source_size": [
+        16,
+        16
+      ],
+      "source_rgba8_bytes": 1024,
+      "baked_rgba8_bytes": 4096
+    },
+    {
+      "name": "updown",
+      "choice": "hq2x_baked",
+      "reason": "As duas setas ficam mais distintas na saída existente.",
+      "source_size": [
+        8,
+        16
+      ],
+      "source_rgba8_bytes": 512,
+      "baked_rgba8_bytes": 2048
+    }
+  ]
+}

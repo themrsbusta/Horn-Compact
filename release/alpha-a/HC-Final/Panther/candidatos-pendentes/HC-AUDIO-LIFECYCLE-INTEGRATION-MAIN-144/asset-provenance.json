@@ -1,0 +1,57 @@
+{
+  "origin": "OS132 / Panther C synthetic fixtures",
+  "pieces": [
+    {
+      "id": "piece-000",
+      "index": 0,
+      "rate": 24000,
+      "channels": 1,
+      "frames": 9600,
+      "frequency": 180,
+      "peak_limit": 4500,
+      "wav": "assets/wav/piece-000.wav",
+      "ogg": "assets/ogg/piece-000.ogg",
+      "wav_sha256": "1be5e6f2397c6d0ff2eef89b23a8482799b84f6c7c9ec271a14e02d4b48da568",
+      "ogg_sha256": "c02ae5992d0b32c7cceec9dddd1fa0a73ff0fbd4105dcb4ec2784b916f2a95aa"
+    },
+    {
+      "id": "piece-001",
+      "index": 1,
+      "rate": 24000,
+      "channels": 2,
+      "frames": 10560,
+      "frequency": 253,
+      "peak_limit": 4597,
+      "wav": "assets/wav/piece-001.wav",
+      "ogg": "assets/ogg/piece-001.ogg",
+      "wav_sha256": "ec1ec34103b3aebf3629cc8a778ac38119fc906ad917346a726797fef789385c",
+      "ogg_sha256": "35d1ce3d37cc46de9563b1f1dff4c5795bf9dd5eb6b02c0a7ae7f5ae83f78db8"
+    },
+    {
+      "id": "piece-002",
+      "index": 2,
+      "rate": 24000,
+      "channels": 1,
+      "frames": 11520,
+      "frequency": 326,
+      "peak_limit": 4694,
+      "wav": "assets/wav/piece-002.wav",
+      "ogg": "assets/ogg/piece-002.ogg",
+      "wav_sha256": "b853c89d3d977ecad5030c1c6e408e928784b472ba6de6c7fb904612159b9b1b",
+      "ogg_sha256": "b7d5b9784bd3a04a6a4cca0d0dfe689bd54ec9351fdc1849d8f259b73e59aa6e"
+    },
+    {
+      "id": "piece-003",
+      "index": 3,
+      "rate": 24000,
+      "channels": 2,
+      "frames": 12480,
+      "frequency": 399,
+      "peak_limit": 4791,
+      "wav": "assets/wav/piece-003.wav",
+      "ogg": "assets/ogg/piece-003.ogg",
+      "wav_sha256": "03f52e8c4a96d82a54a068f202627359b81b4d81222ed7e700b489edb2be0720",
+      "ogg_sha256": "2ef9f541899a0a56f248509f3579fd16257c21b0beb50ac52790c13343c39621"
+    }
+  ]
+}

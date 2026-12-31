@@ -1,0 +1,14 @@
+project: HC-SVG-SCALE-PANTHER-C-277
+task: OS277
+temporary_targets: []
+preserve:
+  - scale.py
+  - prepare.py
+  - test_scale.py
+  - scales
+  - assets.json
+  - evidence.json
+  - README.md
+  - PROJECT.yaml
+  - cleanup.yaml
+  - SHA256SUMS

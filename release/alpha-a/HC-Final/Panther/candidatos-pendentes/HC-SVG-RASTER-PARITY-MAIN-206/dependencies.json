@@ -1,0 +1,26 @@
+{
+  "source": {
+    "path": "G:\\Horn-Compact\\HC-CANVAS-168-SHARED-INPUTS-MAIN\\assets\\shape.svg",
+    "sha256": "8f44b6d4c75c2595e0e7c90394c28c7dc71211e0282c121395707337c2a4af9c"
+  },
+  "cache": {
+    "path": "G:\\Horn-Compact\\HC-SVG-RASTER-CACHE-PANTHER-C-188\\cache.py",
+    "sha256": "dbc436bedb894862766dfa40f74e93103bfa12c49e94316e00b0fb89ae3a2c98"
+  },
+  "cache_manifest": {
+    "path": "G:\\Horn-Compact\\HC-SVG-RASTER-CACHE-PANTHER-C-188\\dependencies.json",
+    "sha256": "40dde40f1a709bc4d5ee52a039244e291f6aef693a975f31694655f325fd9d10"
+  },
+  "preflight": {
+    "path": "G:\\Horn-Compact\\HC-SVG-IMPORT-PREFLIGHT-PANTHER-C-157\\preflight.py",
+    "sha256": "2980aa15478d3625cbc59c224c376b3e832014a949bc5b679fbcd5a67270732b"
+  },
+  "normalizer": {
+    "path": "G:\\Horn-Compact\\HC-SVG-IMPORT-PREFLIGHT-PANTHER-C-157\\vendor\\normalize-hc-svg-clips-126.py",
+    "sha256": "55bfbd70b656b3124c56d83ae2871b8d45d77fe9de4fd7acac860d1af02084da"
+  },
+  "oracle": {
+    "path": "G:\\Horn-Compact\\HC-SVG-IMPORT-PREFLIGHT-PANTHER-C-157\\source\\os128\\oracle.py",
+    "sha256": "0f336451c8a6eaa1e29667ca1ddcabb971674990d67bd4f8b6d9f535a2a2cb01"
+  }
+}

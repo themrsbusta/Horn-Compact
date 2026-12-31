@@ -1,0 +1,6 @@
+{
+  "format": "horn-compact-cleanup/v1",
+  "task_id": "HC-ALPHA-FINAL-CONSOLIDATION-ARGOS",
+  "purpose": "Cleanup manifest for Argos final consolidation output. Persistent deliverables are retained.",
+  "temporary_paths": []
+}

@@ -1,0 +1,148 @@
+{
+  "project": "Horn Compact",
+  "task": "HC-HQ2X-VISUAL-DECISIONS-233",
+  "owner": "Panther",
+  "files": [
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\arrow_down-hq.png",
+      "sha256": "988b7fffa7e60f187bbde7c1a9484358da58441ba96835f7c96dae39d0d50782"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\arrow_down-linear.png",
+      "sha256": "3ea05e4a291790b11747fac2925ce553e519e80ab947c0d95f527eeef4d2371d"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\button_focus-hq.png",
+      "sha256": "3fd93e9a8e1df9b11ab035b2b3ea830741eced7a6cd59fb14075bad44b47f7d4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\button_focus-linear.png",
+      "sha256": "03fbea12342e735c8245d22943cc8c314407c56becf1dd366bc65936efb8bde1"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\button_normal-hq.png",
+      "sha256": "e796bf8334303f14d0d70fa03e27c74f170216ecc3eaf2c58ac3ec6e8a535fe4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\button_normal-linear.png",
+      "sha256": "420d35f076c620b546b60711623cd2173cfb8ea93ba004d9df3e965745e70f52"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\checked-hq.png",
+      "sha256": "67b6f05a71e23f8497a19adc904a73ebd38c8785d62851532638a798856fe320"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\checked-linear.png",
+      "sha256": "da55c23a452ac949e6d3e38c946ae1862ba6d29c93c7388cda5406347aec6983"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\close-hq.png",
+      "sha256": "c7cedc546702b8656a747c3ab8017155f9acba7da682f3fb34b8961aa1efd81a"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\close-linear.png",
+      "sha256": "af1ed89ad5f52d035476dfd4c01257dd23e956269b5bcf863fca5a24ee7e1190"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\contact-sheet.png",
+      "sha256": "92feadfdab5b91529997b3115bd28edfacb0f524eae8bc2efda91ddcd3ff7b96"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\dropdown-hq.png",
+      "sha256": "3ee9dfb47f9fba75e7b268efa8a74f118190cd09a961bd2407aec117763807ff"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\dropdown-linear.png",
+      "sha256": "271c7e3143ecceb6894c18206bd6b54a875f320db5ade6650f2e0fa194c7072e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\error_icon-hq.png",
+      "sha256": "3b725ae97521a30eec9086476b0affafbaf4ec8e0a9bcea86747930065b8c535"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\error_icon-linear.png",
+      "sha256": "3b725ae97521a30eec9086476b0affafbaf4ec8e0a9bcea86747930065b8c535"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\toggle_off-hq.png",
+      "sha256": "3eb793abafd6a546d0cd52691b955427b90a833a4407d607870b117a7dee3583"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\toggle_off-linear.png",
+      "sha256": "46696683c17628f833130fea16883e02e433d22a29bc8171b6f5ac5e41e5e9ff"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\toggle_on-hq.png",
+      "sha256": "3464917cd1e8894cadeed06a35ecf4785a3d058a9f655405691f88134da87e7e"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\toggle_on-linear.png",
+      "sha256": "b496d7ee1f5306fb5de406832d0bfdc59219b32a4939023e51c3994aa4864631"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\tree_bg-hq.png",
+      "sha256": "32a1f600d26fd6f4717a70ab771d39f2088fa543150e316f87c0eaeaa1218c81"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\tree_bg-linear.png",
+      "sha256": "780f8df008bfc4b3fc01b0b48ede0eafe35c003be0a5b8b90c2e3ec137eee7d4"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\unchecked-hq.png",
+      "sha256": "13df36a55342c5f1a099641e6e9e57d8a30b38e8c12642b795f9934d6d83c42f"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\unchecked-linear.png",
+      "sha256": "d13243500423647215b61ec7a8304af6c9b6b1e0705e6fe73989932bf2f39a0c"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\updown-hq.png",
+      "sha256": "94c2ab82b114dd928a880dc859dc7ac070486ebcec74dadce1a66812172b2ac5"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets\\updown-linear.png",
+      "sha256": "7d0a3cf92f160fe14422a4466bd78b0bc119f3f4becdac64fc34153d361b1d43"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\provenance.json",
+      "sha256": "ab5b62962bc63b2dd73d08c2d3f27b244f180132c117629a0b7c3c1d25825ead"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\review-1.png",
+      "sha256": "838978d6ffcec865fb2bc840d3580ed8d933cf6f0a377ce66adbef79b9a95769"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\review-2.png",
+      "sha256": "7f1af81cd1e72a41b896360ca37cd95e432b63016d13164e8dc4ce3cd32f9041"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\source-EVIDENCE-MANIFEST.json",
+      "sha256": "1e7f114a35c4fc2596d1dca4f2ab19afbf6ac8929e772a161ce9847aa17c62fe"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\source-docs_hc-theme-resize-211.json",
+      "sha256": "3d0412c89599d2b4e71012c97c2e8797c0f1f739d56cb5a7b4de3e8ed36e7109"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\source-docs_hc-theme-resize-211.md",
+      "sha256": "54f1f66b71926f47bf917c55a02426c678ca734dc2d0e01183f43612142d57db"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\source-sources_godot36_godot-3.6-stable_COPYRIGHT.txt",
+      "sha256": "99fe137bab2c1f182fed0d6bf8ca5eef5261a3fd600b85ee1a3ae157aba16971"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\source-sources_godot36_godot-3.6-stable_LICENSE.txt",
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    {
+      "path": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\stage.json",
+      "sha256": "fbfc23d5e045b06169191c676e851805bd144fe9150a9b1b0204a66d367ed60c"
+    }
+  ],
+  "manifest": "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\cleanup.yaml",
+  "directories": [
+    "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd\\assets",
+    "G:\\Horn-Compact\\HC-HQ2X-VISUAL-233-RUN-PANTHER.tempd"
+  ]
+}
