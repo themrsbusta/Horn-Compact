@@ -4,8 +4,27 @@ All such functions are invoked in a subprocess on Windows to prevent build flaki
 
 """
 import os
+import base64
+import struct
+import xml.etree.ElementTree as ET
 from platform_methods import subprocess_main
 from compat import StringIO
+
+
+def _default_project_icon_png(fname):
+    # The bundled SVG contains one PNG because NanoSVG cannot render embedded images.
+    image = ET.parse(fname).getroot().find("{http://www.w3.org/2000/svg}image")
+    if image is None:
+        raise ValueError("Default project icon must contain a PNG image")
+    uri = image.get("{http://www.w3.org/1999/xlink}href", image.get("href", ""))
+    prefix = "data:image/png;base64,"
+    if not uri.startswith(prefix):
+        raise ValueError("Default project icon must embed a PNG")
+    png = base64.b64decode(uri[len(prefix):], validate=True)
+    if (len(png) < 24 or png[:8] != b"\x89PNG\r\n\x1a\n" or png[12:16] != b"IHDR"
+            or struct.unpack(">II", png[16:24]) != (256, 256)):
+        raise ValueError("Default project icon PNG must be 256x256")
+    return png
 
 
 def make_editor_icons_action(target, source, env):
@@ -14,6 +33,7 @@ def make_editor_icons_action(target, source, env):
     svg_icons = source
 
     icons_string = StringIO()
+    default_project_png = None
 
     for f in svg_icons:
 
@@ -21,11 +41,16 @@ def make_editor_icons_action(target, source, env):
 
         icons_string.write('\t"')
 
-        with open(fname, "rb") as svgf:
-            b = svgf.read(1)
-            while len(b) == 1:
-                icons_string.write("\\" + str(hex(ord(b)))[1:])
+        if os.path.basename(fname) == "icon_default_project_icon.svg":
+            if default_project_png is not None:
+                raise ValueError("Duplicate default project icon")
+            default_project_png = _default_project_icon_png(fname)
+        else:
+            with open(fname, "rb") as svgf:
                 b = svgf.read(1)
+                while len(b) == 1:
+                    icons_string.write("\\" + str(hex(ord(b)))[1:])
+                    b = svgf.read(1)
 
         icons_string.write('"')
         if fname != svg_icons[-1]:
@@ -81,6 +106,13 @@ def make_editor_icons_action(target, source, env):
         s.write("static const int editor_bg_thumbs_indices[] = {")
         s.write(", ".join(thumb_big_indices))
         s.write("};\n")
+
+    if default_project_png is None:
+        raise ValueError("Missing default project icon")
+    s.write("static const unsigned char editor_default_project_icon_png[] = {\n")
+    for offset in range(0, len(default_project_png), 16):
+        s.write("\t" + ", ".join("0x%02x" % v for v in default_project_png[offset:offset + 16]) + ",\n")
+    s.write("};\n")
 
     s.write("#endif\n")
 

@@ -1,26 +1,21 @@
-# Horn Compact
+# Horn Compact Beta
 
-Horn Compact is an open-source, lightweight 2D game engine based on Godot 3.6-stable, developed by Matte Horn Studios, a Panthera Research brand.
+Horn Compact is a 2D-focused fork of [Godot Engine 3.6](https://github.com/godotengine/godot/tree/3.6-stable), developed by Matte Horn Studios, a Panthera Research brand.
 
-## Objectives
+## Beta scope
 
-- Reduce memory, CPU and GPU requirements on low-end mobile devices.
-- Preserve the 2D APIs and functionality needed by games.
-- Reduce unnecessary engine components and distribution size.
-- Prioritize stability and smooth gameplay.
+The source removes dedicated 3D modules and their bundled dependencies, and retains the 2D engine and editor infrastructure. The Android profile disables 3D and targets GLES2. Android export templates are intended for ARMv7 and ARM64; the Windows editor uses the tools-enabled build.
 
-## Development status
+Removing 3D modules also removes their associated APIs and importers. Projects requiring these features need the upstream engine or a different build.
 
-Beta is a 2D-focused source snapshot. The Android profile targets GLES2 and disables dedicated 3D modules. Android now defaults to GLES2; other platforms retain the GLES3 default. The source snapshot is tagged [beta](https://github.com/themrsbusta/Horn-Compact/tree/beta).
+## Build
 
-Integrated performance and physical device compatibility remain unverified. OS11 device validation is deferred and was not run for this Beta. No performance gain is claimed.
+See [build instructions](README-HORN-COMPACT.md) for Android and Windows commands and limitations.
 
-## Building
+## Validation
 
-See [Android build instructions](README-HORN-COMPACT.md). The current focus is Android ARMv7 and ARM64 export templates.
+OS11 device validation is deferred. Runtime behavior, audio output, device compatibility and integrated performance have not been validated for this revision. No performance improvement is claimed. This repository contains source; no APK, editor executable or export library is included in this publication.
 
-## License and attribution
+## License and credits
 
-Horn Compact is a fork of [Godot Engine](https://github.com/godotengine/godot). Original Godot and third-party notices remain applicable. See [upstream license](LICENSE.txt), [copyright notices](COPYRIGHT.txt), [authors](AUTHORS.md), [credits](CREDITS-HORN-COMPACT.md) and [Horn Compact contributions license](LICENSE-HORN-COMPACT.txt).
-
-Original Horn Compact contributions are licensed under MIT by Panthera Research.
+Godot and retained third-party components keep their original notices. See [LICENSE.txt](LICENSE.txt), [COPYRIGHT.txt](COPYRIGHT.txt), [AUTHORS.md](AUTHORS.md), [credits](CREDITS-HORN-COMPACT.md) and the notices in `thirdparty/`. [LICENSE-HORN-COMPACT.txt](LICENSE-HORN-COMPACT.txt) covers original Horn Compact contributions under MIT.

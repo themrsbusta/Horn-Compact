@@ -294,27 +294,13 @@ def generate_scu_files(verbose, is_release_build):
         ]
     )
 
-    process_folder(["modules/gltf"])
-    process_folder(["modules/gltf/structures"])
-    process_folder(["modules/gltf/extensions"])
-    process_folder(["modules/gltf/extensions/physics"])
-
-    process_folder(["modules/bullet"])
     process_folder(["modules/navigation"])
     process_folder(["modules/visual_script"])
     process_folder(["modules/webrtc"])
-    process_folder(["modules/webxr"])
     process_folder(["modules/websocket"])
-    process_folder(["modules/gridmap"])
 
-    process_folder(["modules/csg"])
     process_folder(["modules/gdscript"])
     process_folder(["modules/gdscript/language_server"])
-
-    process_folder(["modules/fbx"])
-    process_folder(["modules/fbx/tools"])
-    process_folder(["modules/fbx/data"])
-    process_folder(["modules/fbx/fbx_parser"])
 
     process_folder(["modules/gdnative"])
     process_folder(["modules/gdnative/gdnative"])

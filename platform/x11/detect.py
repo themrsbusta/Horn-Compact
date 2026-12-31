@@ -281,23 +281,6 @@ def configure(env):
     if not env["builtin_libpng"]:
         env.ParseConfig("pkg-config libpng16 --cflags --libs")
 
-    if not env["builtin_bullet"]:
-        # We need at least version 2.90
-        min_bullet_version = "2.90"
-
-        import subprocess
-
-        bullet_version = subprocess.check_output(["pkg-config", "bullet", "--modversion"]).strip()
-        if str(bullet_version) < min_bullet_version:
-            # Abort as system bullet was requested but too old
-            print(
-                "Bullet: System version {0} does not match minimal requirements ({1}). Aborting.".format(
-                    bullet_version, min_bullet_version
-                )
-            )
-            sys.exit(255)
-        env.ParseConfig("pkg-config bullet --cflags --libs")
-
     if False:  # not env['builtin_assimp']:
         # FIXME: Add min version check
         env.ParseConfig("pkg-config assimp --cflags --libs")
@@ -356,11 +339,6 @@ def configure(env):
     # 16-bit library shouldn't be required due to compiler optimisations
     if not env["builtin_pcre2"]:
         env.ParseConfig("pkg-config libpcre2-32 --cflags --libs")
-
-    # Embree is only used in tools build on x86_64 and aarch64.
-    if env["tools"] and not env["builtin_embree"] and host_is_64_bit:
-        # No pkgconfig file so far, hardcode expected lib name.
-        env.Append(LIBS=["embree3"])
 
     ## Flags
 

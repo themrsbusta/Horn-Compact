@@ -37,6 +37,8 @@
 #include "editor_scale.h"
 #include "editor_settings.h"
 
+#include <cstring>
+
 #include "modules/modules_enabled.gen.h" // For svg.
 #ifdef MODULE_SVG_ENABLED
 #include "modules/svg/image_loader_svg.h"
@@ -118,7 +120,23 @@ static Ref<ImageTexture> editor_generate_icon(int p_index, bool p_convert_color,
 	// Generating upsampled icons is slower, and the benefit is hardly visible
 	// with integer editor scales.
 	const bool upsample = !Math::is_equal_approx(Math::round(p_scale), p_scale);
-	ImageLoaderSVG::create_image_from_string(img, editor_icons_sources[p_index], p_scale, upsample, p_convert_color);
+	if (strcmp(editor_icons_names[p_index], "DefaultProjectIcon") == 0) {
+		// NanoSVG does not render embedded PNG images. Decode this icon directly.
+		PoolVector<uint8_t> png;
+		png.resize(sizeof(editor_default_project_icon_png));
+		{
+			PoolVector<uint8_t>::Write w = png.write();
+			std::memcpy(w.ptr(), editor_default_project_icon_png, sizeof(editor_default_project_icon_png));
+		}
+		const Error err = img->load_png_from_buffer(png);
+		ERR_FAIL_COND_V_MSG(err != OK, icon, "Couldn't decode the default project icon.");
+		const int size = MAX(1, (int)(64 * p_scale));
+		if (img->get_width() != size || img->get_height() != size) {
+			img->resize(size, size, Image::INTERPOLATE_LANCZOS);
+		}
+	} else {
+		ImageLoaderSVG::create_image_from_string(img, editor_icons_sources[p_index], p_scale, upsample, p_convert_color);
+	}
 
 	if ((p_scale - (float)((int)p_scale)) > 0.0 || is_gizmo || p_force_filter) {
 		icon->create_from_image(img); // in this case filter really helps
