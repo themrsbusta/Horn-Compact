@@ -1,3 +1,10 @@
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-horn-inverted.png">
+    <img src="logo-horn.png" alt="Horn Compact" width="512">
+  </picture>
+</div>
+
 # Horn Compact Beta
 
 Horn Compact is a 2D-focused fork of [Godot Engine 3.6](https://github.com/godotengine/godot/tree/3.6-stable), developed by Matte Horn Studios, a Panthera Research brand.
