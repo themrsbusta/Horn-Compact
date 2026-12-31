@@ -1,0 +1,18 @@
+format: horn-compact-publication/v1
+project: Horn Compact
+release: Alpha A
+authorized_by: Busta
+authorization:
+  conversation_id: 01a2bde4-ea4d-7d30-af1d-673379ad4727
+  text: "Publica como projeto publico"
+  received_at_utc: "2026-12-31T06:13:26Z"
+  supersedes_fields_in_earlier_approval:
+    - publication_scope
+    - external_push
+repository:
+  full_name: themrsbusta/Horn-Compact
+  url: https://github.com/themrsbusta/Horn-Compact
+  visibility: public
+  fork_of: godotengine/godot
+  default_branch: main
+  tag: alpha-a

@@ -1,3 +1,18 @@
+# Horn Compact — Matte Horn Mobile Gaming Engine
+
+A public, lightweight 2D fork based on Godot Engine 3.6-stable, developed under the Matte Horn Studios label.
+
+- [Horn Compact profile and Android build notes](README-HORN-COMPACT.md)
+- [Alpha A release snapshot](release/alpha-a/README.md)
+- [Credits and notices](CREDITS-HORN-COMPACT.md)
+- [Public Alpha A authorization record](release/alpha-a/PUBLICATION.yaml)
+
+Public GitHub repository: https://github.com/themrsbusta/Horn-Compact
+
+The upstream Godot README is preserved below.
+
+---
+
 # Godot Engine
 
 <p align="center">
