@@ -43,6 +43,7 @@
 #include "file_access_filesystem_jandroid.h"
 #include "jni_utils.h"
 #include "main/input_default.h"
+#include "main/logic_engine.h"
 #include "main/main.h"
 #include "net_socket_android.h"
 #include "os_android.h"
@@ -52,6 +53,7 @@
 
 #include <android/input.h>
 #include <unistd.h>
+#include <mutex>
 
 #ifdef TOOLS_ENABLED
 #include "editor/editor_settings.h"
@@ -64,6 +66,73 @@ static GodotJavaWrapper *godot_java = nullptr;
 static GodotIOJavaWrapper *godot_io_java = nullptr;
 
 static SafeNumeric<int> step; // Shared between UI and render threads
+
+// JNI calls can overlap on the UI and render threads. Stop admission first and
+// let the last active call perform cleanup after its local leases are released.
+static std::mutex lifecycle_mutex;
+static unsigned int active_calls = 0;
+static bool stopping = false;
+static bool cleanup_running = false;
+static bool cleanup_done = false;
+static bool restart_requested = false;
+static void terminate_android(JNIEnv *p_env, bool p_restart);
+
+class AndroidCall {
+	JNIEnv *env;
+	bool entered = false;
+
+public:
+	explicit AndroidCall(JNIEnv *p_env) : env(p_env) {
+		std::lock_guard<std::mutex> lock(lifecycle_mutex);
+		if (!stopping) {
+			active_calls++;
+			entered = true;
+		}
+	}
+	~AndroidCall() {
+		if (!entered) {
+			return;
+		}
+		bool cleanup = false;
+		bool restart = false;
+		{
+			std::lock_guard<std::mutex> lock(lifecycle_mutex);
+			active_calls--;
+			if (stopping && !active_calls && !cleanup_running) {
+				cleanup_running = true;
+				cleanup = true;
+				restart = restart_requested;
+			}
+		}
+		if (cleanup) {
+			terminate_android(env, restart);
+		}
+	}
+	explicit operator bool() const { return entered; }
+	AndroidCall(const AndroidCall &) = delete;
+	AndroidCall &operator=(const AndroidCall &) = delete;
+};
+
+static bool prepare_android_initialize() {
+	std::lock_guard<std::mutex> lock(lifecycle_mutex);
+	if (stopping && cleanup_done) {
+		stopping = false;
+		cleanup_running = false;
+		cleanup_done = false;
+		restart_requested = false;
+		step.set(0);
+	}
+	return !stopping;
+}
+
+static bool advance_android_step(int p_expected) {
+	std::lock_guard<std::mutex> lock(lifecycle_mutex);
+	if (stopping || step.get() != p_expected) {
+		return false;
+	}
+	step.increment();
+	return true;
+}
 
 static Size2 new_size;
 static Vector3 accelerometer;
@@ -117,25 +186,47 @@ static void _initialize_java_modules() {
 }
 
 static void _terminate(JNIEnv *env, bool p_restart = false) {
-	step.set(-1); // Ensure no further steps are attempted and no further events are sent
+	bool cleanup = false;
+	{
+		std::lock_guard<std::mutex> lock(lifecycle_mutex);
+		if (stopping) {
+			return;
+		}
+		stopping = true;
+		restart_requested = p_restart;
+		step.set(-1);
+		if (!active_calls) {
+			cleanup_running = true;
+			cleanup = true;
+		}
+	}
+	if (cleanup) {
+		terminate_android(env, p_restart);
+	}
+}
+
+static void terminate_android(JNIEnv *env, bool p_restart) {
 
 	// lets cleanup
 	if (java_class_wrapper) {
 		memdelete(java_class_wrapper);
+		java_class_wrapper = nullptr;
 	}
 	if (input_handler) {
 		delete input_handler;
+		input_handler = nullptr;
 	}
 	// Whether restarting is handled by 'Main::cleanup()'
 	bool restart_on_cleanup = false;
 	if (os_android) {
 		restart_on_cleanup = os_android->is_restart_on_exit_set();
-		os_android->main_loop_end();
 		Main::cleanup();
 		delete os_android;
+		os_android = nullptr;
 	}
 	if (godot_io_java) {
 		delete godot_io_java;
+		godot_io_java = nullptr;
 	}
 	if (godot_java) {
 		godot_java->destroy_offscreen_gl(env);
@@ -147,18 +238,34 @@ static void _terminate(JNIEnv *env, bool p_restart = false) {
 			}
 		}
 		delete godot_java;
+		godot_java = nullptr;
+	}
+	{
+		std::lock_guard<std::mutex> lock(lifecycle_mutex);
+		cleanup_done = true;
 	}
 }
 
 extern "C" {
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_setVirtualKeyboardHeight(JNIEnv *env, jclass clazz, jint p_height) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (godot_io_java) {
 		godot_io_java->set_vk_height(p_height);
 	}
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_initialize(JNIEnv *env, jclass clazz, jobject p_activity, jobject p_godot_instance, jobject p_asset_manager, jobject p_godot_io, jobject p_net_utils, jobject p_directory_access_handler, jobject p_file_access_handler, jboolean p_use_apk_expansion) {
+	if (!prepare_android_initialize()) {
+		return;
+	}
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	JavaVM *jvm;
 	env->GetJavaVM(&jvm);
 
@@ -186,6 +293,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_ondestroy(JNIEnv *env
 }
 
 JNIEXPORT jboolean JNICALL Java_org_godotengine_godot_GodotLib_setup(JNIEnv *env, jclass clazz, jobjectArray p_cmdline, jobject p_godot_tts) {
+	AndroidCall call(env);
+	if (!call) {
+		return JNI_FALSE;
+	}
 	setup_android_thread();
 
 	const char **cmdline = nullptr;
@@ -235,12 +346,20 @@ JNIEXPORT jboolean JNICALL Java_org_godotengine_godot_GodotLib_setup(JNIEnv *env
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_resize(JNIEnv *env, jclass clazz, jint width, jint height) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (os_android) {
 		os_android->set_display_size(Size2(width, height));
 	}
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_newcontext(JNIEnv *env, jclass clazz) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (os_android) {
 		if (step.get() == 0) {
 			// During startup
@@ -253,19 +372,32 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_newcontext(JNIEnv *en
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_back(JNIEnv *env, jclass clazz) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() == 0) {
 		return;
 	}
-	if (os_android->get_main_loop()) {
-		os_android->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_GO_BACK_REQUEST);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_GO_BACK_REQUEST);
 	}
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_ttsCallback(JNIEnv *env, jclass clazz, jint event, jint id, jint pos) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	TTS_Android::_java_utterance_callback(event, id, pos);
 }
 
 JNIEXPORT jboolean JNICALL Java_org_godotengine_godot_GodotLib_step(JNIEnv *env, jclass clazz) {
+	AndroidCall call(env);
+	if (!call) {
+		return JNI_TRUE;
+	}
 	if (step.get() == -1) {
 		return true;
 	}
@@ -274,7 +406,7 @@ JNIEXPORT jboolean JNICALL Java_org_godotengine_godot_GodotLib_step(JNIEnv *env,
 		// but for Godot purposes, the main thread is the one running the game loop
 		Main::setup2(Thread::get_caller_id());
 		input_handler = new AndroidInputHandler();
-		step.increment();
+		advance_android_step(0);
 		return true;
 	}
 
@@ -286,7 +418,9 @@ JNIEXPORT jboolean JNICALL Java_org_godotengine_godot_GodotLib_step(JNIEnv *env,
 		godot_java->on_godot_setup_completed(env);
 		os_android->main_loop_begin();
 		godot_java->on_godot_main_loop_started(env);
-		step.increment();
+		if (!advance_android_step(1)) {
+			return true;
+		}
 	}
 
 	os_android->process_accelerometer(accelerometer);
@@ -304,6 +438,10 @@ JNIEXPORT jboolean JNICALL Java_org_godotengine_godot_GodotLib_step(JNIEnv *env,
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_dispatchMouseEvent(JNIEnv *env, jclass clazz, jint p_event_type, jint p_button_mask, jfloat p_x, jfloat p_y, jfloat p_delta_x, jfloat p_delta_y, jboolean p_double_click, jboolean p_source_mouse_relative) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -313,6 +451,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_dispatchMouseEvent(JN
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_dispatchTouchEvent(JNIEnv *env, jclass clazz, jint ev, jint pointer, jint pointer_count, jfloatArray position, jboolean p_double_tap) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -331,6 +473,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_dispatchTouchEvent(JN
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_magnify(JNIEnv *env, jclass clazz, jfloat p_x, jfloat p_y, jfloat p_factor) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -339,6 +485,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_magnify(JNIEnv *env, 
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_pan(JNIEnv *env, jclass clazz, jfloat p_x, jfloat p_y, jfloat p_delta_x, jfloat p_delta_y) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -347,6 +497,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_pan(JNIEnv *env, jcla
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_joybutton(JNIEnv *env, jclass clazz, jint p_device, jint p_button, jboolean p_pressed) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -361,6 +515,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_joybutton(JNIEnv *env
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_joyaxis(JNIEnv *env, jclass clazz, jint p_device, jint p_axis, jfloat p_value) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -375,6 +533,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_joyaxis(JNIEnv *env, 
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_joyhat(JNIEnv *env, jclass clazz, jint p_device, jint p_hat_x, jint p_hat_y) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -403,6 +565,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_joyhat(JNIEnv *env, j
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_joyconnectionchanged(JNIEnv *env, jclass clazz, jint p_device, jboolean p_connected, jstring p_name) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -412,6 +578,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_joyconnectionchanged(
 
 // Called on the UI thread
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_key(JNIEnv *env, jclass clazz, jint p_scancode, jint p_physical_scancode, jint p_unicode, jboolean p_pressed) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -419,22 +589,42 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_key(JNIEnv *env, jcla
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_accelerometer(JNIEnv *env, jclass clazz, jfloat x, jfloat y, jfloat z) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	accelerometer = Vector3(x, y, z);
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_gravity(JNIEnv *env, jclass clazz, jfloat x, jfloat y, jfloat z) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	gravity = Vector3(x, y, z);
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_magnetometer(JNIEnv *env, jclass clazz, jfloat x, jfloat y, jfloat z) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	magnetometer = Vector3(x, y, z);
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_gyroscope(JNIEnv *env, jclass clazz, jfloat x, jfloat y, jfloat z) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	gyroscope = Vector3(x, y, z);
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_focusin(JNIEnv *env, jclass clazz) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -442,6 +632,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_focusin(JNIEnv *env, 
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_focusout(JNIEnv *env, jclass clazz) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
@@ -449,12 +643,20 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_focusout(JNIEnv *env,
 }
 
 JNIEXPORT jstring JNICALL Java_org_godotengine_godot_GodotLib_getGlobal(JNIEnv *env, jclass clazz, jstring path) {
+	AndroidCall call(env);
+	if (!call) {
+		return nullptr;
+	}
 	String js = jstring_to_string(path, env);
 
 	return env->NewStringUTF(ProjectSettings::get_singleton()->get(js).operator String().utf8().get_data());
 }
 
 JNIEXPORT jstring JNICALL Java_org_godotengine_godot_GodotLib_getEditorSetting(JNIEnv *env, jclass clazz, jstring p_setting_key) {
+	AndroidCall call(env);
+	if (!call) {
+		return nullptr;
+	}
 	String editor_setting = "";
 #ifdef TOOLS_ENABLED
 	String godot_setting_key = jstring_to_string(p_setting_key, env);
@@ -467,6 +669,10 @@ JNIEXPORT jstring JNICALL Java_org_godotengine_godot_GodotLib_getEditorSetting(J
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_callobject(JNIEnv *env, jclass clazz, jlong ID, jstring method, jobjectArray params) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	Object *obj = ObjectDB::get_instance(ID);
 	ERR_FAIL_NULL(obj);
 
@@ -497,6 +703,10 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_callobject(JNIEnv *en
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_calldeferred(JNIEnv *env, jclass clazz, jlong ID, jstring method, jobjectArray params) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	Object *obj = ObjectDB::get_instance(ID);
 	ERR_FAIL_NULL(obj);
 
@@ -523,33 +733,48 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_calldeferred(JNIEnv *
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_requestPermissionResult(JNIEnv *env, jclass clazz, jstring p_permission, jboolean p_result) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	String permission = jstring_to_string(p_permission, env);
 	if (permission == "android.permission.RECORD_AUDIO" && p_result) {
 		AudioDriver::get_singleton()->capture_start();
 	}
 
-	if (os_android->get_main_loop()) {
-		os_android->get_main_loop()->emit_signal("on_request_permissions_result", permission, p_result == JNI_TRUE);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease.get_main_loop()->emit_signal("on_request_permissions_result", permission, p_result == JNI_TRUE);
 	}
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_onRendererResumed(JNIEnv *env, jclass clazz) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
 	// We force redraw to ensure we render at least once when resuming the app.
 	Main::force_redraw();
-	if (os_android->get_main_loop()) {
-		os_android->get_main_loop()->notification(MainLoop::NOTIFICATION_APP_RESUMED);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_APP_RESUMED);
 	}
 }
 
 JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_onRendererPaused(JNIEnv *env, jclass clazz) {
+	AndroidCall call(env);
+	if (!call) {
+		return;
+	}
 	if (step.get() <= 0) {
 		return;
 	}
-	if (os_android->get_main_loop()) {
-		os_android->get_main_loop()->notification(MainLoop::NOTIFICATION_APP_PAUSED);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_APP_PAUSED);
 	}
 }
 }

@@ -34,6 +34,8 @@
 #include "core/os/os.h"
 #include "core/project_settings.h"
 #include "main/default_controller_mappings.h"
+#include "main/logic_engine.h"
+#include "main/main.h"
 #include "scene/resources/texture.h"
 #include "servers/visual_server.h"
 
@@ -323,6 +325,8 @@ Vector3 InputDefault::get_gyroscope() const {
 }
 
 void InputDefault::_parse_input_event_impl(const Ref<InputEvent> &p_event, bool p_is_emulated) {
+	// Keep the engine and loop alive across every unlock, callback and relock.
+	LogicEngineLease lease = Main::acquire_logic_engine();
 	// This function does the final delivery of the input event to user land.
 	// Regardless where the event came from originally, this has to happen on the main thread.
 	DEV_ASSERT(Thread::get_caller_id() == Thread::get_main_id());
@@ -364,16 +368,18 @@ void InputDefault::_parse_input_event_impl(const Ref<InputEvent> &p_event, bool 
 			set_mouse_position(pos);
 		}
 
-		if (main_loop && emulate_touch_from_mouse && !p_is_emulated && mb->get_button_index() == 1) {
+		if (emulate_touch_from_mouse && !p_is_emulated && mb->get_button_index() == 1) {
 			Ref<InputEventScreenTouch> touch_event;
 			touch_event.instance();
 			touch_event->set_pressed(mb->is_pressed());
 			touch_event->set_canceled(mb->is_canceled());
 			touch_event->set_position(mb->get_position());
 			touch_event->set_double_tap(mb->is_doubleclick());
-			_THREAD_SAFE_UNLOCK_
-			main_loop->input_event(touch_event);
-			_THREAD_SAFE_LOCK_
+			if (lease) {
+				_THREAD_SAFE_UNLOCK_
+				lease->input_event(*lease.get_main_loop(), touch_event);
+				_THREAD_SAFE_LOCK_
+			}
 		}
 	}
 
@@ -387,7 +393,7 @@ void InputDefault::_parse_input_event_impl(const Ref<InputEvent> &p_event, bool 
 		Vector2 relative = mm->get_relative();
 		mouse_speed_track.update(relative);
 
-		if (main_loop && emulate_touch_from_mouse && !p_is_emulated && mm->get_button_mask() & 1) {
+		if (emulate_touch_from_mouse && !p_is_emulated && mm->get_button_mask() & 1) {
 			Ref<InputEventScreenDrag> drag_event;
 			drag_event.instance();
 
@@ -395,9 +401,11 @@ void InputDefault::_parse_input_event_impl(const Ref<InputEvent> &p_event, bool 
 			drag_event->set_relative(relative);
 			drag_event->set_speed(get_last_mouse_speed());
 
-			_THREAD_SAFE_UNLOCK_
-			main_loop->input_event(drag_event);
-			_THREAD_SAFE_LOCK_
+			if (lease) {
+				_THREAD_SAFE_UNLOCK_
+				lease->input_event(*lease.get_main_loop(), drag_event);
+				_THREAD_SAFE_LOCK_
+			}
 		}
 	}
 
@@ -493,9 +501,9 @@ void InputDefault::_parse_input_event_impl(const Ref<InputEvent> &p_event, bool 
 	Ref<InputEventGesture> ge = p_event;
 
 	if (ge.is_valid()) {
-		if (main_loop) {
+		if (lease) {
 			_THREAD_SAFE_UNLOCK_
-			main_loop->input_event(ge);
+			lease->input_event(*lease.get_main_loop(), ge);
 			_THREAD_SAFE_LOCK_
 		}
 	}
@@ -526,9 +534,9 @@ void InputDefault::_parse_input_event_impl(const Ref<InputEvent> &p_event, bool 
 		}
 	}
 
-	if (main_loop) {
+	if (lease) {
 		_THREAD_SAFE_UNLOCK_
-		main_loop->input_event(p_event);
+		lease->input_event(*lease.get_main_loop(), p_event);
 		_THREAD_SAFE_LOCK_
 	}
 }
@@ -679,6 +687,8 @@ bool InputDefault::is_emulating_touch_from_mouse() const {
 // Calling this whenever the game window is focused helps unstucking the "touch mouse"
 // if the OS or its abstraction class hasn't properly reported that touch pointers raised
 void InputDefault::ensure_touch_mouse_raised() {
+	// Outlive the input lock and any nested dispatch that temporarily releases it.
+	LogicEngineLease input_lifetime = Main::acquire_logic_engine();
 	_THREAD_SAFE_METHOD_
 	if (mouse_from_touch_index != -1) {
 		mouse_from_touch_index = -1;
@@ -739,6 +749,8 @@ void InputDefault::set_custom_mouse_cursor(const RES &p_cursor, CursorShape p_sh
 }
 
 void InputDefault::parse_input_event(const Ref<InputEvent> &p_event) {
+	// Outlive the input lock and any nested dispatch that temporarily releases it.
+	LogicEngineLease input_lifetime = Main::acquire_logic_engine();
 	_THREAD_SAFE_METHOD_
 
 	ERR_FAIL_COND(p_event.is_null());
@@ -779,6 +791,8 @@ void InputDefault::parse_input_event(const Ref<InputEvent> &p_event) {
 	}
 }
 void InputDefault::flush_buffered_events() {
+	// Outlive the input lock and any nested dispatch that temporarily releases it.
+	LogicEngineLease input_lifetime = Main::acquire_logic_engine();
 	_THREAD_SAFE_METHOD_
 
 	while (buffered_events.front()) {
@@ -811,6 +825,8 @@ void InputDefault::set_use_accumulated_input(bool p_enable) {
 }
 
 void InputDefault::release_pressed_events() {
+	// Outlive the input lock and any nested dispatch that temporarily releases it.
+	LogicEngineLease input_lifetime = Main::acquire_logic_engine();
 	flush_buffered_events(); // this is needed to release actions strengths
 
 	keys_pressed.clear();

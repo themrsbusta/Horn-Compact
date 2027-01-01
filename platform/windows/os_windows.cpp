@@ -41,6 +41,21 @@
 #include "joypad_windows.h"
 #include "lang_table.h"
 #include "main/main.h"
+#include "main/logic_engine.h"
+
+// Main owns the engine and the platform owns the loop. A normal run finishes
+// under a lease. If admission closes first, deletion finishes on the cleanup
+// thread while the loop and selected engine are still alive.
+static bool logic_engine_started = false;
+static void finish_started_logic_engine(MainLoop *p_loop) {
+	if (logic_engine_started) {
+		logic_engine_started = false;
+		if (!Main::finish_logic_engine(p_loop)) {
+			logic_engine_started = true;
+		}
+	}
+}
+
 #include "servers/audio_server.h"
 #include "servers/visual/visual_server_raster.h"
 #include "servers/visual/visual_server_wrap_mt.h"
@@ -354,11 +369,12 @@ LRESULT OS_Windows::WndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam) 
 		case WM_ACTIVATE: // Watch For Window Activate Message
 		{
 			minimized = HIWORD(wParam) != 0;
-			if (!main_loop) {
+			LogicEngineLease lease = Main::acquire_logic_engine();
+			if (!lease) {
 				return 0;
-			};
+			}
 			if (LOWORD(wParam) == WA_ACTIVE || LOWORD(wParam) == WA_CLICKACTIVE) {
-				main_loop->notification(MainLoop::NOTIFICATION_WM_FOCUS_IN);
+				lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_IN);
 				window_focused = true;
 				alt_mem = false;
 				control_mem = false;
@@ -366,7 +382,7 @@ LRESULT OS_Windows::WndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam) 
 				gr_mem = false;
 			} else { // WM_INACTIVE
 				input->release_pressed_events();
-				main_loop->notification(MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+				lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_OUT);
 				window_focused = false;
 				alt_mem = false;
 			};
@@ -415,16 +431,19 @@ LRESULT OS_Windows::WndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam) 
 
 		case WM_CLOSE: // Did We Receive A Close Message?
 		{
-			if (main_loop)
-				main_loop->notification(MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+			if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+				lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+			}
 			//force_quit=true;
 			return 0; // Jump Back
 		}
 		case WM_MOUSELEAVE: {
 			old_invalid = true;
 			outside = true;
-			if (main_loop && mouse_mode != MOUSE_MODE_CAPTURED)
-				main_loop->notification(MainLoop::NOTIFICATION_WM_MOUSE_EXIT);
+			if (mouse_mode != MOUSE_MODE_CAPTURED)
+				if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+					lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_MOUSE_EXIT);
+				}
 
 		} break;
 		case WM_INPUT: {
@@ -654,8 +673,10 @@ LRESULT OS_Windows::WndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam) 
 			if (outside) {
 				//mouse enter
 
-				if (main_loop && mouse_mode != MOUSE_MODE_CAPTURED)
-					main_loop->notification(MainLoop::NOTIFICATION_WM_MOUSE_ENTER);
+				if (mouse_mode != MOUSE_MODE_CAPTURED)
+					if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+						lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_MOUSE_ENTER);
+					}
 
 				CursorShape c = cursor_shape;
 				cursor_shape = CURSOR_MAX;
@@ -757,8 +778,10 @@ LRESULT OS_Windows::WndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam) 
 			if (outside) {
 				//mouse enter
 
-				if (main_loop && mouse_mode != MOUSE_MODE_CAPTURED)
-					main_loop->notification(MainLoop::NOTIFICATION_WM_MOUSE_ENTER);
+				if (mouse_mode != MOUSE_MODE_CAPTURED)
+					if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+						lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_MOUSE_ENTER);
+					}
 
 				CursorShape c = cursor_shape;
 				cursor_shape = CURSOR_MAX;
@@ -1082,8 +1105,9 @@ LRESULT OS_Windows::WndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam) 
 			if (mouse_mode == MOUSE_MODE_CAPTURED) {
 				// When SetCapture is used, ALT+F4 hotkey is ignored by Windows, so handle it ourselves
 				if (wParam == VK_F4 && alt_mem && (uMsg == WM_KEYDOWN || uMsg == WM_SYSKEYDOWN)) {
-					if (main_loop)
-						main_loop->notification(MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+					if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+						lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+					}
 				}
 			}
 			/*
@@ -1190,8 +1214,10 @@ LRESULT OS_Windows::WndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam) 
 				files.push_back(file);
 			}
 
-			if (files.size() && main_loop) {
-				main_loop->drop_files(files, 0);
+			if (files.size()) {
+				if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+					lease->drop_files(*lease.get_main_loop(), files, 0);
+				}
 			}
 
 		} break;
@@ -1794,8 +1820,10 @@ String OS_Windows::get_clipboard() const {
 };
 
 void OS_Windows::delete_main_loop() {
-	if (main_loop)
+	if (main_loop) {
+		finish_started_logic_engine(main_loop);
 		memdelete(main_loop);
+	}
 	main_loop = NULL;
 }
 
@@ -1809,8 +1837,10 @@ void OS_Windows::finalize() {
 	driver_midi.close();
 #endif
 
-	if (main_loop)
+	if (main_loop) {
+		finish_started_logic_engine(main_loop);
 		memdelete(main_loop);
+	}
 
 	main_loop = NULL;
 
@@ -3578,10 +3608,15 @@ void OS_Windows::force_process_input() {
 }
 
 void OS_Windows::run() {
-	if (!main_loop)
-		return;
+	{
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (!lease) {
+			return;
+		}
+		lease->init(*lease.get_main_loop());
+		logic_engine_started = true;
+	}
 
-	main_loop->init();
 
 	while (!force_quit) {
 		process_events(); // get rid of pending events
@@ -3589,7 +3624,12 @@ void OS_Windows::run() {
 			break;
 	};
 
-	main_loop->finish();
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		if (logic_engine_started) {
+			logic_engine_started = false;
+			lease->finish(*lease.get_main_loop());
+		}
+	}
 }
 
 MainLoop *OS_Windows::get_main_loop() const {

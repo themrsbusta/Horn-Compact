@@ -434,6 +434,12 @@ if selected_platform in platform_list:
         if not (f[0] in ARGUMENTS):  # allow command line to override platform flags
             env[f[0]] = f[1]
 
+    # Keep desktop platforms available for editor builds only. Check after
+    # platform defaults have been applied to the resolved tools option.
+    if selected_platform in ("windows", "x11", "osx", "uwp") and not env["tools"]:
+        print("ERROR: Platform '%s' requires tools=yes. Runtime builds are disabled." % selected_platform)
+        sys.exit(255)
+
     # 'dev' and 'production' are aliases to set default options if they haven't been
     # set manually by the user.
     # These need to be checked *after* platform specific flags so that different

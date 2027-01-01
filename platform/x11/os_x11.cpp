@@ -37,6 +37,21 @@
 #include "drivers/gles3/rasterizer_gles3.h"
 #include "key_mapping_x11.h"
 #include "main/main.h"
+#include "main/logic_engine.h"
+
+// Main owns the engine and the platform owns the loop. A normal run finishes
+// under a lease. If admission closes first, deletion finishes on the cleanup
+// thread while the loop and selected engine are still alive.
+static bool logic_engine_started = false;
+static void finish_started_logic_engine(MainLoop *p_loop) {
+	if (logic_engine_started) {
+		logic_engine_started = false;
+		if (!Main::finish_logic_engine(p_loop)) {
+			logic_engine_started = true;
+		}
+	}
+}
+
 #include "servers/visual/visual_server_raster.h"
 #include "servers/visual/visual_server_wrap_mt.h"
 
@@ -890,6 +905,7 @@ void OS_X11::finalize() {
 	events_thread.wait_to_finish();
 
 	if (main_loop) {
+		finish_started_logic_engine(main_loop);
 		memdelete(main_loop);
 	}
 	main_loop = nullptr;
@@ -2794,8 +2810,10 @@ void OS_X11::process_xevents() {
 			case LeaveNotify: {
 				DEBUG_LOG_X11("[%u] LeaveNotify window=%lu, mode='%u' \n", frame, event.xcrossing.window, event.xcrossing.mode);
 
-				if (main_loop && !mouse_mode_grab) {
-					main_loop->notification(MainLoop::NOTIFICATION_WM_MOUSE_EXIT);
+				if (!mouse_mode_grab) {
+					if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+						lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_MOUSE_EXIT);
+					}
 				}
 
 			} break;
@@ -2803,8 +2821,10 @@ void OS_X11::process_xevents() {
 			case EnterNotify: {
 				DEBUG_LOG_X11("[%u] EnterNotify window=%lu, mode='%u' \n", frame, event.xcrossing.window, event.xcrossing.mode);
 
-				if (main_loop && !mouse_mode_grab) {
-					main_loop->notification(MainLoop::NOTIFICATION_WM_MOUSE_ENTER);
+				if (!mouse_mode_grab) {
+					if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+						lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_MOUSE_ENTER);
+					}
 				}
 			} break;
 
@@ -2813,7 +2833,9 @@ void OS_X11::process_xevents() {
 
 				minimized = false;
 				window_has_focus = true;
-				main_loop->notification(MainLoop::NOTIFICATION_WM_FOCUS_IN);
+				if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+					lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_IN);
+				}
 				window_focused = true;
 
 				if (mouse_mode_grab) {
@@ -2848,7 +2870,9 @@ void OS_X11::process_xevents() {
 
 				window_has_focus = false;
 				input->release_pressed_events();
-				main_loop->notification(MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+				if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+					lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+				}
 				window_focused = false;
 
 				if (mouse_mode_grab) {
@@ -3085,7 +3109,9 @@ void OS_X11::process_xevents() {
 					for (int i = 0; i < files.size(); i++) {
 						files.write[i] = files[i].replace("file://", "").http_unescape().strip_edges();
 					}
-					main_loop->drop_files(files);
+					if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+						lease->drop_files(*lease.get_main_loop(), files, 0);
+					}
 
 					//Reply that all is well.
 					XClientMessageEvent m;
@@ -3106,7 +3132,9 @@ void OS_X11::process_xevents() {
 			case ClientMessage:
 
 				if ((unsigned int)event.xclient.data.l[0] == (unsigned int)wm_delete) {
-					main_loop->notification(MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+					if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+						lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+					}
 
 				} else if ((unsigned int)event.xclient.message_type == (unsigned int)xdnd_enter) {
 					//File(s) have been dragged over the window, check for supported target (text/uri-list)
@@ -3284,6 +3312,7 @@ void OS_X11::delete_main_loop() {
 	_clipboard_transfer_ownership(XInternAtom(x11_display, "CLIPBOARD", 0), x11_window);
 
 	if (main_loop) {
+		finish_started_logic_engine(main_loop);
 		memdelete(main_loop);
 	}
 	main_loop = nullptr;
@@ -4028,11 +4057,15 @@ void OS_X11::force_process_input() {
 void OS_X11::run() {
 	force_quit = false;
 
-	if (!main_loop) {
-		return;
+	{
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (!lease) {
+			return;
+		}
+		lease->init(*lease.get_main_loop());
+		logic_engine_started = true;
 	}
 
-	main_loop->init();
 
 	//uint64_t last_ticks=get_ticks_usec();
 
@@ -4049,7 +4082,12 @@ void OS_X11::run() {
 		}
 	};
 
-	main_loop->finish();
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		if (logic_engine_started) {
+			logic_engine_started = false;
+			lease->finish(*lease.get_main_loop());
+		}
+	}
 }
 
 bool OS_X11::is_joy_known(int p_device) {

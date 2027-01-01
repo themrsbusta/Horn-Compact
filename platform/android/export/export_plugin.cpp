@@ -834,6 +834,7 @@ void EditorExportPlatformAndroid::_fix_manifest(const Ref<EditorExportPreset> &p
 	String version_name = p_preset->get("version/name");
 	int version_code = p_preset->get("version/code");
 	String package_name = p_preset->get("package/unique_name");
+	String template_package_name;
 
 	const int screen_orientation = _get_android_orientation_value(
 			OS::get_singleton()->get_screen_orientation_from_string(GLOBAL_GET("display/window/handheld/orientation")));
@@ -925,7 +926,8 @@ void EditorExportPlatformAndroid::_fix_manifest(const Ref<EditorExportPreset> &p
 					const String nspace = (attr_nspace != 0xFFFFFFFF) ? string_table[attr_nspace] : "";
 
 					//replace project information
-					if (tname == "manifest" && attrname == "package") {
+					if (tname == "manifest" && attrname == "package" && attr_value != 0xFFFFFFFF) {
+						template_package_name = value;
 						string_table.write[attr_value] = get_package_name(package_name);
 					}
 
@@ -969,8 +971,15 @@ void EditorExportPlatformAndroid::_fix_manifest(const Ref<EditorExportPreset> &p
 						encode_uint32(is_resizeable, &p_manifest.write[iofs + 16]);
 					}
 
-					if (tname == "provider" && attrname == "authorities") {
-						string_table.write[attr_value] = get_package_name(package_name) + String(".fileprovider");
+					if (tname == "provider" && attrname == "authorities" && nspace == "http://schemas.android.com/apk/res/android" && attr_value != 0xFFFFFFFF && !template_package_name.empty()) {
+						// Preserve each provider's suffix and any authorities owned by other packages.
+						Vector<String> authorities = value.split(";", true);
+						for (int a = 0; a < authorities.size(); a++) {
+							if (authorities[a].begins_with(template_package_name + ".")) {
+								authorities.write[a] = get_package_name(package_name) + authorities[a].substr(template_package_name.length());
+							}
+						}
+						string_table.write[attr_value] = String(";").join(authorities);
 					}
 
 					if (tname == "supports-screens") {

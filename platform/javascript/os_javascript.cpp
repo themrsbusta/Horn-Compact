@@ -36,6 +36,7 @@
 #include "drivers/gles3/rasterizer_gles3.h"
 #include "drivers/unix/dir_access_unix.h"
 #include "drivers/unix/file_access_unix.h"
+#include "main/logic_engine.h"
 #include "main/main.h"
 #include "servers/visual/visual_server_raster.h"
 #ifndef NO_THREADS
@@ -60,8 +61,9 @@
 // Quit
 void OS_JavaScript::request_quit_callback() {
 	OS_JavaScript *os = get_singleton();
-	if (os && os->get_main_loop()) {
-		os->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (os && lease) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
 	}
 }
 
@@ -159,14 +161,15 @@ void OS_JavaScript::_js_utterance_callback(int p_event, int p_id, int p_pos) {
 // Files drop (implemented in JS for now).
 void OS_JavaScript::drop_files_callback(char **p_filev, int p_filec) {
 	OS_JavaScript *os = get_singleton();
-	if (!os || !os->get_main_loop()) {
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (!os || !lease) {
 		return;
 	}
 	Vector<String> files;
 	for (int i = 0; i < p_filec; i++) {
 		files.push_back(String::utf8(p_filev[i]));
 	}
-	os->get_main_loop()->drop_files(files);
+	lease->drop_files(*lease.get_main_loop(), files, 0);
 }
 
 void OS_JavaScript::send_notification_callback(int p_notification) {
@@ -180,9 +183,9 @@ void OS_JavaScript::send_notification_callback(int p_notification) {
 	if (godot_js_is_ime_focused() && (p_notification == MainLoop::NOTIFICATION_WM_FOCUS_IN || p_notification == MainLoop::NOTIFICATION_WM_FOCUS_OUT)) {
 		return;
 	}
-	MainLoop *loop = os->get_main_loop();
-	if (loop) {
-		loop->notification(p_notification);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->notification(*lease.get_main_loop(), p_notification);
 	}
 }
 
@@ -693,6 +696,10 @@ void OS_JavaScript::touch_callback(int p_type, int p_count) {
 // IME.
 void OS_JavaScript::ime_callback(int p_type, const char *p_text) {
 	OS_JavaScript *os = get_singleton();
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (!os || !lease) {
+		return;
+	}
 
 	// Resume audio context after input in case autoplay was denied.
 	os->resume_audio();
@@ -710,7 +717,7 @@ void OS_JavaScript::ime_callback(int p_type, const char *p_text) {
 					break;
 				}
 			}
-			os->get_main_loop()->notification(MainLoop::NOTIFICATION_OS_IME_UPDATE);
+			lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_OS_IME_UPDATE);
 			os->ime_started = true;
 		} break;
 		case 1: {
@@ -718,7 +725,7 @@ void OS_JavaScript::ime_callback(int p_type, const char *p_text) {
 			if (os->ime_active && os->ime_started) {
 				os->ime_text = String::utf8(p_text);
 				os->ime_selection = Vector2i(os->ime_text.length(), os->ime_text.length());
-				os->get_main_loop()->notification(MainLoop::NOTIFICATION_OS_IME_UPDATE);
+				lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_OS_IME_UPDATE);
 			}
 		} break;
 		case 2: {
@@ -728,7 +735,7 @@ void OS_JavaScript::ime_callback(int p_type, const char *p_text) {
 
 				os->ime_text = String();
 				os->ime_selection = Vector2i();
-				os->get_main_loop()->notification(MainLoop::NOTIFICATION_OS_IME_UPDATE);
+				lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_OS_IME_UPDATE);
 
 				String text = String::utf8(p_text);
 				for (int i = 0; i < text.length(); i++) {
@@ -1002,10 +1009,11 @@ Error OS_JavaScript::initialize(const VideoMode &p_desired, int p_video_driver, 
 
 void OS_JavaScript::input_text_callback(const char *p_text, int p_cursor) {
 	OS_JavaScript *os = OS_JavaScript::get_singleton();
-	if (!os || !os->get_main_loop()) {
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (!os || !lease) {
 		return;
 	}
-	os->get_main_loop()->input_text(String::utf8(p_text));
+	lease->input_text(*lease.get_main_loop(), String::utf8(p_text));
 	Ref<InputEventKey> k;
 	for (int i = 0; i < p_cursor; i++) {
 		k.instance();

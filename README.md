@@ -5,15 +5,17 @@
   </picture>
 </div>
 
-# Horn Compact Beta
+# Horn Compact RC
 
 Horn Compact is a 2D-focused fork of [Godot Engine 3.6](https://github.com/godotengine/godot/tree/3.6-stable), developed by Matte Horn Studios, a Panthera Research brand.
 
-## Beta scope
+## RC scope
 
-The source removes dedicated 3D modules and their bundled dependencies, and retains the 2D engine and editor infrastructure. The Android profile disables 3D and targets GLES2. Android export templates are intended for ARMv7 and ARM64; the Windows editor uses the tools-enabled build.
+The Android profile targets 2D with GLES2, with ARMv7 and ARM64 export templates. The source retains the 2D engine and editor infrastructure while omitting dedicated 3D modules and their bundled dependencies.
 
-Removing 3D modules also removes their associated APIs and importers. Projects requiring these features need the upstream engine or a different build.
+The RC introduces a logic engine interface and a default adapter for the existing main loop. The host routes lifecycle and input events through the selected engine, with leases that protect the loop during dispatch and shutdown. Android export preserves provider authority suffixes when replacing the package name.
+
+Desktop builds for Windows, X11, macOS and UWP require `tools=yes`; standalone runtime builds for those platforms are disabled. Projects requiring the removed 3D modules need the upstream engine or a different build.
 
 ## Build
 
@@ -21,7 +23,7 @@ See [build instructions](README-HORN-COMPACT.md) for Android and Windows command
 
 ## Validation
 
-OS11 device validation is deferred. Runtime behavior, audio output, device compatibility and integrated performance have not been validated for this revision. No performance improvement is claimed. This repository contains source; no APK, editor executable or export library is included in this publication.
+OS11 device validation remains deferred. The source includes logic engine test code; tests were not run for this publication. Runtime behavior, audio output, device compatibility and integrated performance remain unverified for this RC. No performance improvement is claimed. This repository contains source; no APK, editor executable or export library is included in this publication.
 
 ## License and credits
 

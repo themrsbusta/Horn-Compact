@@ -40,6 +40,9 @@
 #include "core/io/resource_loader.h"
 #include "core/message_queue.h"
 #include "core/os/dir_access.h"
+#include "core/os/memory.h"
+#include "core/os/mutex.h"
+#include "core/os/semaphore.h"
 #include "core/os/os.h"
 #include "core/os/time.h"
 #include "core/project_settings.h"
@@ -51,6 +54,7 @@
 #include "drivers/register_driver_types.h"
 #include "main/app_icon.gen.h"
 #include "main/input_default.h"
+#include "main/logic_engine_mainloop.h"
 #include "main/main_timer_sync.h"
 #include "main/performance.h"
 #include "main/splash.gen.h"
@@ -93,6 +97,218 @@
 #endif // TOOLS_ENABLED && !GDSCRIPT_NO_LSP
 #endif // MODULE_GDSCRIPT_ENABLED
 
+// We error out if setup2() doesn't turn this true.
+static bool _start_success = false;
+
+namespace {
+
+struct LogicEngineSelection {
+	Mutex mutex;
+	LogicEngine *engine = nullptr;
+	MainLoop *loop = nullptr;
+	void *owner = nullptr;
+	void (*destroy)(void *) = nullptr;
+	bool locked = false;
+	bool closing = false;
+	bool deleting_loop = false;
+	bool publishing_loop = false;
+	Thread::ID publishing_thread = 0;
+	Thread::ID cleanup_thread = 0;
+	uint64_t readers = 0;
+	Semaphore drained;
+};
+
+LogicEngineSelection &get_logic_engine_selection() {
+	static LogicEngineSelection selection;
+	return selection;
+}
+
+// A lease is thread-affine, including when moved. This also detects shutdown
+// from inside a callback, which cannot synchronously drain its own lease.
+#ifdef NO_THREADS
+static uint32_t logic_engine_lease_depth = 0;
+#else
+static thread_local uint32_t logic_engine_lease_depth = 0;
+#endif
+
+MainLoopLogicEngine &get_default_logic_engine() {
+	static MainLoopLogicEngine engine;
+	return engine;
+}
+
+void lock_logic_engine_selection() {
+	LogicEngineSelection &selection = get_logic_engine_selection();
+	MutexLock lock(selection.mutex);
+	selection.locked = true;
+}
+
+void close_logic_engine_admission() {
+	CRASH_COND_MSG(logic_engine_lease_depth != 0, "Main cleanup cannot run inside a logic engine lease.");
+	LogicEngineSelection &selection = get_logic_engine_selection();
+	bool wait = false;
+	{
+		MutexLock lock(selection.mutex);
+		CRASH_COND_MSG(selection.closing, "Main cleanup is already in progress.");
+		selection.closing = true;
+		selection.cleanup_thread = Thread::get_caller_id();
+		wait = selection.readers != 0;
+	}
+	if (wait) {
+		selection.drained.wait();
+	}
+}
+
+void release_logic_engine() {
+	LogicEngineSelection &selection = get_logic_engine_selection();
+	void *owner = nullptr;
+	void (*destroy)(void *) = nullptr;
+	{
+		MutexLock lock(selection.mutex);
+		selection.locked = true;
+		owner = selection.owner;
+		destroy = selection.destroy;
+		selection.engine = nullptr;
+		selection.owner = nullptr;
+		selection.destroy = nullptr;
+	}
+	if (owner) {
+		destroy(owner);
+	}
+}
+
+} // namespace
+
+bool Main::_set_logic_engine(LogicEngine *p_engine, void *p_owner, void (*p_destroy)(void *)) {
+	LogicEngineSelection &selection = get_logic_engine_selection();
+	MutexLock lock(selection.mutex);
+	if (!_start_success || !p_engine || !p_owner || !p_destroy || selection.locked || selection.closing || selection.engine || p_engine == &get_default_logic_engine()) {
+		return false;
+	}
+	selection.engine = p_engine;
+	selection.owner = p_owner;
+	selection.destroy = p_destroy;
+	return true;
+}
+
+bool Main::_publish_logic_engine_loop(MainLoop *p_loop) {
+	LogicEngine *engine = nullptr;
+	Thread::ID thread = Thread::get_caller_id();
+	{
+		LogicEngineSelection &selection = get_logic_engine_selection();
+		MutexLock lock(selection.mutex);
+		if (!p_loop || !selection.locked || selection.closing || selection.loop) {
+			return false;
+		}
+		selection.loop = p_loop;
+		selection.publishing_loop = true;
+		selection.publishing_thread = thread;
+		engine = selection.engine ? selection.engine : &get_default_logic_engine();
+		selection.readers++;
+		logic_engine_lease_depth++;
+	}
+	// Keep publication alive while the platform setter runs. Some platforms
+	// initialize the loop synchronously from that setter.
+	LogicEngineLease publication(engine, p_loop, thread);
+	OS::get_singleton()->set_main_loop(p_loop);
+	LogicEngineSelection &selection = get_logic_engine_selection();
+	MutexLock lock(selection.mutex);
+	selection.publishing_loop = false;
+	return !selection.closing;
+}
+
+LogicEngineLease Main::acquire_logic_engine() {
+	LogicEngineSelection &selection = get_logic_engine_selection();
+	MutexLock lock(selection.mutex);
+	if (!selection.locked || selection.closing || !selection.loop ||
+			(selection.publishing_loop && selection.publishing_thread != Thread::get_caller_id())) {
+		return LogicEngineLease();
+	}
+	MainLoop *loop = selection.loop;
+	LogicEngine *engine = selection.engine ? selection.engine : &get_default_logic_engine();
+	selection.readers++;
+	logic_engine_lease_depth++;
+	return LogicEngineLease(engine, loop, Thread::get_caller_id());
+}
+
+bool Main::finish_logic_engine(MainLoop *p_loop) {
+	if (!p_loop) {
+		return false;
+	}
+	LogicEngineLease lease = acquire_logic_engine();
+	if (lease) {
+		if (lease.get_main_loop() != p_loop) {
+			return false;
+		}
+		lease->finish(*p_loop);
+		return true;
+	}
+	LogicEngine *engine = nullptr;
+	{
+		LogicEngineSelection &selection = get_logic_engine_selection();
+		MutexLock lock(selection.mutex);
+		if (!selection.deleting_loop || selection.cleanup_thread != Thread::get_caller_id() || selection.readers || selection.loop != p_loop) {
+			return false;
+		}
+		engine = selection.engine ? selection.engine : &get_default_logic_engine();
+	}
+	// Cleanup cannot release the engine until delete_main_loop returns.
+	engine->finish(*p_loop);
+	return true;
+}
+
+void Main::_release_logic_engine_lease(Thread::ID p_thread) {
+	CRASH_COND_MSG(p_thread != Thread::get_caller_id() || !logic_engine_lease_depth, "Logic engine lease released on the wrong thread.");
+	LogicEngineSelection &selection = get_logic_engine_selection();
+	MutexLock lock(selection.mutex);
+	CRASH_COND_MSG(!selection.readers, "Logic engine lease count underflow.");
+	logic_engine_lease_depth--;
+	selection.readers--;
+	if (selection.closing && !selection.readers) {
+		selection.drained.post();
+	}
+}
+
+LogicEngineLease::LogicEngineLease(LogicEngine *p_engine, MainLoop *p_loop, Thread::ID p_thread) :
+		engine(p_engine), loop(p_loop), thread(p_thread) {}
+
+LogicEngineLease::~LogicEngineLease() {
+	if (engine) {
+		Main::_release_logic_engine_lease(thread);
+	}
+}
+
+LogicEngineLease::LogicEngineLease(LogicEngineLease &&p_other) :
+		engine(p_other.engine), loop(p_other.loop), thread(p_other.thread) {
+	CRASH_COND_MSG(engine && thread != Thread::get_caller_id(), "Logic engine leases cannot move between threads.");
+	p_other.engine = nullptr;
+	p_other.loop = nullptr;
+}
+
+LogicEngineLease &LogicEngineLease::operator=(LogicEngineLease &&p_other) {
+	if (this != &p_other) {
+		CRASH_COND_MSG(p_other.engine && p_other.thread != Thread::get_caller_id(), "Logic engine leases cannot move between threads.");
+		if (engine) {
+			Main::_release_logic_engine_lease(thread);
+		}
+		engine = p_other.engine;
+		loop = p_other.loop;
+		thread = p_other.thread;
+		p_other.engine = nullptr;
+		p_other.loop = nullptr;
+	}
+	return *this;
+}
+
+LogicEngine *LogicEngineLease::operator->() const {
+	CRASH_COND_MSG(!engine || thread != Thread::get_caller_id(), "Invalid logic engine lease.");
+	return engine;
+}
+
+MainLoop *LogicEngineLease::get_main_loop() const {
+	CRASH_COND_MSG(!loop || thread != Thread::get_caller_id(), "Invalid logic engine lease.");
+	return loop;
+}
+
 /* Static members */
 
 // Singletons
@@ -122,8 +338,6 @@ static VisualServerCallbacks *visual_server_callbacks = nullptr;
 static NavigationServer *navigation_server = nullptr;
 static Navigation2DServer *navigation_2d_server = nullptr;
 
-// We error out if setup2() doesn't turn this true
-static bool _start_success = false;
 
 // Drivers
 
@@ -1685,6 +1899,8 @@ static MainTimerSync main_timer_sync;
 
 bool Main::start() {
 	ERR_FAIL_COND_V(!_start_success, false);
+	// Freeze selection before set_main_loop can initialize the loop on any platform.
+	lock_logic_engine_selection();
 
 	bool hasicon = false;
 	String doc_tool_path;
@@ -2260,7 +2476,9 @@ bool Main::start() {
 		OS::get_singleton()->set_icon(icon);
 	}
 
-	OS::get_singleton()->set_main_loop(main_loop);
+	if (!_publish_logic_engine_loop(main_loop)) {
+		return false;
+	}
 
 	if (minimum_time_msec) {
 		uint64_t minimum_time = 1000 * minimum_time_msec;
@@ -2306,6 +2524,10 @@ static uint64_t frame_delta_sync_time = 0;
 #endif
 
 bool Main::iteration() {
+	LogicEngineLease logic_engine = acquire_logic_engine();
+	if (!logic_engine) {
+		return true;
+	}
 	//for now do not error on this
 	//ERR_FAIL_COND_V(iterating, false);
 
@@ -2354,6 +2576,7 @@ bool Main::iteration() {
 
 	last_ticks = ticks;
 
+
 	static const int max_physics_steps = 8;
 	if (fixed_fps == -1 && advance.physics_steps > max_physics_steps) {
 		step -= (advance.physics_steps - max_physics_steps) * frame_slice;
@@ -2376,14 +2599,14 @@ bool Main::iteration() {
 		// BEFORE they are updated by the physics,
 		// otherwise the current and previous transforms
 		// may be the same, and no interpolation takes place.
-		OS::get_singleton()->get_main_loop()->iteration_prepare();
+		logic_engine->iteration_prepare(*logic_engine.get_main_loop());
 
 		PhysicsServer::get_singleton()->flush_queries();
 
 		Physics2DServer::get_singleton()->sync();
 		Physics2DServer::get_singleton()->flush_queries();
 
-		if (OS::get_singleton()->get_main_loop()->iteration(frame_slice * time_scale)) {
+		if (logic_engine->iteration(*logic_engine.get_main_loop(), frame_slice * time_scale)) {
 			exit = true;
 			Engine::get_singleton()->_in_physics = false;
 			break;
@@ -2399,7 +2622,7 @@ bool Main::iteration() {
 
 		message_queue->flush();
 
-		OS::get_singleton()->get_main_loop()->iteration_end();
+		logic_engine->iteration_end(*logic_engine.get_main_loop());
 
 		physics_process_ticks = MAX(physics_process_ticks, OS::get_singleton()->get_ticks_usec() - physics_begin); // keep the largest one for reference
 		physics_process_max = MAX(OS::get_singleton()->get_ticks_usec() - physics_begin, physics_process_max);
@@ -2413,7 +2636,7 @@ bool Main::iteration() {
 
 	uint64_t idle_begin = OS::get_singleton()->get_ticks_usec();
 
-	if (OS::get_singleton()->get_main_loop()->idle(step * time_scale)) {
+	if (logic_engine->idle(*logic_engine.get_main_loop(), step * time_scale)) {
 		exit = true;
 	}
 	visual_server_callbacks->flush();
@@ -2547,6 +2770,8 @@ void Main::cleanup(bool p_force) {
 	if (!p_force) {
 		ERR_FAIL_COND(!_start_success);
 	}
+	// Stop admission and drain all scoped borrows before tearing down the loop.
+	close_logic_engine_admission();
 
 #ifdef RID_HANDLES_ENABLED
 	g_rid_database.preshutdown();
@@ -2571,7 +2796,20 @@ void Main::cleanup(bool p_force) {
 		memdelete(script_debugger);
 	}
 
+	{
+		LogicEngineSelection &selection = get_logic_engine_selection();
+		MutexLock lock(selection.mutex);
+		selection.deleting_loop = true;
+	}
 	OS::get_singleton()->delete_main_loop();
+	{
+		LogicEngineSelection &selection = get_logic_engine_selection();
+		MutexLock lock(selection.mutex);
+		selection.deleting_loop = false;
+		selection.loop = nullptr;
+	}
+	// Platform finish and loop deletion have completed. Release only the selected engine.
+	release_logic_engine();
 
 	// Storing it for use when restarting as it's being cleared right below.
 	const String execpath = OS::get_singleton()->get_executable_path();

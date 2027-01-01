@@ -29,6 +29,7 @@
 /**************************************************************************/
 
 #include "core/io/resource_loader.h"
+#include "main/logic_engine.h"
 #include "main/main.h"
 #include "platform/javascript/os_javascript.h"
 
@@ -54,6 +55,9 @@ void cleanup_after_sync() {
 }
 
 void main_loop_callback() {
+	if (!os) {
+		return;
+	}
 	uint64_t current_ticks = os->get_ticks_usec();
 
 	bool force_draw = os->check_size_force_redraw();
@@ -74,7 +78,14 @@ void main_loop_callback() {
 	}
 	if (os->main_loop_iterate()) {
 		emscripten_cancel_main_loop(); // Cancel current loop and wait for finalize_async.
-		os->get_main_loop()->finish();
+		{
+			LogicEngineLease lease = Main::acquire_logic_engine();
+			if (!lease) {
+				return;
+			}
+			lease->finish(*lease.get_main_loop());
+		}
+		// The lease must end before asynchronous finalization can invoke cleanup.
 		godot_js_os_finish_async(cleanup_after_sync);
 	}
 }
@@ -90,13 +101,27 @@ extern EMSCRIPTEN_KEEPALIVE int godot_js_main(int argc, char *argv[]) {
 	Main::setup(argv[0], argc - 1, &argv[1]);
 	// Ease up compatibility.
 	ResourceLoader::set_abort_on_missing_resources(false);
-	Main::start();
-	os->get_main_loop()->init();
+	if (!Main::start()) {
+		Main::cleanup();
+		memdelete(os);
+		os = NULL;
+		return 1;
+	}
+	{
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (!lease) {
+			return 1;
+		}
+		lease->init(*lease.get_main_loop());
+	}
 #ifdef TOOLS_ENABLED
 	if (Main::is_project_manager() && FileAccess::exists("/tmp/preload.zip")) {
 		PoolStringArray ps;
 		ps.push_back("/tmp/preload.zip");
-		os->get_main_loop()->emit_signal("files_dropped", ps, -1);
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (lease) {
+			lease.get_main_loop()->emit_signal("files_dropped", ps, -1);
+		}
 	}
 #endif
 	emscripten_set_main_loop(main_loop_callback, -1, false);

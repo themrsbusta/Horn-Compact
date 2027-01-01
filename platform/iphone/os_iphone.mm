@@ -37,6 +37,7 @@
 #include "servers/visual/visual_server_raster.h"
 #include "servers/visual/visual_server_wrap_mt.h"
 
+#include "main/logic_engine.h"
 #include "main/main.h"
 
 #include "core/io/file_access_pack.h"
@@ -242,17 +243,20 @@ MainLoop *OSIPhone::get_main_loop() const {
 void OSIPhone::set_main_loop(MainLoop *p_main_loop) {
 	main_loop = p_main_loop;
 
-	if (main_loop) {
-		input->set_main_loop(p_main_loop);
-		main_loop->init();
+	if (p_main_loop) {
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (lease) {
+			input->set_main_loop(lease.get_main_loop());
+			lease->init(*lease.get_main_loop());
+		}
 	}
 };
 
 bool OSIPhone::iterate() {
-	if (!main_loop) {
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (!lease) {
 		return true;
 	}
-
 	input->flush_buffered_events();
 
 	return Main::iteration();
@@ -367,7 +371,7 @@ void OSIPhone::joy_axis(int p_device, int p_axis, float p_value) {
 
 void OSIPhone::delete_main_loop() {
 	if (main_loop) {
-		main_loop->finish();
+		Main::finish_logic_engine(main_loop);
 		memdelete(main_loop);
 	};
 
@@ -833,8 +837,9 @@ void OSIPhone::on_focus_out() {
 	if (is_focused) {
 		is_focused = false;
 
-		if (get_main_loop()) {
-			get_main_loop()->notification(MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (lease) {
+			lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_OUT);
 		}
 
 		[AppDelegate.viewController.godotView stopRendering];
@@ -851,8 +856,9 @@ void OSIPhone::on_focus_in() {
 	if (!is_focused) {
 		is_focused = true;
 
-		if (get_main_loop()) {
-			get_main_loop()->notification(MainLoop::NOTIFICATION_WM_FOCUS_IN);
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (lease) {
+			lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_IN);
 		}
 
 		[AppDelegate.viewController.godotView startRendering];
@@ -868,8 +874,9 @@ void OSIPhone::on_focus_in() {
 void OSIPhone::on_enter_background() {
 	// Do not check for is_focused, because on_focus_out will always be fired first by applicationWillResignActive.
 
-	if (get_main_loop()) {
-		get_main_loop()->notification(MainLoop::NOTIFICATION_APP_PAUSED);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_APP_PAUSED);
 	}
 
 	on_focus_out();
@@ -879,8 +886,9 @@ void OSIPhone::on_exit_background() {
 	if (!is_focused) {
 		on_focus_in();
 
-		if (get_main_loop()) {
-			get_main_loop()->notification(MainLoop::NOTIFICATION_APP_RESUMED);
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (lease) {
+			lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_APP_RESUMED);
 		}
 	}
 }

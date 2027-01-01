@@ -33,6 +33,7 @@
 #include "core/project_settings.h"
 #include "drivers/coreaudio/audio_driver_coreaudio.h"
 #import "godot_view.h"
+#include "main/logic_engine.h"
 #include "main/main.h"
 #include "os_iphone.h"
 #import "view_controller.h"
@@ -146,9 +147,9 @@ static ViewController *mainViewController = nil;
 }
 
 - (void)applicationDidReceiveMemoryWarning:(UIApplication *)application {
-	if (OS::get_singleton()->get_main_loop()) {
-		OS::get_singleton()->get_main_loop()->notification(
-				MainLoop::NOTIFICATION_OS_MEMORY_WARNING);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_OS_MEMORY_WARNING);
 	}
 }
 

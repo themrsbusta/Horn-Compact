@@ -39,6 +39,21 @@
 #include "drivers/windows/dir_access_windows.h"
 #include "drivers/windows/file_access_windows.h"
 #include "main/main.h"
+#include "main/logic_engine.h"
+
+// Main owns the engine and the platform owns the loop. A normal run finishes
+// under a lease. If admission closes first, deletion finishes on the cleanup
+// thread while the loop and selected engine are still alive.
+static bool logic_engine_started = false;
+static void finish_started_logic_engine(MainLoop *p_loop) {
+	if (logic_engine_started) {
+		logic_engine_started = false;
+		if (!Main::finish_logic_engine(p_loop)) {
+			logic_engine_started = true;
+		}
+	}
+}
+
 #include "platform/windows/windows_terminal_logger.h"
 #include "servers/audio_server.h"
 #include "servers/visual/visual_server_raster.h"
@@ -340,8 +355,10 @@ void OS_UWP::input_event(const Ref<InputEvent> &p_event) {
 };
 
 void OS_UWP::delete_main_loop() {
-	if (main_loop)
+	if (main_loop) {
+		finish_started_logic_engine(main_loop);
 		memdelete(main_loop);
+	}
 	main_loop = NULL;
 }
 
@@ -351,8 +368,10 @@ void OS_UWP::set_main_loop(MainLoop *p_main_loop) {
 }
 
 void OS_UWP::finalize() {
-	if (main_loop)
+	if (main_loop) {
+		finish_started_logic_engine(main_loop);
 		memdelete(main_loop);
+	}
 
 	main_loop = NULL;
 
@@ -841,10 +860,15 @@ Error OS_UWP::get_dynamic_library_symbol_handle(void *p_library_handle, const St
 }
 
 void OS_UWP::run() {
-	if (!main_loop)
-		return;
+	{
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (!lease) {
+			return;
+		}
+		lease->init(*lease.get_main_loop());
+		logic_engine_started = true;
+	}
 
-	main_loop->init();
 
 	uint64_t last_ticks = get_ticks_usec();
 
@@ -860,7 +884,12 @@ void OS_UWP::run() {
 			break;
 	};
 
-	main_loop->finish();
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		if (logic_engine_started) {
+			logic_engine_started = false;
+			lease->finish(*lease.get_main_loop());
+		}
+	}
 }
 
 MainLoop *OS_UWP::get_main_loop() const {

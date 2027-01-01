@@ -35,6 +35,7 @@
 #include "drivers/gles2/rasterizer_gles2.h"
 #include "drivers/unix/dir_access_unix.h"
 #include "drivers/unix/file_access_unix.h"
+#include "main/logic_engine.h"
 #include "main/main.h"
 #include "scene/main/scene_tree.h"
 #include "servers/visual/visual_server_raster.h"
@@ -206,7 +207,11 @@ void OS_Android::set_main_loop(MainLoop *p_main_loop) {
 }
 
 void OS_Android::delete_main_loop() {
-	memdelete(main_loop);
+	if (main_loop) {
+		main_loop_end();
+		memdelete(main_loop);
+		main_loop = nullptr;
+	}
 }
 
 void OS_Android::finalize() {
@@ -368,15 +373,20 @@ bool OS_Android::can_draw() const {
 	return true; //always?
 }
 
+static bool android_logic_started = false;
+
 void OS_Android::main_loop_begin() {
-	if (main_loop) {
-		main_loop->init();
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->init(*lease.get_main_loop());
+		android_logic_started = true;
 	}
 }
 
 bool OS_Android::main_loop_iterate(bool *r_should_swap_buffers) {
-	if (!main_loop) {
-		return false;
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (!lease) {
+		return true;
 	}
 	uint64_t current_frames_drawn = Engine::get_singleton()->get_frames_drawn();
 	bool exit = Main::iteration();
@@ -389,25 +399,32 @@ bool OS_Android::main_loop_iterate(bool *r_should_swap_buffers) {
 }
 
 void OS_Android::main_loop_end() {
-	if (main_loop) {
-		SceneTree *scene_tree = Object::cast_to<SceneTree>(main_loop);
-		if (scene_tree) {
-			scene_tree->quit();
-		}
-		main_loop->finish();
+	// Called by delete_main_loop after Main has closed and drained admission.
+	if (!android_logic_started || !main_loop) {
+		return;
+	}
+	android_logic_started = false;
+	SceneTree *scene_tree = Object::cast_to<SceneTree>(main_loop);
+	if (scene_tree) {
+		scene_tree->quit();
+	}
+	if (!Main::finish_logic_engine(main_loop)) {
+		android_logic_started = true;
 	}
 }
 
 void OS_Android::main_loop_focusout() {
-	if (main_loop) {
-		main_loop->notification(MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_OUT);
 	}
 	audio_driver_android.set_pause(true);
 }
 
 void OS_Android::main_loop_focusin() {
-	if (main_loop) {
-		main_loop->notification(MainLoop::NOTIFICATION_WM_FOCUS_IN);
+	LogicEngineLease lease = Main::acquire_logic_engine();
+	if (lease) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_IN);
 	}
 	audio_driver_android.set_pause(false);
 }

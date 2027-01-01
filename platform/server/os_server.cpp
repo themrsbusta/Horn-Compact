@@ -36,6 +36,21 @@
 #include "servers/visual/visual_server_raster.h"
 
 #include "main/main.h"
+#include "main/logic_engine.h"
+
+// Main owns the engine and the platform owns the loop. A normal run finishes
+// under a lease. If admission closes first, deletion finishes on the cleanup
+// thread while the loop and selected engine are still alive.
+static bool logic_engine_started = false;
+static void finish_started_logic_engine(MainLoop *p_loop) {
+	if (logic_engine_started) {
+		logic_engine_started = false;
+		if (!Main::finish_logic_engine(p_loop)) {
+			logic_engine_started = true;
+		}
+	}
+}
+
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -95,8 +110,10 @@ Error OS_Server::initialize(const VideoMode &p_desired, int p_video_driver, int 
 }
 
 void OS_Server::finalize() {
-	if (main_loop)
+	if (main_loop) {
+		finish_started_logic_engine(main_loop);
 		memdelete(main_loop);
+	}
 	main_loop = NULL;
 
 	visual_server->finish();
@@ -153,8 +170,10 @@ MainLoop *OS_Server::get_main_loop() const {
 }
 
 void OS_Server::delete_main_loop() {
-	if (main_loop)
+	if (main_loop) {
+		finish_started_logic_engine(main_loop);
 		memdelete(main_loop);
+	}
 	main_loop = NULL;
 }
 
@@ -193,17 +212,27 @@ bool OS_Server::_check_internal_feature_support(const String &p_feature) {
 void OS_Server::run() {
 	force_quit = false;
 
-	if (!main_loop)
-		return;
+	{
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (!lease) {
+			return;
+		}
+		lease->init(*lease.get_main_loop());
+		logic_engine_started = true;
+	}
 
-	main_loop->init();
 
 	while (!force_quit) {
 		if (Main::iteration())
 			break;
 	};
 
-	main_loop->finish();
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		if (logic_engine_started) {
+			logic_engine_started = false;
+			lease->finish(*lease.get_main_loop());
+		}
+	}
 }
 
 String OS_Server::get_config_path() const {

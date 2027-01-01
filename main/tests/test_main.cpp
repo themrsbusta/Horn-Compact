@@ -39,6 +39,7 @@
 #include "test_crypto.h"
 #include "test_gdscript.h"
 #include "test_gui.h"
+#include "test_logic_engine.h"
 #include "test_math.h"
 #include "test_oa_hash_map.h"
 #include "test_ordered_hash_map.h"
@@ -54,6 +55,7 @@
 const char **tests_get_names() {
 	static const char *test_names[] = {
 		"string",
+		"logic_engine",
 		"math",
 		"basis",
 		"transform",
@@ -80,6 +82,10 @@ const char **tests_get_names() {
 MainLoop *test_main(String p_test, const List<String> &p_args) {
 	if (p_test == "string") {
 		return TestString::test();
+	}
+
+	if (p_test == "logic_engine") {
+		return TestLogicEngine::test();
 	}
 
 	if (p_test == "math") {

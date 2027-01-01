@@ -38,6 +38,21 @@
 #include "drivers/gles2/rasterizer_gles2.h"
 #include "drivers/gles3/rasterizer_gles3.h"
 #include "main/main.h"
+#include "main/logic_engine.h"
+
+// Main owns the engine and the platform owns the loop. A normal run finishes
+// under a lease. If admission closes first, deletion finishes on the cleanup
+// thread while the loop and selected engine are still alive.
+static bool logic_engine_started = false;
+static void finish_started_logic_engine(MainLoop *p_loop) {
+	if (logic_engine_started) {
+		logic_engine_started = false;
+		if (!Main::finish_logic_engine(p_loop)) {
+			logic_engine_started = true;
+		}
+	}
+}
+
 #include "servers/visual/visual_server_raster.h"
 
 #include <mach-o/dyld.h>
@@ -216,7 +231,9 @@ static NSCursor *cursorFromSelector(SEL selector, SEL fallback = nil) {
 	if (!item)
 		return;
 
-	OS_OSX::singleton->main_loop->global_menu_action(item->signal, item->meta);
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		lease->global_menu_action(*lease.get_main_loop(), item->signal, item->meta);
+	}
 }
 
 - (NSMenu *)applicationDockMenu:(NSApplication *)sender {
@@ -256,8 +273,9 @@ static NSCursor *cursorFromSelector(SEL selector, SEL fallback = nil) {
 }
 
 - (NSApplicationTerminateReply)applicationShouldTerminate:(NSApplication *)sender {
-	if (OS_OSX::singleton->get_main_loop())
-		OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+	}
 
 	return NSTerminateCancel;
 }
@@ -286,8 +304,9 @@ static NSCursor *cursorFromSelector(SEL selector, SEL fallback = nil) {
 }
 
 - (void)showAbout:(id)sender {
-	if (OS_OSX::singleton->get_main_loop())
-		OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_ABOUT);
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_ABOUT);
+	}
 }
 
 @end
@@ -302,8 +321,9 @@ static NSCursor *cursorFromSelector(SEL selector, SEL fallback = nil) {
 
 - (BOOL)windowShouldClose:(id)sender {
 	//_GodotInputWindowCloseRequest(window);
-	if (OS_OSX::singleton->get_main_loop())
-		OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_QUIT_REQUEST);
+	}
 
 	return NO;
 }
@@ -434,35 +454,38 @@ static NSCursor *cursorFromSelector(SEL selector, SEL fallback = nil) {
 }
 
 - (void)windowDidBecomeKey:(NSNotification *)notification {
-	if (OS_OSX::singleton->get_main_loop()) {
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
 		_ALLOW_DISCARD_ get_mouse_pos([OS_OSX::singleton->window_object mouseLocationOutsideOfEventStream]);
 		OS_OSX::singleton->input->set_mouse_position(Point2(mouse_x, mouse_y));
 
-		OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_FOCUS_IN);
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_IN);
 	}
 
 	OS_OSX::singleton->window_focused = true;
 }
 
 - (void)windowDidResignKey:(NSNotification *)notification {
-	if (OS_OSX::singleton->get_main_loop())
-		OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+	}
 
 	OS_OSX::singleton->window_focused = false;
 }
 
 - (void)windowDidMiniaturize:(NSNotification *)notification {
 	OS_OSX::singleton->wm_minimized(true);
-	if (OS_OSX::singleton->get_main_loop())
-		OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_OUT);
+	}
 
 	OS_OSX::singleton->window_focused = false;
 };
 
 - (void)windowDidDeminiaturize:(NSNotification *)notification {
 	OS_OSX::singleton->wm_minimized(false);
-	if (OS_OSX::singleton->get_main_loop())
-		OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_WM_FOCUS_IN);
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_FOCUS_IN);
+	}
 
 	OS_OSX::singleton->window_focused = true;
 };
@@ -558,8 +581,9 @@ static const NSRange kEmptyRange = { NSNotFound, 0 };
 		OS_OSX::singleton->im_text.parse_utf8([[markedText mutableString] UTF8String]);
 		OS_OSX::singleton->im_selection = Point2(selectedRange.location, selectedRange.length);
 
-		if (OS_OSX::singleton->get_main_loop())
-			OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_OS_IME_UPDATE);
+		if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+			lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_OS_IME_UPDATE);
+		}
 	}
 }
 
@@ -575,8 +599,9 @@ static const NSRange kEmptyRange = { NSNotFound, 0 };
 		OS_OSX::singleton->im_text = String();
 		OS_OSX::singleton->im_selection = Point2();
 
-		if (OS_OSX::singleton->get_main_loop())
-			OS_OSX::singleton->get_main_loop()->notification(MainLoop::NOTIFICATION_OS_IME_UPDATE);
+		if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+			lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_OS_IME_UPDATE);
+		}
 	}
 }
 
@@ -676,7 +701,9 @@ static const NSRange kEmptyRange = { NSNotFound, 0 };
 	}
 
 	if (files.size()) {
-		OS_OSX::singleton->main_loop->drop_files(files, 0);
+		if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+			lease->drop_files(*lease.get_main_loop(), files, 0);
+		}
 		OS_OSX::singleton->move_window_to_foreground();
 	}
 
@@ -877,15 +904,19 @@ static void _mouseDownEvent(NSEvent *event, int index, int mask, bool pressed) {
 	if (!OS_OSX::singleton)
 		return;
 
-	if (OS_OSX::singleton->main_loop && OS_OSX::singleton->mouse_mode != OS::MOUSE_MODE_CAPTURED)
-		OS_OSX::singleton->main_loop->notification(MainLoop::NOTIFICATION_WM_MOUSE_EXIT);
+	if (OS_OSX::singleton->mouse_mode != OS::MOUSE_MODE_CAPTURED)
+		if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+			lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_MOUSE_EXIT);
+		}
 }
 
 - (void)mouseEntered:(NSEvent *)event {
 	if (!OS_OSX::singleton)
 		return;
-	if (OS_OSX::singleton->main_loop && OS_OSX::singleton->mouse_mode != OS::MOUSE_MODE_CAPTURED)
-		OS_OSX::singleton->main_loop->notification(MainLoop::NOTIFICATION_WM_MOUSE_ENTER);
+	if (OS_OSX::singleton->mouse_mode != OS::MOUSE_MODE_CAPTURED)
+		if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+			lease->notification(*lease.get_main_loop(), MainLoop::NOTIFICATION_WM_MOUSE_ENTER);
+		}
 
 	OS::CursorShape p_shape = OS_OSX::singleton->cursor_shape;
 	OS_OSX::singleton->cursor_shape = OS::CURSOR_MAX;
@@ -1892,6 +1923,7 @@ void OS_OSX::set_main_loop(MainLoop *p_main_loop) {
 void OS_OSX::delete_main_loop() {
 	if (!main_loop)
 		return;
+	finish_started_logic_engine(main_loop);
 	memdelete(main_loop);
 	main_loop = NULL;
 }
@@ -3437,11 +3469,15 @@ void OS_OSX::pre_wait_observer_cb(CFRunLoopObserverRef p_observer, CFRunLoopActi
 void OS_OSX::run() {
 	force_quit = false;
 
-	if (!main_loop) {
-		return;
+	{
+		LogicEngineLease lease = Main::acquire_logic_engine();
+		if (!lease) {
+			return;
+		}
+		lease->init(*lease.get_main_loop());
+		logic_engine_started = true;
 	}
 
-	main_loop->init();
 
 	if (zoomed) {
 		zoomed = false;
@@ -3469,7 +3505,12 @@ void OS_OSX::run() {
 	CFRunLoopRemoveObserver(CFRunLoopGetCurrent(), pre_wait_observer, kCFRunLoopCommonModes);
 	CFRelease(pre_wait_observer);
 
-	main_loop->finish();
+	if (LogicEngineLease lease = Main::acquire_logic_engine()) {
+		if (logic_engine_started) {
+			logic_engine_started = false;
+			lease->finish(*lease.get_main_loop());
+		}
+	}
 }
 
 void OS_OSX::set_mouse_mode(MouseMode p_mode) {
